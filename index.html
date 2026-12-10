@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pokémon Champions · Team Builder</title>
+<style>
+.team-analysis{margin-top:22px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 100% 0%,rgba(92,155,255,.13),transparent 38%),linear-gradient(145deg,#17243b 0%,#101a2d 72%);border-color:#344967}.team-analysis:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,#75e2b3,#75aaff)}.analysis-heading{display:flex;align-items:center;gap:12px}.analysis-emblem{width:42px;height:42px;display:grid;place-items:center;flex:none;border-radius:13px;background:linear-gradient(145deg,#294b65,#1b3150);border:1px solid #45617e;font-size:21px;box-shadow:inset 0 1px 0 #ffffff18}.analysis-title-wrap h2{font-size:18px;letter-spacing:-.02em}.analysis-kicker{display:block;color:var(--green);font-size:9px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;margin-bottom:3px}.analysis-intro{color:#aabbd4;font-size:12px;line-height:1.55;margin:5px 0 16px 54px;max-width:760px}.analysis-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:15px 0 18px}.analysis-stat{position:relative;overflow:hidden;background:linear-gradient(145deg,#1b2b45,#111d31);border:1px solid #344863;border-radius:14px;padding:12px 13px;text-align:left;min-height:78px}.analysis-stat:after{content:"";position:absolute;right:-16px;bottom:-24px;width:65px;height:65px;border-radius:50%;background:currentColor;opacity:.055}.analysis-stat b{display:block;font-size:25px;line-height:1.15;font-weight:900;letter-spacing:-.04em;color:#eaf2ff;font-variant-numeric:tabular-nums}.analysis-stat b.bad{color:#ff8799}.analysis-stat b.good{color:#75e0b0}.analysis-stat b.immune{color:#83b8ff}.analysis-stat span{display:block;margin-top:5px;color:#a6b7d0;font-size:10px;font-weight:750;letter-spacing:.02em}.analysis-stat:nth-child(1){border-top:2px solid #f0788d}.analysis-stat:nth-child(2){border-top:2px solid #64d5a5}.analysis-stat:nth-child(3){border-top:2px solid #78aaff}.analysis-stat:nth-child(4){border-top:2px solid #8a9ab2}.analysis-table-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0 9px}.analysis-table-head strong{font-size:12px;letter-spacing:.04em}.analysis-table-head span{font-size:10px;color:var(--muted)}.type-table-wrap{overflow-x:auto;border:1px solid #2d405d;border-radius:14px;background:#0d1729;padding:5px}.type-table{width:100%;border-collapse:separate;border-spacing:0;font-size:12px;min-width:540px}.type-table th{color:#91a5c4;font-size:9px;text-transform:uppercase;letter-spacing:.1em;padding:11px 8px;text-align:center;background:#14223a}.type-table th:first-child{text-align:left;padding-left:13px;border-radius:9px 0 0 9px}.type-table th:last-child{border-radius:0 9px 9px 0}.type-table td{padding:9px 8px;text-align:center;border-bottom:1px solid #1d2b42;color:#b9c8dc;font-weight:750;font-variant-numeric:tabular-nums}.type-table tr:last-child td{border-bottom:0}.type-table tbody tr:hover td{background:#17263d}.type-table td:first-child{text-align:left;padding-left:12px;width:25%}.type-table td:not(:first-child){width:15%}.type-chip{display:inline-flex;align-items:center;justify-content:center;min-width:74px;padding:5px 11px;border-radius:8px;font-size:10px;line-height:1;font-weight:900;letter-spacing:.02em;color:#101827;background:#9aa8bb;box-shadow:inset 0 1px 0 #ffffff55}.type-table .bad{color:#ff899b;background:#ff73851a}.type-table .good{color:#75e0b0;background:#60d7a01a}.type-table .immune{color:#83b8ff;background:#6ca7ff1a}.type-table td:empty{color:#53647e}.analysis-warning{color:#a9bad3;font-size:10px;line-height:1.5;margin:10px 3px 0;padding-left:2px}.type-normal{background:#c5c6b8}.type-fuego{background:#ff9b65}.type-agua{background:#78baff}.type-electrico{background:#f6d96b}.type-planta{background:#83ce83}.type-hielo{background:#9be5ed}.type-lucha{background:#d88979}.type-veneno{background:#bd8bd0}.type-tierra{background:#d7b47a}.type-volador{background:#a9b8e9}.type-psiquico{background:#f18cb0}.type-bicho{background:#b7cc68}.type-roca{background:#c6b77a}.type-fantasma{background:#9b8bd0}.type-dragon{background:#8c9deb}.type-siniestro{background:#a99b91}.type-acero{background:#aebdca}.type-hada{background:#efafd5}@media(max-width:600px){.analysis-summary{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.analysis-stat{padding:10px;min-height:72px}.analysis-stat b{font-size:22px}.analysis-intro{margin-left:0}.analysis-heading{align-items:flex-start}.analysis-table-head span{display:none}}
+
+:root{--bg:#0a1020;--panel:#131d32;--panel2:#1a2944;--line:#2b3a58;--text:#edf3ff;--muted:#9aabc8;--green:#73e0b0;--red:#ff7f91;--blue:#79aaff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#1d3553 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--panel2);color:var(--text);font-weight:650}button:hover{border-color:var(--green)}button.primary{background:var(--green);color:#082018;border-color:transparent}button.ghost{background:transparent}
+input,select{width:100%;background:#0d1629;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 11px;outline:none;min-width:0}input:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #72a7ff20}
+.app{max-width:1220px;margin:auto;padding:26px 18px 55px}.top{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:20px}.brand{display:flex;align-items:center;gap:13px}.logo{width:48px;height:48px;border-radius:16px;background:linear-gradient(145deg,#76e6b5,#6ca9ff);display:grid;place-items:center;color:#071827;font-size:25px;font-weight:900}.eyebrow{color:var(--green);font-size:11px;letter-spacing:.18em;font-weight:800}.title{font-size:clamp(23px,4vw,34px);font-weight:900;letter-spacing:-.04em;margin:1px 0}.sub,.muted{color:var(--muted);font-size:12px}.top-actions{display:flex;gap:8px;flex-wrap:wrap}
+.layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(360px,.95fr);gap:17px}.panel{background:linear-gradient(180deg,rgba(23,34,57,.97),rgba(17,26,45,.98));border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 16px 40px #0002}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}.panel h2{font-size:17px;margin:0}.count{color:var(--muted);font-size:12px}.field{display:grid;gap:6px;margin-bottom:11px}.field label{font-size:11px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.07em}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.mon-card{position:relative;text-align:left;padding:9px;border:1px solid var(--line);border-radius:16px;background:#0e182b;min-width:0}.mon-card.active{border:2px solid var(--green);background:#14263a;padding:8px}.mon-card .num{position:absolute;top:8px;left:9px;color:var(--muted);font-size:10px;font-weight:800}.mon-card img{display:block;width:100%;height:100px;object-fit:contain;background:transparent;filter:drop-shadow(0 8px 10px #0005)}.mon-name{display:block;font-weight:800;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mon-item{display:block;color:var(--muted);font-size:11px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.list{display:grid;gap:7px}.list-row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#0e182b}.list-row img{width:48px;height:48px;object-fit:contain;background:transparent}.list-row .info{flex:1;min-width:0}.list-row small{display:block;color:var(--muted)}
+.tabs{display:flex;gap:7px;margin:0 0 13px}.tabs button{flex:1}.tabs button.active{border-color:var(--green);color:var(--green);background:#173329}
+.picker{position:relative}.results{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 5px);max-height:340px;overflow:auto;background:#0b1426;border:1px solid #405273;border-radius:13px;box-shadow:0 18px 35px #0008;padding:5px;display:none}.results.open{display:block}.result{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:7px;border:0;background:transparent;border-radius:9px}.result:hover{background:#1b2b47}.result img{width:48px;height:48px;object-fit:contain;background:transparent}.result strong{display:block}.result small{display:block;color:var(--muted);font-size:11px}
+.editor-top{display:flex;align-items:center;gap:14px;margin-bottom:15px}.editor-top img{width:100px;height:100px;object-fit:contain;background:transparent;border-radius:16px;border:0}.editor-top h3{margin:0 0 4px;font-size:22px}.editor-top p{margin:0;color:var(--muted);font-size:12px}
+.section-label{font-size:12px;font-weight:850;letter-spacing:.1em;color:var(--green);margin:18px 0 10px}.nature-effect{display:flex;gap:7px;flex-wrap:wrap;margin-top:3px}.pill{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border-radius:999px;font-size:11px;font-weight:800}.up{background:#123a30;color:#8ef0c6;border:1px solid #28644e}.down{background:#421f2c;color:#ff9eaa;border:1px solid #713344}.neutral{background:#202d43;color:#b8c7df;border:1px solid #354763}
+.stats{display:grid;gap:10px}.stat-head{display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px}.stat-head strong{font-variant-numeric:tabular-nums}.stat-control{display:flex;align-items:center;gap:9px}.stat-control input[type=range]{padding:0;accent-color:var(--green);flex:1}.stat-control input[type=number]{width:60px;padding:6px;text-align:center}.bar{height:5px;border-radius:10px;background:#26344e;overflow:hidden;margin-top:5px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#63cfa4,#79aaff)}
+.total-row{display:flex;justify-content:space-between;align-items:center;padding:11px 12px;border-radius:12px;background:#0e182b;margin-top:12px}.total-row strong{font-size:19px;color:var(--green);font-variant-numeric:tabular-nums}.moves{display:grid;grid-template-columns:1fr 1fr;gap:9px}.move-field{display:flex;align-items:center;gap:7px}.move-field b{font-size:11px;color:var(--muted);width:18px}
+.footer-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.note{font-size:11px;color:var(--muted);margin-top:12px}.status{min-height:20px;color:var(--green);font-size:12px;margin-top:9px}.reg-tag{border:1px solid #34516b;border-radius:99px;color:#b5c9e8;padding:5px 9px;font-size:11px}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.app{padding:18px 12px 40px}.top{align-items:flex-start;flex-direction:column}}
+@media(max-width:430px){.cards{gap:7px}.mon-card{padding:7px}.mon-card img{height:80px}.moves,.two{grid-template-columns:1fr}.panel{padding:13px}}
+.champions-app-nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.champions-app-nav a{display:inline-block;text-decoration:none;padding:9px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);color:var(--text);font-weight:700}
+.champions-app-nav a.active{background:#173329;border-color:var(--green);color:var(--green)}
+
+/* v11: aprovechar el ancho disponible sin deformar la interfaz */
+.app{width:100%;max-width:none;margin:0;padding:24px clamp(18px,2.5vw,48px) 56px}
+.layout{grid-template-columns:minmax(0,0.98fr) minmax(0,1.02fr);gap:clamp(16px,1.5vw,28px)}
+.panel{padding:clamp(18px,1.5vw,28px)}
+.cards{gap:clamp(10px,1vw,16px)}
+.mon-card{padding:clamp(10px,.9vw,16px)}
+.mon-card.active{padding:calc(clamp(10px,.9vw,16px) - 1px)}
+.mon-card img{height:clamp(110px,9vw,160px)}
+.editor-top img{width:clamp(100px,8vw,140px);height:clamp(100px,8vw,140px)}
+@media(min-width:1500px){.layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.panel{padding:26px 30px}}
+@media(max-width:850px){.app{padding:18px 12px 40px}.layout{grid-template-columns:1fr}}
+@media(max-width:430px){.mon-card img{height:80px}}
+
+/* v12: usar toda la pantalla, tanto a lo ancho como a lo alto */
+html, body { width:100%; min-height:100%; margin:0; }
+body { min-height:100vh; }
+.app { width:100% !important; max-width:none !important; min-height:100vh; margin:0 !important; padding:18px clamp(16px,2vw,36px) 18px !important; }
+.top, .champions-app-nav, .layout { width:100%; max-width:none !important; }
+.layout { min-height:calc(100vh - 150px); grid-template-columns:minmax(0, 1fr) minmax(0, 1fr) !important; align-items:stretch; gap:clamp(14px,1.2vw,24px); }
+.panel { min-width:0; min-height:calc(100vh - 170px); padding:clamp(18px,1.4vw,30px) !important; }
+@media (max-width:900px) { .layout { grid-template-columns:1fr !important; min-height:0; } .panel { min-height:0; } }
+
+
+/* v13: Team Builder compacto y equilibrado */
+.app { padding: clamp(12px,1.4vw,22px) clamp(14px,2.2vw,34px) 24px !important; }
+.top { margin-bottom: 14px !important; }
+.layout { grid-template-columns: minmax(340px, .88fr) minmax(0, 1.12fr) !important; align-items:start !important; gap: clamp(12px,1.2vw,20px) !important; min-height:0 !important; }
+.panel { min-height:0 !important; height:auto !important; padding: clamp(15px,1.35vw,22px) !important; border-radius:18px !important; }
+.panel-head { margin-bottom:10px !important; }
+.field { gap:5px !important; margin-bottom:9px !important; }
+input, select { padding:8px 10px !important; border-radius:9px !important; }
+.cards { gap:8px !important; }
+.mon-card { padding:7px !important; border-radius:13px !important; }
+.mon-card.active { padding:6px !important; }
+.mon-card img { height:clamp(72px,6.3vw,104px) !important; }
+.mon-name { font-size:13px !important; }
+.editor-top { gap:12px !important; margin-bottom:10px !important; }
+.editor-top img { width:clamp(72px,6.5vw,100px) !important; height:clamp(72px,6.5vw,100px) !important; }
+.editor-top h3 { font-size:20px !important; }
+.section-label { margin:12px 0 7px !important; }
+.stats { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap:7px 12px !important; }
+.stat-control { gap:6px !important; }
+.stat-control input[type=number] { width:52px !important; }
+.total-row { margin-top:9px !important; padding:9px 11px !important; }
+.total-row strong { font-size:17px !important; }
+.moves { gap:7px !important; }
+.moves input { min-width:0 !important; }
+.footer-actions { margin-top:11px !important; }
+.note { margin-top:8px !important; }
+@media (min-width:1450px) {
+  .layout { grid-template-columns:minmax(380px,.82fr) minmax(0,1.18fr) !important; }
+  .cards { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media (max-width:900px) {
+  .layout { grid-template-columns:1fr !important; }
+  .stats { grid-template-columns:repeat(2,minmax(0,1fr)) !important; }
+}
+@media (max-width:520px) {
+  .stats { grid-template-columns:1fr !important; }
+  .top { align-items:flex-start !important; flex-direction:column !important; }
+}
+
+
+/* v14 — Rediseño visual profesional del Team Builder */
+:root{
+ --bg:#080d17;--panel:#111a29;--panel2:#172438;--line:#26364b;
+ --text:#edf4fb;--muted:#91a2b8;--green:#63e6ad;--red:#ff788b;--blue:#77b7ff;
+}
+body{background:radial-gradient(ellipse at 50% -18%,#203b4b 0,transparent 46%),linear-gradient(180deg,#0a1220 0%,#080d17 70%);color:var(--text);font-size:14px}
+.app{padding:22px clamp(18px,2.4vw,42px) 30px!important;max-width:1920px!important;margin:0 auto!important}
+.top{padding:4px 2px 18px;border-bottom:1px solid #26364b;margin-bottom:20px!important}
+.logo{width:54px;height:54px;border-radius:17px;background:linear-gradient(145deg,#69e7b4,#76b6ff);box-shadow:0 8px 26px #62e5ad25;font-size:27px}
+.eyebrow{letter-spacing:.22em;font-size:10px;color:#75e8b8}
+.title{font-size:clamp(25px,2.4vw,34px);letter-spacing:-.055em;font-weight:850}
+.sub{font-size:12px;color:#9aacc2}
+.reg-tag{background:#142c2b;border-color:#285c4b;color:#9af0ca;padding:7px 12px;font-weight:700}
+button{border-radius:10px;padding:9px 13px;background:#1a2a3e;border-color:#31465f;transition:background .16s,border-color .16s,transform .16s}
+button:hover{border-color:#67dfae;background:#20384a;transform:translateY(-1px)}
+button.primary{background:linear-gradient(135deg,#70e8b7,#55cfa1);color:#082018;box-shadow:0 5px 16px #59d7a222}
+input,select{background:#0b1421;border:1px solid #2b3d53;border-radius:9px;color:#f0f5fb;padding:9px 11px}
+input:focus,select:focus{border-color:#68dcae;box-shadow:0 0 0 3px #68dcae18}
+.layout{grid-template-columns:minmax(350px,.88fr) minmax(0,1.12fr)!important;gap:18px!important;align-items:start!important}
+.panel{background:linear-gradient(155deg,rgba(20,32,49,.98),rgba(14,23,37,.99));border:1px solid #2b3d52;border-radius:17px;padding:20px!important;box-shadow:0 18px 48px #0003,inset 0 1px #ffffff08}
+.panel-head{padding-bottom:13px;border-bottom:1px solid #29394e;margin-bottom:15px!important}
+.panel h2{font-size:16px;font-weight:800;letter-spacing:-.02em}
+.count{background:#1b2b3c;border:1px solid #30445a;padding:5px 9px;border-radius:20px;color:#b9c9d9;font-weight:700}
+.field{gap:6px;margin-bottom:12px!important}
+.field label{font-size:10px;letter-spacing:.09em;color:#a6b7ca}
+.tabs{padding:4px;background:#0b1421;border:1px solid #26384e;border-radius:12px;gap:4px}
+.tabs button{border:0;background:transparent;color:#9bacc0;border-radius:8px;padding:8px}
+.tabs button.active{background:#1c3c36;color:#8ef0c2;box-shadow:inset 0 0 0 1px #326d58}
+.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px!important}
+.mon-card{background:linear-gradient(160deg,#142237,#101a2a);border:1px solid #2b3e55;border-radius:14px;padding:9px!important;box-shadow:inset 0 1px #ffffff06;transition:all .16s}
+.mon-card:hover{border-color:#5a9c8b;background:#182b3d;transform:translateY(-2px)}
+.mon-card.active{background:linear-gradient(155deg,#173b36,#14283a);border:1px solid #67e2b0;box-shadow:0 0 0 2px #67e2b01b,0 8px 22px #0002;padding:8px!important}
+.mon-card img{height:clamp(78px,7vw,112px)!important;filter:drop-shadow(0 7px 9px #0007)}
+.mon-card .num{background:#26384d;color:#c4d2df;padding:3px 6px;border-radius:6px;top:7px;left:7px}
+.mon-name{font-size:13px;font-weight:800;margin-top:3px}
+.mon-item{font-size:10px;color:#91a6ba}
+.list-row{background:#101d2d;border:1px solid #2a3b50;border-radius:12px;padding:8px 10px}
+.list-row:hover{background:#182a3c}
+.editor-top{background:linear-gradient(110deg,#142b35,#17243a);border:1px solid #2b4652;border-radius:14px;padding:10px 14px;margin-bottom:14px!important}
+.editor-top img{width:92px!important;height:92px!important}
+.editor-top h3{font-size:21px;font-weight:850;letter-spacing:-.035em}
+.section-label{font-size:10px;letter-spacing:.14em;color:#75e5b7;margin:15px 0 8px!important}
+.nature-effect{margin-top:7px}
+.pill{padding:5px 9px;font-size:10px}
+.stats{gap:9px 14px!important}
+.stats>div{background:#0e1928;border:1px solid #26384d;border-radius:11px;padding:9px 10px}
+.stat-head{font-size:11px;color:#c5d2df}
+.stat-control input[type=range]{accent-color:#69dfae}
+.stat-control input[type=number]{background:#152438;border-color:#344b62;border-radius:7px;width:50px}
+.bar{height:5px;background:#26384d;margin-top:7px}
+.bar i{background:linear-gradient(90deg,#4cc99a,#7cbcff);border-radius:10px}
+.total-row{background:linear-gradient(90deg,#12342e,#132a32);border:1px solid #285747;border-radius:11px;padding:10px 12px}
+.total-row strong{color:#8bf0c2}
+.moves{gap:8px}
+.move-field{background:#0e1928;border:1px solid #283b50;border-radius:9px;padding:5px 8px}
+.move-field input{border:0;background:transparent;padding:5px 3px;box-shadow:none!important}
+.footer-actions{gap:8px;margin-top:13px!important}
+.note{line-height:1.55;color:#8fa3b9}
+.status{color:#83e9bb}
+.results{background:#0c1625;border-color:#3a536d;border-radius:12px}
+.result:hover{background:#1b3045}
+@media(min-width:1500px){.layout{grid-template-columns:minmax(410px,.88fr) minmax(0,1.12fr)!important}.panel{padding:22px 24px!important}}
+@media(max-width:900px){.layout{grid-template-columns:1fr!important}.panel{padding:16px!important}}
+@media(max-width:520px){.app{padding:12px!important}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.top-actions{width:100%}.top-actions button{flex:1}}
+
+
+/* v17 navigation drawer */
+.menu-wrap{position:relative;z-index:1000}.menu-button{width:46px;height:42px;border-radius:11px;background:#17263d;border:1px solid #38506d;color:#edf3ff;font-size:23px;display:grid;place-items:center}.menu-drawer{display:none;position:absolute;right:0;top:50px;width:245px;padding:9px;background:#111d30;border:1px solid #344966;border-radius:14px;box-shadow:0 18px 45px #0009}.menu-drawer.open{display:grid;gap:6px}.menu-drawer a{display:flex;align-items:center;gap:10px;padding:12px;border-radius:9px;text-decoration:none;color:#edf3ff;background:#192940;font-weight:750}.menu-drawer a:hover,.menu-drawer a.active{background:#173a32;color:#83e8bc}.menu-drawer small{display:block;color:#9aabc8;font-weight:400;font-size:10px}.top{position:relative;display:grid;grid-template-columns:minmax(220px,1fr) auto auto;align-items:center;gap:14px}.top-actions{justify-content:flex-end;align-items:center}.menu-wrap{justify-self:end}.menu-button{flex:0 0 46px;min-width:46px;min-height:42px;position:relative;z-index:1001}.menu-drawer{z-index:1002}@media(max-width:850px){.top{grid-template-columns:1fr auto}.top-actions{grid-column:1/-1;grid-row:2;justify-content:flex-start}.menu-wrap{grid-column:2;grid-row:1}}
+
+/* Navegación principal siempre visible */
+@media(max-width:600px){}
+
+.menu-drawer{max-height:min(80vh,520px);overflow-y:auto;z-index:2000}
+.menu-drawer a{display:flex;align-items:center;gap:10px;min-height:48px}
+.menu-drawer .menu-icon{flex:0 0 22px;text-align:center}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="logo">◉</div><div><div class="eyebrow">POKÉMON CHAMPIONS</div><div class="title">TEAM BUILDER</div><div class="sub">Constructor de equipos · Catálogo M-D · SP · Nivel 50</div></div></div>
+ <div class="top-actions"><span class="reg-tag">Regulación M-D · Catálogo actualizado</span><button class="ghost" id="exportBtn">Exportar copia</button><button class="ghost" id="importBtn">Importar copia</button><input id="importFile" type="file" accept="application/json" hidden></div><div class="menu-wrap"><button class="menu-button" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button><nav class="menu-drawer" id="mainMenu" aria-label="Navegación principal"><a href="inicio.html"><span class="menu-icon">⌂</span><span>Inicio<small>Portada principal</small></span></a><a href="index.html" class="active" aria-current="page"><span class="menu-icon">▦</span><span>Team Builder<small>Crear y editar equipos</small></span></a><a href="calculadora.html"><span class="menu-icon">⚔</span><span>Calculadora<small>Calcular daños y enfrentamientos</small></span></a><a href="analizador-combates.html"><span class="menu-icon">◈</span><span>Analizador de combates<small>Preparar enfrentamientos</small></span></a><a href="calculos-guardados.html"><span class="menu-icon">▤</span><span>Cálculos guardados<small>Consultar tus pruebas</small></span></a><a href="velocidades.html"><span class="menu-icon">⚡</span><span>Velocidades<small>Tabla y comparación</small></span></a></nav></div>
+</header>
+<div class="layout">
+<section class="panel">
+ <div class="panel-head"><h2>Mi equipo</h2><span class="count" id="teamCount">6 / 6 Pokémon</span></div>
+ <div class="field"><label for="teamName">Nombre del equipo</label><input id="teamName" value="Equipo principal"></div>
+ <div class="tabs"><button class="active" id="cardsTab">Tarjetas</button><button id="listTab">Lista</button></div>
+ <div id="roster"></div>
+ <div class="footer-actions"><button class="primary" id="duplicateBtn">＋ Duplicar equipo</button><button id="newTeamBtn">Nuevo equipo</button></div>
+ <div class="field" style="margin-top:14px"><label for="teamSelect">Equipos guardados</label><select id="teamSelect"></select></div>
+ <div class="note">Se guarda automáticamente en este navegador. Exporta una copia JSON para hacer una copia de seguridad.</div>
+</section>
+<section class="panel">
+ <div class="panel-head"><h2>Ficha del Pokémon</h2><span class="count" id="selectedIndex">01 / 06</span></div>
+ <div class="editor-top"><img id="portrait" alt=""><div><h3 id="editorName">Regieleki</h3><p>Elige una especie, forma y configuración</p></div></div>
+ <div class="field picker">
+  <label for="pokemonSearch">Buscar Pokémon o forma · escribe para filtrar</label>
+  <input id="pokemonSearch" autocomplete="off" placeholder="Ej. Pika, Raichu, Garchomp Mega…">
+  <div class="results" id="pokemonResults"></div>
+ </div>
+ <div class="two">
+  <div class="field picker"><label for="itemSearch">Objeto equipado · escribe para buscar</label><input id="itemSearch" autocomplete="off" placeholder="Ej. Focus Sash, Life Orb…"><div class="results" id="itemResults"></div></div>
+  <div class="field"><label for="ability">Habilidad</label><input id="ability" placeholder="Habilidad"></div>
+ </div>
+ <div class="field">
+  <label for="nature">Naturaleza</label>
+  <select id="nature"></select>
+  <div class="nature-effect" id="natureEffect"></div>
+ </div>
+ <div class="section-label">DISTRIBUCIÓN SP</div>
+ <div class="sub">Máximo 32 por estadística · 66 SP en total</div>
+ <div class="stats" id="stats"></div>
+ <div class="total-row"><span>Total de SP utilizados</span><strong id="spTotal">66 / 66</strong></div>
+ <div class="section-label">MOVIMIENTOS</div>
+ <div class="moves" id="moves"></div>
+ <div class="footer-actions"><button class="ghost" id="resetMonBtn">Restaurar Pokémon original</button></div>
+ <div class="status" id="status" aria-live="polite"></div>
+</section>
+</div>
+<section class="panel team-analysis" aria-labelledby="analysisTitle"><div class="panel-head"><div class="analysis-heading"><div class="analysis-emblem">✦</div><div class="analysis-title-wrap"><span class="analysis-kicker">Team intelligence</span><h2 id="analysisTitle">Análisis de tipos</h2></div></div><span class="count">ACTUALIZACIÓN AUTOMÁTICA</span></div><p class="analysis-intro">Descubre cómo responde tu equipo ante cada tipo de ataque. Los valores muestran cuántos de tus Pokémon reciben ese multiplicador de daño.</p><div class="analysis-summary" id="analysisSummary"></div><div class="analysis-table-head"><strong>RESUMEN DEFENSIVO POR TIPO</strong><span>Daño recibido · multiplicador</span></div><div class="type-table-wrap"><table class="type-table"><thead><tr><th>Tipo atacante</th><th>×4</th><th>×2</th><th>×½</th><th>×¼</th><th>×0</th></tr></thead><tbody id="typeAnalysisRows"></tbody></table></div><div class="analysis-warning" id="analysisNote"></div></section>
+</div>
+<script src="calc/champions-pokedex.js"></script>
+<script>
+const TEAM_TYPE_CHART={"Normal": {"r": ["Roca", "Acero"], "i": ["Fantasma"]}, "Fuego": {"s": ["Planta", "Hielo", "Bicho", "Acero"], "r": ["Fuego", "Agua", "Roca", "Dragón"]}, "Agua": {"s": ["Fuego", "Tierra", "Roca"], "r": ["Agua", "Planta", "Dragón"]}, "Eléctrico": {"s": ["Agua", "Volador"], "r": ["Eléctrico", "Planta", "Dragón"], "i": ["Tierra"]}, "Planta": {"s": ["Agua", "Tierra", "Roca"], "r": ["Fuego", "Planta", "Veneno", "Volador", "Bicho", "Dragón", "Acero"]}, "Hielo": {"s": ["Planta", "Tierra", "Volador", "Dragón"], "r": ["Fuego", "Agua", "Hielo", "Acero"]}, "Lucha": {"s": ["Normal", "Hielo", "Roca", "Siniestro", "Acero"], "r": ["Veneno", "Volador", "Psíquico", "Bicho", "Hada"], "i": ["Fantasma"]}, "Veneno": {"s": ["Planta", "Hada"], "r": ["Veneno", "Tierra", "Roca", "Fantasma"], "i": ["Acero"]}, "Tierra": {"s": ["Fuego", "Eléctrico", "Veneno", "Roca", "Acero"], "r": ["Planta", "Bicho"], "i": ["Volador"]}, "Volador": {"s": ["Planta", "Lucha", "Bicho"], "r": ["Eléctrico", "Roca", "Acero"]}, "Psíquico": {"s": ["Lucha", "Veneno"], "r": ["Psíquico", "Acero"], "i": ["Siniestro"]}, "Bicho": {"s": ["Planta", "Psíquico", "Siniestro"], "r": ["Fuego", "Lucha", "Veneno", "Volador", "Fantasma", "Acero", "Hada"]}, "Roca": {"s": ["Fuego", "Hielo", "Volador", "Bicho"], "r": ["Lucha", "Tierra", "Acero"]}, "Fantasma": {"s": ["Psíquico", "Fantasma"], "r": ["Siniestro"], "i": ["Normal"]}, "Dragón": {"s": ["Dragón"], "r": ["Acero"], "i": ["Hada"]}, "Siniestro": {"s": ["Psíquico", "Fantasma"], "r": ["Lucha", "Siniestro", "Hada"]}, "Acero": {"s": ["Hielo", "Roca", "Hada"], "r": ["Fuego", "Agua", "Eléctrico", "Acero"]}, "Hada": {"s": ["Lucha", "Dragón", "Siniestro"], "r": ["Fuego", "Veneno", "Acero"]}};
+const CATALOG=["Abomasnow", "Absol", "Aegislash", "Aerodactyl", "Aggron", "Alakazam", "Alcremie", "Altaria", "Ampharos", "Annihilape", "Appletun", "Araquanid", "Arbok", "Arboliva", "Arcanine", "Arcanine-Hisui", "Archaludon", "Ariados", "Armarouge", "Aromatisse", "Audino", "Aurorus", "Avalugg", "Avalugg-Hisui", "Azumarill", "Banette", "Barbaracle", "Basculegion", "Bastiodon", "Baxcalibur", "Beartic", "Beedrill", "Bellibolt", "Blastoise", "Blaziken", "Camerupt", "Castform", "Ceruledge", "Chandelure", "Charizard", "Chesnaught", "Chimecho", "Cinderace", "Clawitzer", "Clefable", "Cobalion", "Cofagrigus", "Conkeldurr", "Corviknight", "Crabominable", "Cryogonal", "Decidueye", "Decidueye-Hisui", "Dedenne", "Delphox", "Diggersby", "Ditto", "Dondozo", "Dragalge", "Dragapult", "Dragonite", "Drampa", "Eelektross", "Emboar", "Emolga", "Empoleon", "Espathra", "Espeon", "Excadrill", "Falinks", "Farfetch'd", "Farigiraf", "Feraligatr", "Flamigo", "Flapple", "Flareon", "Florges", "Flygon", "Forretress", "Froslass", "Furfrou", "Gallade", "Garbodor", "Garchomp", "Gardevoir", "Garganacl", "Gengar", "Gholdengo", "Glaceon", "Glalie", "Glimmora", "Gliscor", "Gogoat", "Golisopod", "Golurk", "Goodra", "Goodra-Hisui", "Gourgeist", "Grafaiai", "Grapploct", "Greninja", "Grimmsnarl", "Grumpig", "Gyarados", "Hatterene", "Hawlucha", "Heatran", "Heliolisk", "Heracross", "Hippowdon", "Houndoom", "Houndstone", "Hydrapple", "Hydreigon", "Incineroar", "Indeedee", "Infernape", "Inteleon", "Jolteon", "Kangaskhan", "Kecleon", "Kingambit", "Kleavor", "Klefki", "Kommo-o", "Krookodile", "Latias", "Latios", "Leafeon", "Liepard", "Lopunny", "Lucario", "Luxray", "Lycanroc", "Mabosstiff", "Machamp", "Malamar", "Mamoswine", "Manectric", "Maushold", "Mawile", "Medicham", "Meganium", "Meowscarada", "Meowstic", "Metagross", "Milotic", "Mimikyu", "Morpeko", "Mr. Mime", "Mr. Rime", "Mudsdale", "Musharna", "Ninetales", "Ninetales-Alola", "Noivern", "Oranguru", "Orthworm", "Overqwil", "Palafin", "Pangoro", "Passimian", "Pawmot", "Pelipper", "Perrserker", "Persian", "Persian-Alola", "Pidgeot", "Pikachu", "Pincurchin", "Pinsir", "Politoed", "Polteageist", "Porygon-Z", "Primarina", "Pyroar", "Quaquaval", "Qwilfish", "Raichu", "Raichu-Alola", "Rampardos", "Regice", "Regidrago", "Regieleki", "Regigigas", "Regirock", "Registeel", "Reuniclus", "Rhyperior", "Rillaboom", "Roserade", "Rotom", "Runerigus", "Sableye", "Salamence", "Salazzle", "Samurott", "Samurott-Hisui", "Sandaconda", "Sceptile", "Scizor", "Scolipede", "Scovillain", "Scrafty", "Serperior", "Seviper", "Sharpedo", "Simipour", "Simisage", "Simisear", "Sinistcha", "Sirfetch'd", "Skarmory", "Skeledirge", "Slowbro", "Slowbro-Galar", "Slowking", "Slowking-Galar", "Slurpuff", "Sneasler", "Snorlax", "Spiritomb", "Squawkabilly", "Staraptor", "Starmie", "Steelix", "Stunfisk", "Stunfisk-Galar", "Swalot", "Swampert", "Sylveon", "Talonflame", "Tatsugiri", "Tauros", "Tauros-Paldea-Combat-Breed", "Terrakion", "Thievul", "Tinkaton", "Torkoal", "Torterra", "Toucannon", "Toxapex", "Toxicroak", "Toxtricity", "Trevenant", "Tsareena", "Typhlosion", "Typhlosion-Hisui", "Tyranitar", "Tyrantrum", "Umbreon", "Vanilluxe", "Vaporeon", "Venusaur", "Victreebel", "Vileplume", "Virizion", "Vivillon", "Volcarona", "Watchog", "Weavile", "Whimsicott", "Wigglytuff", "Wyrdeer", "Zangoose", "Zoroark", "Zoroark-Hisui", "Venusaur-Mega", "Charizard-Mega-X", "Charizard-Mega-Y", "Blastoise-Mega", "Beedrill-Mega", "Pidgeot-Mega", "Raichu-Mega-X", "Raichu-Mega-Y", "Clefable-Mega", "Alakazam-Mega", "Victreebel-Mega", "Slowbro-Mega", "Gengar-Mega", "Kangaskhan-Mega", "Starmie-Mega", "Pinsir-Mega", "Gyarados-Mega", "Aerodactyl-Mega", "Dragonite-Mega", "Meganium-Mega", "Feraligatr-Mega", "Ampharos-Mega", "Steelix-Mega", "Scizor-Mega", "Heracross-Mega", "Skarmory-Mega", "Houndoom-Mega", "Tyranitar-Mega", "Sceptile-Mega", "Blaziken-Mega", "Swampert-Mega", "Gardevoir-Mega", "Sableye-Mega", "Mawile-Mega", "Aggron-Mega", "Medicham-Mega", "Manectric-Mega", "Sharpedo-Mega", "Camerupt-Mega", "Altaria-Mega", "Banette-Mega", "Chimecho-Mega", "Absol-Mega", "Absol-Mega-Z", "Glalie-Mega", "Salamence-Mega", "Metagross-Mega", "Latias-Mega", "Latios-Mega", "Staraptor-Mega", "Lopunny-Mega", "Garchomp-Mega", "Garchomp-Mega-Z", "Lucario-Mega", "Lucario-Mega-Z", "Abomasnow-Mega", "Gallade-Mega", "Froslass-Mega", "Heatran-Mega", "Emboar-Mega", "Excadrill-Mega", "Audino-Mega", "Scolipede-Mega", "Scrafty-Mega", "Eelektross-Mega", "Chandelure-Mega", "Golurk-Mega", "Chesnaught-Mega", "Delphox-Mega", "Greninja-Mega", "Pyroar-Mega", "Floette-Mega", "Meowstic-Male-Mega", "Malamar-Mega", "Barbaracle-Mega", "Dragalge-Mega", "Hawlucha-Mega", "Crabominable-Mega", "Golisopod-Mega", "Drampa-Mega", "Falinks-Mega", "Scovillain-Mega", "Glimmora-Mega", "Tatsugiri-Curly-Mega", "Tatsugiri-Droopy-Mega", "Tatsugiri-Stretchy-Mega", "Baxcalibur-Mega", "Greninja-Battle-Bond", "Tatsugiri-Droopy-Form", "Tatsugiri-Stretchy-Form", "Basculegion-Hembra", "Hippowdon-Hembra", "Indeedee-Hembra", "Meowstic-Hembra", "Pyroar-Hembra", "Staraptor-Hembra", "Vileplume-Hembra", "Blaziken-Hembra"];
+const ITEMS=["Cheri Berry", "Chesto Berry", "Pecha Berry", "Rawst Berry", "Aspear Berry", "Leppa Berry", "Oran Berry", "Persim Berry", "Lum Berry", "Sitrus Berry", "Occa Berry", "Passho Berry", "Wacan Berry", "Rindo Berry", "Yache Berry", "Chople Berry", "Kebia Berry", "Shuca Berry", "Coba Berry", "Payapa Berry", "Tanga Berry", "Charti Berry", "Kasib Berry", "Haban Berry", "Colbur Berry", "Babiri Berry", "Chilan Berry", "Bright Powder", "White Herb", "Quick Claw", "Mental Herb", "Choice Band", "King's Rock", "Silver Powder", "Focus Band", "Scope Lens", "Metal Coat", "Leftovers", "Light Ball", "Soft Sand", "Hard Stone", "Miracle Seed", "Black Glasses", "Black Belt", "Magnet", "Mystic Water", "Sharp Beak", "Poison Barb", "Never-Melt Ice", "Spell Tag", "Twisted Spoon", "Charcoal", "Dragon Fang", "Silk Scarf", "Shell Bell", "Leek", "Wide Lens", "Muscle Band", "Wise Glasses", "Expert Belt", "Light Clay", "Life Orb", "Toxic Orb", "Flame Orb", "Focus Sash", "Zoom Lens", "Metronome", "Iron Ball", "Icy Rock", "Smooth Rock", "Heat Rock", "Damp Rock", "Choice Scarf", "Shed Shell", "Big Root", "Choice Specs", "Rocky Helmet", "Air Balloon", "Red Card", "Binding Band", "Eject Button", "Normal Gem", "Weakness Policy", "Assault Vest", "Gengarite", "Gardevoirite", "Ampharosite", "Venusaurite", "Charizardite X", "Blastoisinite", "Blazikenite", "Medichamite", "Houndoominite", "Aggronite", "Banettite", "Tyranitarite", "Scizorite", "Pinsirite", "Aerodactylite", "Lucarionite", "Abomasite", "Kangaskhanite", "Gyaradosite", "Absolite", "Charizardite Y", "Alakazite", "Heracronite", "Mawilite", "Manectite", "Garchompite", "Latiasite", "Latiosite", "Roseli Berry", "Swampertite", "Sceptilite", "Sablenite", "Altarianite", "Galladite", "Audinite", "Metagrossite", "Sharpedonite", "Slowbronite", "Steelixite", "Pidgeotite", "Glalitite", "Cameruptite", "Lopunnite", "Salamencite", "Beedrillite", "Adrenaline Orb", "Terrain Extender", "Electric Seed", "Psychic Seed", "Misty Seed", "Grassy Seed", "Mirror Herb", "Fairy Feather", "Clefablite", "Victreebelite", "Starminite", "Dragoninite", "Meganiumite", "Feraligite", "Skarmorite", "Froslassite", "Heatranite", "Emboarite", "Excadrite", "Scolipite", "Scraftinite", "Eelektrossite", "Chandelurite", "Chesnaughtite", "Delphoxite", "Greninjite", "Pyroarite", "Floettite", "Malamarite", "Barbaracite", "Dragalgite", "Hawluchanite", "Drampanite", "Falinksite", "Raichunite X", "Raichunite Y", "Chimechite", "Absolite Z", "Staraptite", "Garchompite Z", "Lucarionite Z", "Golurkite", "Meowsticite", "Crabominite", "Golisopite", "Scovillainite", "Baxcalibrite", "Tatsugirinite", "Glimmoranite"];
+const NATURES={"Hardy": [null, null], "Lonely": ["Ataque", "Defensa"], "Brave": ["Ataque", "Velocidad"], "Adamant": ["Ataque", "At. Especial"], "Naughty": ["Ataque", "Def. Especial"], "Bold": ["Defensa", "Ataque"], "Docile": [null, null], "Relaxed": ["Defensa", "Velocidad"], "Impish": ["Defensa", "At. Especial"], "Lax": ["Defensa", "Def. Especial"], "Timid": ["Velocidad", "Ataque"], "Hasty": ["Velocidad", "Defensa"], "Serious": [null, null], "Jolly": ["Velocidad", "At. Especial"], "Naive": ["Velocidad", "Def. Especial"], "Modest": ["At. Especial", "Ataque"], "Mild": ["At. Especial", "Defensa"], "Quiet": ["At. Especial", "Velocidad"], "Bashful": [null, null], "Rash": ["At. Especial", "Def. Especial"], "Calm": ["Def. Especial", "Ataque"], "Gentle": ["Def. Especial", "Defensa"], "Sassy": ["Def. Especial", "Velocidad"], "Careful": ["Def. Especial", "At. Especial"], "Quirky": [null, null]};
+const ORIGINAL=[{"name": "Regieleki", "item": "Life Orb", "ability": "Transistor", "nature": "Modest", "sp": [2, 0, 0, 32, 0, 32], "moves": ["Protect", "Thunderbolt", "Electroweb", "Volt Switch"], "sprite": 894}, {"name": "Garchomp", "item": "Choice Scarf", "ability": "Rough Skin", "nature": "Jolly", "sp": [2, 32, 0, 0, 0, 32], "moves": ["Dragon Claw", "Stomping Tantrum", "Rock Slide", "Poison Jab"], "sprite": 445}, {"name": "Froslass", "item": "Froslassite", "ability": "Snow Warning", "nature": "Timid", "sp": [26, 0, 0, 16, 0, 24], "moves": ["Protect", "Blizzard", "Aurora Veil", "Shadow Ball"], "sprite": 478}, {"name": "Sneasler", "item": "Grassy Seed", "ability": "Unburden", "nature": "Adamant", "sp": [32, 10, 6, 0, 1, 17], "moves": ["Protect", "Close Combat", "Dire Claw", "Rock Slide"], "sprite": 903}, {"name": "Rillaboom", "item": "Assault Vest", "ability": "Grassy Surge", "nature": "Adamant", "sp": [32, 5, 1, 0, 20, 8], "moves": ["Fake Out", "Grassy Glide", "High Horsepower", "Wood Hammer"], "sprite": 812}, {"name": "Heatran", "item": "Leftovers", "ability": "Flash Fire", "nature": "Modest", "sp": [32, 0, 28, 0, 0, 6], "moves": ["Protect", "Heat Wave", "Substitute", "Earth Power"], "sprite": 485}];
+const STAT_NAMES=["PS","Ataque","Defensa","At. Especial","Def. Especial","Velocidad"];
+const clone=x=>JSON.parse(JSON.stringify(x));
+const $=id=>document.getElementById(id);
+let teams=[makeTeam("Equipo principal",ORIGINAL)],activeTeam=0,selected=0,mode="cards",searchFocus=-1;
+function makeTeam(name,mons){return {id:(crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random())),name,mons:clone(mons)}}
+function currentTeam(){return teams[activeTeam]}
+function currentMon(){return currentTeam().mons[selected]}
+function persist(){try{localStorage.setItem("champions-team-builder-v2",JSON.stringify({teams,activeTeam,selected}))}catch(e){}}
+function norm(s){return (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"")}
+function slug(s){return (s||"").toLowerCase().replace(/['’]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
+function imageUrl(name){return `https://play.pokemonshowdown.com/sprites/home/${slug(name)}.png`}
+function setPokemonImage(img,name){
+ const genderSprite={
+  "Basculegion-Hembra":"basculegion-f",
+  "Hippowdon-Hembra":"hippowdon-f",
+  "Indeedee-Hembra":"indeedee-f",
+  "Meowstic-Hembra":"meowstic-f",
+  "Pyroar-Hembra":"pyroar-f"
+ };
+ const spriteName=genderSprite[name]||slug(name);
+ const candidates=[spriteName,slug(name).replace(/-mega-([xyz])$/,"-mega$1"),slug(name).replace(/-mega$/,"-mega"),slug(name).replace(/-battle-bond$/,""),slug(name).replace(/-(?:curly|droopy|stretchy)-form$/,"")];
+ const unique=[...new Set(candidates)];let n=0;
+ img.style.opacity="1";img.style.visibility="visible";
+ img.onerror=()=>{n++;if(n<unique.length){img.src=`https://play.pokemonshowdown.com/sprites/home/${unique[n]}.png`}else{img.onerror=null;img.style.visibility="hidden"}};
+ img.src=`https://play.pokemonshowdown.com/sprites/home/${unique[0]}.png`;
+}
+function itemImageCandidates(item){
+ const base=slug(item);
+ const compact=base.replace(/-/g,"");
+ const candidates=[
+  `https://play.pokemonshowdown.com/sprites/itemicons/${base}.png`,
+  `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/${base}.png`,
+  `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mega-stones/${base}.png`,
+  `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/${compact}.png`
+ ];
+ return [...new Set(candidates)];
+}
+function setItemImage(img,item){
+ const candidates=itemImageCandidates(item);let index=0;
+ img.style.visibility="visible";
+ img.onerror=()=>{
+  index++;
+  if(index<candidates.length)img.src=candidates[index];
+  else{img.onerror=null;img.style.visibility="hidden"}
+ };
+ img.src=candidates[0];
+}
+function renderRoster(){
+ const root=$("roster");root.innerHTML="";
+ if(mode==="cards"){const grid=document.createElement("div");grid.className="cards";currentTeam().mons.forEach((m,i)=>{const b=document.createElement("button");b.className="mon-card"+(i===selected?" active":"");const img=document.createElement("img");img.alt=m.name;setPokemonImage(img,m.name);const num=document.createElement("span");num.className="num";num.textContent="0"+(i+1);const name=document.createElement("span");name.className="mon-name";name.textContent=m.name;b.append(num,img,name);b.onclick=()=>selectMon(i);grid.appendChild(b)});root.appendChild(grid)}
+ else{const list=document.createElement("div");list.className="list";currentTeam().mons.forEach((m,i)=>{const b=document.createElement("button");b.className="list-row";const img=document.createElement("img");setPokemonImage(img,m.name);const info=document.createElement("span");info.className="info";const strong=document.createElement("strong");strong.textContent=`0${i+1} · ${m.name}`;const small=document.createElement("small");small.textContent=m.nature;info.append(strong,small);b.append(img,info,document.createTextNode("›"));b.onclick=()=>selectMon(i);list.appendChild(b)});root.appendChild(list)}
+ $("teamCount").textContent=`${currentTeam().mons.length} / 6 Pokémon`;$("teamName").value=currentTeam().name;renderTeams();renderTypeAnalysis();
+}
+function selectMon(i){selected=i;renderRoster();renderEditor();persist()}
+
+function getPokemonTypes(name){const dex=window.CHAMPIONS_POKEDEX||{};const key=s=>norm(String(s||''));let entry=dex[name]||Object.entries(dex).find(([k,v])=>key(k)===key(name)||key(v.name)===key(name))?.[1];if(!entry){const target=key(name);entry=Object.entries(dex).find(([k,v])=>key(k).includes(target)||target.includes(key(k))||key(v.name).includes(target))?.[1]}return entry&&Array.isArray(entry.types)?entry.types:[]}
+function renderTypeAnalysis(){const valid=currentTeam().mons.map(m=>({name:m.name,types:getPokemonTypes(m.name)}));const rows=document.getElementById('typeAnalysisRows');if(!rows)return;rows.innerHTML='';const unknown=valid.filter(m=>!m.types.length).map(m=>m.name);const summary={weak:0,resist:0,immune:0};Object.entries(TEAM_TYPE_CHART).forEach(([attack,chart])=>{const counts={4:0,2:0,0.5:0,0.25:0,0:0};valid.forEach(mon=>{if(!mon.types.length)return;let mult=1;mon.types.forEach(def=>{if(chart.i?.includes(def))mult=0;else if(mult!==0&&chart.s?.includes(def))mult*=2;else if(mult!==0&&chart.r?.includes(def))mult*=0.5});if(counts[mult]!==undefined)counts[mult]++});summary.weak+=counts[2]+counts[4];summary.resist+=counts[0.5]+counts[0.25];summary.immune+=counts[0];const tr=document.createElement('tr');const td=document.createElement('td');const chip=document.createElement('span');chip.className='type-chip type-'+({'Normal':'normal','Fuego':'fuego','Agua':'agua','Eléctrico':'electrico','Planta':'planta','Hielo':'hielo','Lucha':'lucha','Veneno':'veneno','Tierra':'tierra','Volador':'volador','Psíquico':'psiquico','Bicho':'bicho','Roca':'roca','Fantasma':'fantasma','Dragón':'dragon','Siniestro':'siniestro','Acero':'acero','Hada':'hada'}[attack]||'normal');chip.textContent=attack;td.appendChild(chip);tr.appendChild(td);[4,2,0.5,0.25,0].forEach(mult=>{const cell=document.createElement('td');cell.textContent=counts[mult]||'—';if(mult>=2&&counts[mult])cell.className='bad';if(mult>0&&mult<1&&counts[mult])cell.className='good';if(mult===0&&counts[mult])cell.className='immune';tr.appendChild(cell)});rows.appendChild(tr)});const box=document.getElementById('analysisSummary');box.innerHTML='';[['Casos de debilidad','weak'],['Casos de resistencia','resist'],['Inmunidades','immune'],['Sin tipo detectado','unknown']].forEach(([label,key])=>{const item=document.createElement('div');item.className='analysis-stat';const b=document.createElement('b');b.textContent=key==='unknown'?unknown.length:summary[key];if(key==='weak')b.className='bad';if(key==='resist')b.className='good';if(key==='immune')b.className='immune';const span=document.createElement('span');span.textContent=label;item.append(b,span);box.appendChild(item)});document.getElementById('analysisNote').textContent=unknown.length?'No se ha podido identificar el tipo de: '+unknown.join(', ')+'. Esos Pokémon no cuentan en la tabla.':'Los números indican cuántos Pokémon reciben ese multiplicador; una misma fila puede contar varios Pokémon.'}
+
+function showNature(){
+ const m=currentMon(),effect=NATURES[m.nature]||[null,null],box=$("natureEffect");box.innerHTML="";
+ if(effect[0]){const up=document.createElement("span");up.className="pill up";up.textContent="▲ +10% "+effect[0];box.appendChild(up)}
+ if(effect[1]){const down=document.createElement("span");down.className="pill down";down.textContent="▼ −10% "+effect[1];box.appendChild(down)}
+ if(!effect[0]){const neutral=document.createElement("span");neutral.className="pill neutral";neutral.textContent="Sin cambios en estadísticas";box.appendChild(neutral)}
+}
+function renderEditor(){
+ const m=currentMon();$("selectedIndex").textContent=`0${selected+1} / 06`;$("editorName").textContent=m.name;setPokemonImage($("portrait"),m.name);$("portrait").style.background="transparent";$("portrait").style.border="0";
+ $("pokemonSearch").value=m.name;$("itemSearch").value=m.item||"";$("ability").value=m.ability||"";
+ $("nature").value=m.nature||"Serious";showNature();
+ const stats=$("stats");stats.innerHTML="";
+ m.sp.forEach((value,i)=>{const row=document.createElement("div");row.innerHTML=`<div class="stat-head"><span>${STAT_NAMES[i]}</span><strong>${value} / 32</strong></div><div class="stat-control"><input type="range" min="0" max="32" step="1" value="${value}"><input type="number" min="0" max="32" step="1" value="${value}"></div><div class="bar"><i style="width:${value/32*100}%"></i></div>`;const [range,num]=row.querySelectorAll("input");const change=v=>{const others=m.sp.reduce((a,x,j)=>a+(j===i?0:x),0);const next=Math.max(0,Math.min(32,66-others,Math.round(Number(v)||0)));m.sp[i]=next;persist();renderEditor();renderRoster()};range.oninput=()=>change(range.value);num.onchange=()=>change(num.value);stats.appendChild(row)});
+ const total=m.sp.reduce((a,b)=>a+b,0);$("spTotal").textContent=`${total} / 66`;$("spTotal").style.color=total===66?"var(--green)":"#ffcf78";
+ const moves=$("moves");moves.innerHTML="";m.moves.forEach((move,i)=>{const f=document.createElement("div");f.className="field move-field";const label=document.createElement("b");label.textContent=String(i+1);const input=document.createElement("input");input.value=move;input.setAttribute("aria-label",`Movimiento ${i+1}`);input.oninput=()=>{m.moves[i]=input.value;persist()};f.append(label,input);moves.appendChild(f)});
+}
+function renderTeams(){const s=$("teamSelect");s.innerHTML="";teams.forEach((t,i)=>{const o=document.createElement("option");o.value=i;o.textContent=t.name||`Equipo ${i+1}`;s.appendChild(o)});s.value=activeTeam}
+function save(){persist();$("status").textContent="Cambios guardados automáticamente."}
+function selectSpecies(name){const m=currentMon();m.name=name;m.sprite=null;renderEditor();renderRoster();$("pokemonResults").classList.remove("open");$("pokemonSearch").value=name;persist();$("status").textContent=name+" seleccionado."}
+function renderPokemonResults(query){
+ const box=$("pokemonResults");box.innerHTML="";const q=norm(query);if(!q){box.classList.remove("open");return}
+ const matches=CATALOG.filter(n=>norm(n).includes(q)).slice(0,12);
+ if(!matches.length){const p=document.createElement("div");p.className="sub";p.style.padding="12px";p.textContent="No hay coincidencias en el catálogo M-D.";box.appendChild(p)}
+ matches.forEach(name=>{const b=document.createElement("button");b.className="result";const img=document.createElement("img");img.alt="";setPokemonImage(img,name);const txt=document.createElement("span");const strong=document.createElement("strong");strong.textContent=name;const small=document.createElement("small");small.textContent=name.toLowerCase().includes("mega")?"Forma Mega disponible":"Disponible en el catálogo M-D";txt.append(strong,small);b.append(img,txt);b.onclick=()=>selectSpecies(name);box.appendChild(b)});
+ box.classList.add("open");
+}
+$("pokemonSearch").addEventListener("input",e=>renderPokemonResults(e.target.value));
+$("pokemonSearch").addEventListener("focus",e=>{if(e.target.value!==currentMon().name)e.target.select();renderPokemonResults(e.target.value)});
+$("pokemonSearch").addEventListener("keydown",e=>{if(e.key==="Escape")$("pokemonResults").classList.remove("open");if(e.key==="Enter"){const first=$("pokemonResults").querySelector("button.result");if(first){e.preventDefault();first.click()}}});
+document.addEventListener("click",e=>{if(!e.target.closest(".picker"))$("pokemonResults").classList.remove("open")});
+function selectItem(item){
+ currentMon().item=item;
+ $("itemSearch").value=item;
+ $("itemResults").classList.remove("open");
+ renderRoster();persist();$("status").textContent=item+" seleccionado.";
+}
+function renderItemResults(query){
+ const box=$("itemResults");box.innerHTML="";const q=norm(query);
+ if(!q){box.classList.remove("open");return}
+ const matches=ITEMS.filter(item=>norm(item).includes(q)).slice(0,14);
+ if(!matches.length){const p=document.createElement("div");p.className="sub";p.style.padding="12px";p.textContent="No hay objetos que coincidan.";box.appendChild(p)}
+ matches.forEach(item=>{
+  const b=document.createElement("button");b.className="result";
+  const icon=document.createElement("img");icon.alt="";icon.style.cssText="width:48px;height:48px;object-fit:contain;background:transparent;flex:none";setItemImage(icon,item);
+  const txt=document.createElement("span");const strong=document.createElement("strong");strong.textContent=item;
+  const small=document.createElement("small");small.textContent="Objeto disponible en el catálogo";
+  txt.append(strong,small);b.append(icon,txt);b.onclick=()=>selectItem(item);box.appendChild(b);
+ });
+ box.classList.add("open");
+}
+$("itemSearch").addEventListener("input",e=>{
+ currentMon().item=e.target.value;renderRoster();persist();renderItemResults(e.target.value);
+});
+$("itemSearch").addEventListener("focus",e=>{if(e.target.value!==currentMon().item)e.target.select();renderItemResults(e.target.value)});
+$("itemSearch").addEventListener("keydown",e=>{
+ if(e.key==="Escape")$("itemResults").classList.remove("open");
+ if(e.key==="Enter"){const first=$("itemResults").querySelector("button.result");if(first){e.preventDefault();first.click()}}
+});
+document.addEventListener("click",e=>{
+ if(!e.target.closest(".picker")){$("pokemonResults").classList.remove("open");$("itemResults").classList.remove("open")}
+});
+Object.keys(NATURES).forEach(n=>{const o=document.createElement("option");o.value=n;o.textContent=n;$("nature").appendChild(o)});
+$("nature").addEventListener("change",e=>{currentMon().nature=e.target.value;showNature();persist();save()});
+$("ability").addEventListener("input",e=>{currentMon().ability=e.target.value;persist()});
+$("teamName").addEventListener("input",e=>{currentTeam().name=e.target.value;renderTeams();persist()});
+$("cardsTab").onclick=()=>{mode="cards";$("cardsTab").classList.add("active");$("listTab").classList.remove("active");renderRoster()};
+$("listTab").onclick=()=>{mode="list";$("listTab").classList.add("active");$("cardsTab").classList.remove("active");renderRoster()};
+$("duplicateBtn").onclick=()=>{teams.push(makeTeam(currentTeam().name+" (copia)",currentTeam().mons));switchTeam(teams.length-1);$("status").textContent="Equipo duplicado."};
+$("newTeamBtn").onclick=()=>{const blank=Array.from({length:6},()=>({name:"Pikachu",item:"",ability:"",nature:"Serious",sp:[0,0,0,0,0,0],moves:["","","",""]}));teams.push(makeTeam("Nuevo equipo",blank));switchTeam(teams.length-1);$("status").textContent="Equipo nuevo creado. Edita cada uno de sus seis espacios."};
+$("teamSelect").onchange=e=>switchTeam(Number(e.target.value));
+function switchTeam(i){activeTeam=i;selected=0;renderRoster();renderEditor();persist()}
+$("resetMonBtn").onclick=()=>{if(confirm("¿Restaurar este espacio a los datos originales del Excel?")){currentTeam().mons[selected]=clone(ORIGINAL[selected]);renderRoster();renderEditor();persist();$("status").textContent="Pokémon restaurado."}};
+$("exportBtn").onclick=()=>{const blob=new Blob([JSON.stringify({teams,activeTeam,selected},null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="champions-team-builder-backup.json";a.click();URL.revokeObjectURL(a.href)};
+$("importBtn").onclick=()=>$("importFile").click();
+$("importFile").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!Array.isArray(d.teams)||!d.teams.length)throw Error();teams=d.teams;activeTeam=Math.min(d.activeTeam||0,teams.length-1);selected=0;renderTeams();renderRoster();renderEditor();persist();$("status").textContent="Copia importada."}catch(err){alert("No se pudo importar esta copia.")}e.target.value=""};
+try{const d=JSON.parse(localStorage.getItem("champions-team-builder-v2")||"null");if(d&&Array.isArray(d.teams)&&d.teams.length){teams=d.teams;activeTeam=Math.min(d.activeTeam||0,teams.length-1);selected=Math.min(d.selected||0,5)}}catch(e){}
+renderTeams();renderRoster();renderEditor();
+</script>
+<script>
+(()=>{const b=document.getElementById("menuToggle"),m=document.getElementById("mainMenu");if(b&&m){b.addEventListener("click",()=>{const o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});document.addEventListener("click",e=>{if(!e.target.closest(".menu-wrap")){m.classList.remove("open");b.setAttribute("aria-expanded","false");}});}})();
+</script></body></html>

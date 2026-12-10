@@ -1,0 +1,52 @@
+POKEMON CHAMPIONS APP v44
+
+Correccion del motor de calculo: ahora se resuelven las formas de Champions con los identificadores internos del motor (incluidas Mega-Charizard Y y las formas macho/hembra de Basculegion). Se mantienen las estadisticas, tipos y habilidades del catalogo Champions.
+
+El catalogo incluye 535 movimientos; se ha comprobado que los 535 se pueden instanciar y recorrer por el motor de daño. Los movimientos de estado no producen daño directo, y algunos movimientos con efectos especiales pueden requerir una implementacion mecanica especifica adicional.
+
+Ejecuta Iniciar_Pokemon_Champions.bat. Esta version usa el puerto 8793.
+
+
+VERSION 45 - Integración de tipos propios de Champions: el motor conserva su especie base interna, pero recibe los tipos del catálogo Champions (incluidas formas) en lugar de heredar tipos genéricos incorrectos. Los movimientos de estado se etiquetan como tales en el resumen. Puerto local: 8798.
+
+
+Corrección v51: el total de Velocidad se recalcula al cambiar de especie y el multiplicador del Pañuelo Elegido se aplica sobre la nueva estadística, no sobre el valor guardado del Pokémon anterior.
+
+
+NUEVO EN v51: pestaña Cálculos guardados. Desde la calculadora, selecciona un movimiento; el botón «Guardar este cálculo» aparece también dentro del resultado detallado. La biblioteca permite filtrar por equipo, consultar detalles, duplicar y eliminar registros. Los equipos del Team Builder permanecen independientes.
+
+
+VERSION 52 - Correccion del bloqueo al seleccionar movimientos. El observador del panel de resultados ahora vigila solo los cambios directos, evitando un ciclo infinito al rellenar el selector de equipos. Se conserva el puerto 8798 para reutilizar los equipos y datos guardados en la version 49.
+
+
+VERSION 54 - Nueva portada de inicio. El lanzador abre inicio.html; desde la portada se accede a Team Builder, Calculadora y Cálculos guardados. Los menús de las cuatro secciones enlazan entre sí.
+
+NUEVO EN LA VERSION 55: apartado Tabla de velocidades con buscador, ordenacion por columnas y valores importados del documento de velocidades proporcionado. Acceso desde el menu y desde Inicio.
+
+
+VERSION 56 - Navegacion principal visible en todas las pantallas, con acceso directo a Velocidades sin depender del menu de tres lineas.
+
+
+VERSION 57: La navegación queda en el menú lateral derecho (botón ☰). Incluye Inicio, Team Builder, Calculadora, Cálculos guardados y Velocidades. Se elimina la barra horizontal adicional.
+
+
+PREPARACION COMPETITIVA - CATALOGO LOCAL Y CARGA EN BLOQUE
+- Abre Preparacion competitiva desde el menu.
+- La primera pestana contiene el catalogo local de equipos M-D y fichas detalladas.
+- Puedes pegar muchos equipos de Showdown en el importador en bloque. Se agrupan de seis Pokemon en seis Pokemon y se guardan en este navegador.
+- Usa "Guardar catalogo en JSON" para hacer una copia de seguridad del catalogo.
+- El boton "Buscar hasta 100 equipos M-D" intenta recopilar fichas publicas desde el servidor local. Requiere Internet y que la app se haya iniciado con Iniciar_Pokemon_Champions.bat. Si la fuente bloquea la consulta, el catalogo local sigue funcionando.
+- Los equipos pegados sin jugador/torneo se etiquetan como "Equipo importado" y "Sin puesto indicado"; no se inventa esa informacion.
+- Los repartos se guardan literalmente como EV/SP indicado.
+
+
+CATALOGO LOCAL DE 101 EQUIPOS RECONSTRUIDO DESDE TU ARCHIVO
+- La pestaña Equipos del meta incluye 101 registros completos, agrupados de seis Pokemon en seis.
+- Se han leído 606 sets individuales y se han conservado los cuatro movimientos, objeto, habilidad, naturaleza, nivel y reparto que aparecían en el archivo.
+- 9 sets no incluían línea de EV/reparto; se muestran como no indicados.
+- El archivo contiene 2 pares de equipos exactamente repetidos. Los 101 registros se conservan y los duplicados se marcan. Hay 99 composiciones diferentes.
+- El archivo no proporciona nombre de jugador, torneo ni puesto; la aplicación no inventa esos datos.
+- Los equipos están incluidos localmente en js/metavgc-md-teams.js. No hace falta abrir MetaVGC ni descargar el catálogo externo.
+- El botón Usar como rival envía los seis integrantes a la segunda pestaña.
+
+- 12 sets no incluian nivel y 9 no incluian linea de reparto; ambos campos se muestran como no indicados.
