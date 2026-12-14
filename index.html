@@ -685,7 +685,199 @@ body { overflow:hidden; }
 @media(max-width:760px){.home-language-control{margin-left:auto}.menu-language-control{display:flex!important}}
 </style>
 
-</head>
+<style id="app-mobile-responsive">
+/* Responsive móvil/tablet: navegación táctil, columnas fluidas y sin desbordamiento horizontal. */
+*,*::before,*::after{box-sizing:border-box}
+html{width:100%;max-width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{width:100%;max-width:100%;overflow-x:hidden}
+img,svg,canvas,video{max-width:100%;height:auto}
+input,select,textarea,button{max-width:100%;font-size:16px}
+button,a,[role="button"]{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+@media(max-width:900px){
+  body{overflow-y:auto!important}
+  .app{width:100%!important;max-width:100%!important;height:auto!important;min-height:100vh!important;min-height:100dvh!important;overflow:visible!important;padding-left:clamp(10px,3vw,18px)!important;padding-right:clamp(10px,3vw,18px)!important}
+  .layout,.builder-layout,.builder-workspace,.dashboard-grid,.tool-grid,.content-grid{grid-template-columns:minmax(0,1fr)!important;min-width:0!important;height:auto!important;min-height:0!important;overflow:visible!important}
+  .panel,.card,.section,.config-panel,.stats-panel,.roster-panel{min-width:0!important;max-width:100%!important;height:auto!important;max-height:none!important;overflow:visible!important}
+  .top{min-width:0!important;flex-wrap:wrap!important;gap:10px!important}
+  .top-actions{flex-wrap:wrap!important;max-width:100%}
+  .top-actions button{flex:1 1 auto}
+  .builder-workspace{display:grid!important;grid-template-columns:minmax(0,1fr)!important}
+  .roster-panel{display:block!important}
+  #roster{overflow:visible!important}
+  #roster .cards,.cards{grid-template-columns:repeat(3,minmax(0,1fr))!important;height:auto!important}
+  #roster .mon-card,.mon-card{height:auto!important;min-height:110px!important}
+  .team-meta-row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .team-meta-actions{grid-column:1/-1!important;flex-wrap:wrap!important}
+  .config-panel .moves{grid-template-columns:minmax(0,1fr)!important}
+  .stat-preview-layout,.detail-grid,.analysis-grid,.two-column{grid-template-columns:minmax(0,1fr)!important}
+  .stat-radar{max-width:340px!important;margin:auto!important}
+  .table-wrap,.table-scroll,.results-table,.data-table-wrap{max-width:100%;overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+  table{min-width:560px}
+  .menu-drawer{position:absolute!important;max-width:calc(100vw - 24px)!important}
+  .nav,.champions-app-nav,.tabs{max-width:100%;overflow-x:auto!important;flex-wrap:nowrap!important;-webkit-overflow-scrolling:touch}
+  .nav a,.champions-app-nav a,.tabs button{flex:0 0 auto}
+}
+@media(max-width:600px){
+  .app{padding:10px 10px 24px!important;gap:10px!important}
+  .top{display:flex!important;align-items:center!important;justify-content:space-between!important}
+  .brand{min-width:0!important;flex:1 1 190px}
+  .brand .title,.top .title{font-size:clamp(20px,6vw,27px)!important;overflow-wrap:anywhere}
+  .top .sub{font-size:10px!important}
+  .logo{width:40px!important;height:40px!important;flex-basis:40px!important}
+  .top-actions{width:100%!important;display:flex!important;gap:7px!important}
+  .top-actions button{min-height:42px!important;padding:9px 10px!important}
+  .panel{padding:12px!important;border-radius:15px!important}
+  .panel-head{flex-wrap:wrap!important;align-items:flex-start!important}
+  .panel h2{font-size:16px!important}
+  input,select,textarea{min-height:42px!important;padding:9px 10px!important}
+  button{min-height:42px!important;padding:9px 12px!important}
+  .cards,#roster .cards{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  .mon-card,#roster .mon-card{min-height:104px!important;padding:8px!important}
+  .mon-card img,#roster .mon-card img{height:74px!important;max-height:74px!important}
+  .team-meta-row{grid-template-columns:minmax(0,1fr)!important}
+  .team-meta-actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .team-meta-actions button{width:100%!important;white-space:normal!important}
+  .config-panel .move-field{grid-template-columns:22px 50px minmax(0,1fr) 46px 24px!important;gap:4px!important}
+  .config-panel .move-field input{min-width:0!important;font-size:16px!important}
+  .move-results,.ability-results,.results{max-width:calc(100vw - 48px)!important;max-height:40vh!important;overflow-y:auto!important}
+  .stat-preview-row{grid-template-columns:65px minmax(40px,1fr) 38px!important}
+  .analysis-summary{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .analysis-table,.data-table{font-size:11px!important}
+  .footer-actions{flex-wrap:wrap!important}
+  .footer-actions button{flex:1 1 130px}
+}
+@media(max-width:380px){
+  .app{padding-left:8px!important;padding-right:8px!important}
+  .panel{padding:10px!important}
+  .cards,#roster .cards{gap:6px!important}
+  .mon-card .mon-name{font-size:10px!important}
+  .config-panel .move-field{grid-template-columns:20px minmax(0,1fr) 42px 22px!important}
+  .config-panel .move-number{display:none!important}
+  .config-panel .move-category{font-size:8px!important}
+  .analysis-summary{grid-template-columns:1fr 1fr!important}
+}
+
+/* Rediseño de ficha y controles: conserva la paleta original azul/verde. */
+.config-panel .field>label{display:block;margin-bottom:7px;font-size:10px;font-weight:850;letter-spacing:.07em;color:var(--muted);text-transform:uppercase}
+.config-panel input,.config-panel select{min-height:40px;border-radius:11px!important;border:1px solid var(--line)!important;background:var(--surface-2,#0b1726)!important;padding:9px 12px!important;font-weight:650}
+.config-panel .two{gap:10px!important}
+.config-panel .nature-effect{margin-top:8px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2,#0b1726);font-size:11px;font-weight:700}
+.config-panel .moves{gap:8px!important}
+.config-panel .move-field,.config-panel .move-row,.config-panel .move-item{border:1px solid var(--line)!important;border-radius:12px!important;background:var(--surface-2,#0b1726)!important;padding:7px!important}
+.config-panel .move-field input{min-height:34px!important}
+.stats-panel .editor-top{border:1px solid var(--line);border-radius:14px;background:var(--surface-2,#0b1726);padding:12px!important}
+.stats-panel .detail-grid{gap:12px!important}
+.stat-preview,.sp-distribution-panel{border:1px solid var(--line)!important;border-radius:14px!important;background:var(--surface-2,#0b1726)!important;padding:14px!important}
+.stat-preview-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.stat-view-switch{display:flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:10px;background:var(--panel,#101d2d)}
+.stat-view-switch button{border:0!important;border-radius:7px!important;padding:6px 13px!important;font-weight:800}
+.stat-view-switch button.active{background:var(--accent)!important;color:#071522!important}
+.stat-preview-row{min-height:29px;align-items:center}
+.stat-preview-track,.bar{border-radius:99px;overflow:hidden}
+.sp-distribution-panel .stats>div{padding:7px 0;border-bottom:1px solid var(--line)}
+.sp-distribution-panel .stat-control input[type=number]{width:48px;min-height:28px;border-radius:8px;background:var(--panel)!important}
+.team-analysis{border-radius:16px!important}
+.analysis-summary>*,.analysis-card{border-radius:12px!important}
+.mega-field{margin:10px 0 12px}
+.mega-field .sub{display:block;margin-top:5px;font-size:10px}
+@media(min-width:1050px){.stats-panel .detail-grid{grid-template-columns:minmax(0,1.55fr) minmax(280px,.9fr)!important}.stats-panel .stat-preview-layout{grid-template-columns:minmax(0,1fr) minmax(220px,.9fr)!important}}
+
+
+/* Componentes compactos con jerarquía visual inspirada en la referencia. */
+.roster-panel #roster .mon-card{border-radius:14px!important;border:1px solid var(--line)!important;overflow:hidden}
+.roster-panel #roster .mon-card.active,.roster-panel #roster .mon-card.selected{outline:2px solid var(--accent);outline-offset:1px}
+.config-panel .item-selected{display:flex;align-items:center;gap:8px;min-height:34px;padding:5px 8px;border:1px solid var(--line);border-radius:9px;background:var(--panel)}
+.config-panel .item-selected img{width:24px;height:24px;object-fit:contain}
+.config-panel .ability-picker input,.config-panel .item-picker input{padding-left:12px!important}
+.config-panel .nature-effect{display:flex;align-items:center;gap:7px;line-height:1.35}
+.config-panel .move-field{display:grid!important;grid-template-columns:28px 1fr 38px 28px;align-items:center;gap:7px!important}
+.config-panel .move-number{display:grid;place-items:center;width:25px;height:25px;border-radius:8px;background:var(--line);font-size:10px}
+.config-panel .move-type-badge{display:none}
+.config-panel .move-category{display:inline-flex;justify-content:center;align-items:center;min-height:27px;padding:4px 7px;border-radius:8px;background:var(--line);font-size:9px;font-weight:850}
+.config-panel .move-clear{width:27px;height:27px;border-radius:8px!important;padding:0!important}
+.stats-panel .editor-top img{width:112px!important;height:112px!important;object-fit:contain}
+.stats-panel .stat-preview-head strong{font-size:14px}
+.stats-panel .stat-preview-note{padding:8px 10px;border-radius:9px;background:var(--panel);font-size:10px;line-height:1.45}
+.stats-panel .sp-distribution-panel .total-row{margin-top:10px;padding:10px;border-radius:10px;background:var(--panel);font-weight:800}
+.team-analysis .analysis-heading{display:flex;align-items:center;gap:10px}
+.team-analysis .analysis-emblem{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--line);font-size:18px}
+.team-analysis .analysis-title-wrap small{display:block;color:var(--muted);margin-top:3px}
+.team-analysis .analysis-summary{gap:9px!important}
+.team-analysis .analysis-summary>*{padding:12px!important;border-radius:12px!important}
+
+
+/* Fichas visuales dinámicas para objeto, habilidad, naturaleza y movimientos. */
+.ability-selected,.nature-selected{display:flex;align-items:center;gap:9px;min-height:42px;margin-top:7px;padding:7px 10px;border:1px solid var(--line);border-radius:11px;background:var(--surface-2,#0b1726);font-size:12px;font-weight:800}
+.ability-selected .ability-symbol,.nature-selected .nature-symbol{display:grid;place-items:center;flex:none;width:29px;height:29px;border-radius:9px;background:var(--line);color:var(--accent);font-size:17px}
+.ability-selected .ability-symbol{background:rgba(99,207,164,.13);color:var(--green)}
+.nature-selected .nature-symbol{background:rgba(121,170,255,.13);color:#79aaff}
+.nature-effect .pill{min-height:30px;padding:5px 9px}
+.nature-effect .stat-glyph{display:grid;place-items:center;width:20px;height:20px;border-radius:6px;background:#ffffff12;font-size:12px}
+.config-panel .move-field{grid-template-columns:27px 24px minmax(0,1fr) 38px 28px!important}
+.config-panel .move-icon{display:grid;place-items:center;width:24px;height:24px;border-radius:8px;background:var(--line);color:var(--accent);font-size:15px;font-weight:900}
+.config-panel .move-field .move-type-badge{display:none!important}
+.config-panel .move-field .move-category{min-width:36px}
+.config-panel .item-selected{min-height:42px;margin-top:7px;padding:6px 10px;border-radius:11px}
+.config-panel .item-selected img{width:29px;height:29px;object-fit:contain}
+.config-panel .item-selected span{font-size:12px;font-weight:850}
+
+
+/* Los campos de búsqueda quedan libres; la selección persiste en la ficha inferior. */
+.config-panel .item-picker .item-selected,
+.config-panel .ability-picker .ability-selected,
+.config-panel .nature-selected{margin-top:8px;min-height:44px;border-radius:11px}
+.config-panel .item-picker #itemSearch,
+.config-panel .ability-picker #ability{margin-bottom:0}
+.config-panel .nature-selected{margin-top:8px}
+.config-panel .move-field .move-icon{font-family:"Apple Color Emoji","Segoe UI Emoji",sans-serif;font-size:17px}
+
+
+/* Ajuste compacto inspirado en la primera referencia: selección y búsqueda comparten espacio. */
+.config-panel .two{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;align-items:start}
+.config-panel .item-picker,.config-panel .ability-picker{display:grid!important;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 42px;row-gap:0;min-width:0}
+.config-panel .item-picker>label,.config-panel .ability-picker>label{grid-row:1;align-self:center;margin-bottom:6px!important}
+.config-panel .item-picker>#itemSearch,.config-panel .ability-picker>#ability{grid-row:2;grid-column:1;z-index:2;width:100%;height:42px;min-height:42px!important;margin:0!important}
+.config-panel .item-picker>#itemSelected,.config-panel .ability-picker>#abilitySelected{grid-row:2;grid-column:1;z-index:3;height:42px;min-height:42px!important;margin:0!important;padding:5px 10px!important;border-radius:11px;cursor:text}
+.config-panel .item-picker:not(.is-editing)>#itemSearch,.config-panel .ability-picker:not(.is-editing)>#ability{opacity:0;pointer-events:none}
+.config-panel .item-picker.is-editing>#itemSelected,.config-panel .ability-picker.is-editing>#abilitySelected{visibility:hidden}
+.config-panel .item-picker>#itemResults,.config-panel .ability-picker>#abilityResults{grid-row:3;grid-column:1}
+.config-panel .item-picker .item-selected img{width:27px!important;height:27px!important}
+.config-panel .ability-selected .ability-symbol,.config-panel .nature-selected .nature-symbol{width:27px;height:27px}
+.config-panel .field:has(>#nature){display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:9px;row-gap:6px;align-items:center}
+.config-panel .field:has(>#nature)>label{grid-column:1/-1;margin-bottom:0}
+.config-panel .field:has(>#nature)>#nature{grid-column:1;grid-row:2;width:100%;height:40px;min-height:40px!important}
+.config-panel .field:has(>#nature)>.nature-selected{grid-column:2;grid-row:2;min-width:112px;height:40px;min-height:40px!important;margin:0;padding:5px 8px!important;white-space:nowrap}
+.config-panel .field:has(>#nature)>.nature-effect{grid-column:1/-1;grid-row:3;display:flex;gap:6px;flex-wrap:wrap;margin:0}
+.config-panel .nature-effect .pill{min-height:27px;padding:4px 7px;font-size:10px}
+.config-panel .nature-effect .stat-glyph{width:17px;height:17px}
+.config-panel .move-field{grid-template-columns:23px 23px minmax(0,1fr) 48px 25px!important;gap:6px!important;min-height:42px!important;padding:5px 7px!important;border-radius:11px!important}
+.config-panel .move-field .move-number{width:22px;height:22px;font-size:9px}
+.config-panel .move-field .move-icon{width:22px;height:22px;font-size:14px}
+.config-panel .move-field .move-input-wrap input{height:31px;min-height:31px!important;padding:5px 8px!important;font-size:11px!important}
+.config-panel .move-field .move-category{min-width:42px;min-height:25px;padding:3px 5px;font-size:9px}
+.config-panel .move-field .move-clear{width:24px;height:24px;min-height:24px!important;font-size:15px}
+.config-panel .moves{gap:6px!important}
+.config-panel .mega-field{margin:8px 0 10px}
+.config-panel .mega-field select{height:38px;min-height:38px!important}
+@media(max-width:520px){.config-panel .two{grid-template-columns:1fr!important}.config-panel .field:has(>#nature)>.nature-selected{min-width:100px}}
+
+
+/* Naturaleza: un único control seleccionado, igual que objeto y habilidad. */
+.config-panel .nature-picker .nature-control{position:relative;display:grid;grid-template-columns:minmax(0,1fr);height:42px}
+.config-panel .nature-picker .nature-control>#nature,
+.config-panel .nature-picker .nature-control>#natureSelected{grid-column:1;grid-row:1;width:100%;height:42px;min-height:42px!important;margin:0!important;border-radius:11px!important}
+.config-panel .nature-picker .nature-control>#nature{z-index:2}
+.config-panel .nature-picker:not(.is-editing) .nature-control>#nature{opacity:0;pointer-events:none}
+.config-panel .nature-picker:not(.is-editing) .nature-control>#natureSelected{z-index:3;visibility:visible}
+.config-panel .nature-picker.is-editing .nature-control>#natureSelected{visibility:hidden}
+.config-panel .nature-control .nature-selected{display:flex;align-items:center;gap:9px;padding:6px 10px!important;border:1px solid var(--line);background:var(--surface-2,#0b1726);font-size:12px;font-weight:800;cursor:pointer}
+.config-panel .nature-control .nature-symbol{width:27px;height:27px;border-radius:8px}
+.config-panel .nature-picker .nature-effect{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.config-panel .move-field .move-icon{background:color-mix(in srgb,var(--move-type-color,#7da6c9) 20%,#101d2d)!important;color:var(--move-type-color,#7da6c9)!important;border:1px solid color-mix(in srgb,var(--move-type-color,#7da6c9) 55%,transparent);font-family:inherit;font-weight:900;font-size:15px}
+.config-panel .move-field .move-category{background:color-mix(in srgb,var(--move-type-color,#7da6c9) 17%,#101d2d)!important;color:var(--move-type-color,#7da6c9)!important;border:1px solid color-mix(in srgb,var(--move-type-color,#7da6c9) 35%,transparent)}
+.config-panel .move-field .move-type-badge{display:none!important}
+
+</style></head>
 <body>
 <div class="app">
 <header class="top">
@@ -712,12 +904,15 @@ body { overflow:hidden; }
 <label for="pokemonSearch">POKÉMON</label>
 <input autocomplete="off" id="pokemonSearch" placeholder="Ej. Pika, Raichu, Garchomp Mega…"/>
 <div class="results" id="pokemonResults"></div>
-</div><div class="two">
+</div><div class="field mega-field"><label for="megaEvolution">MEGA EVOLUCIÓN</label><select id="megaEvolution"><option value="">Sin megaevolución</option></select><small class="sub">Al elegir una Mega, se actualizarán la forma, la ficha y el sprite.</small></div><div class="two">
 <div class="field picker item-picker"><label for="itemSearch">OBJETO EQUIPADO</label><input autocomplete="off" id="itemSearch" placeholder="Ej. Focus Sash, Life Orb…"/><div class="item-selected" id="itemSelected"><img id="itemSelectedImage" alt=""/><span id="itemSelectedName">Sin objeto</span></div><div class="results" id="itemResults"></div></div>
-<div class="field picker ability-picker"><label for="ability">HABILIDAD</label><input autocomplete="off" id="ability" placeholder="Ej. Flower Veil, Intimidate…"/><div class="ability-results" id="abilityResults"></div></div>
-</div><div class="field">
+<div class="field picker ability-picker"><label for="ability">HABILIDAD</label><input autocomplete="off" id="ability" placeholder="Ej. Flower Veil, Intimidate…"/><div class="ability-selected" id="abilitySelected"><span class="ability-symbol">✦</span><span id="abilitySelectedName">—</span></div><div class="ability-results" id="abilityResults"></div></div>
+</div><div class="field nature-picker">
 <label for="nature">Naturaleza</label>
-<select id="nature"></select>
+<div class="nature-control">
+<select id="nature"><option value="">Seleccionar naturaleza…</option></select>
+<div class="nature-selected" id="natureSelected"><span class="nature-symbol">❖</span><span id="natureSelectedName">—</span></div>
+</div>
 <div class="nature-effect" id="natureEffect"></div>
 </div><div class="section-label">MOVIMIENTOS</div><div class="moves" id="moves"></div><div class="footer-actions"><button class="ghost" id="resetMonBtn">Restaurar Pokémon original</button></div><div aria-live="polite" class="status" id="status"></div></section><section class="panel stats-panel"><div class="panel-head"><h2>Ficha del Pokémon</h2><span class="count" id="selectedIndex">01 / 06</span></div><div class="editor-top"><img alt="" id="portrait"/><div><h3 id="editorName">Regieleki</h3><p>Elige una especie, forma y configuración</p></div></div><div class="detail-grid"><section aria-live="polite" class="stat-preview">
 <div class="stat-preview-head"><div><strong>Estadísticas base</strong><small>Valores base de la especie, sin SP ni naturaleza · El rombo muestra el valor final con SP y naturaleza · Nivel 50</small></div><span class="count" id="statsSpeciesLabel"></span></div>
@@ -850,7 +1045,10 @@ const TYPE_DISPLAY_NORMALIZED=Object.fromEntries(Object.entries(TYPE_DISPLAY_ES)
 function getPokemonTypes(name){
  const entry=getBuilderPokedexEntry(name);
  if(!entry||!Array.isArray(entry.types))return [];
- return entry.types.map(type=>TYPE_DISPLAY_ES[String(type).toLowerCase()]||TYPE_DISPLAY_NORMALIZED[norm(type)]||type);
+ return entry.types.map(type=>{
+  const es=TYPE_DISPLAY_ES[String(type).toLowerCase()]||TYPE_DISPLAY_NORMALIZED[norm(type)]||type;
+  return es;
+ });
 }
 function renderTypeAnalysis(){
  const all=currentTeam().mons.map(m=>({name:m.name,types:getPokemonTypes(m.name)}));
@@ -858,7 +1056,8 @@ function renderTypeAnalysis(){
  const box=document.getElementById('analysisSummary');if(!box)return;box.innerHTML='';
  const isTeam=analysisScope==="team";
  const title=document.getElementById('analysisTitle');
- if(title)title.textContent=isTeam?"Análisis de tipos del equipo":`Análisis de tipos · ${displaySpeciesName(currentMon().name)}`;
+ const en=window.appLanguage&&window.appLanguage()==="en";
+ if(title)title.textContent=isTeam?(en?"Team Type Analysis":"Análisis de tipos del equipo"):`${en?"Type Analysis":"Análisis de tipos"} · ${displaySpeciesName(currentMon().name)}`;
  const selectedBtn=document.getElementById('analysisScopeSelected'),teamBtn=document.getElementById('analysisScopeTeam');
  if(selectedBtn)selectedBtn.classList.toggle('active',!isTeam);
  if(teamBtn)teamBtn.classList.toggle('active',isTeam);
@@ -879,7 +1078,7 @@ function renderTypeAnalysis(){
   if(resist)buckets.resist.push(isTeam?`${attack} (${resist})`:attack);
   if(immune)buckets.immune.push(isTeam?`${attack} (${immune})`:attack);
  });
- const configs=[['Debilidades','weak','⚠'],['Resistencias','resist','▣'],['Inmunidades','immune','✦']];
+ const configs=en?[['Weaknesses','weak','⚠'],['Resistances','resist','▣'],['Immunities','immune','✦']]:[['Debilidades','weak','⚠'],['Resistencias','resist','▣'],['Inmunidades','immune','✦']];
  configs.forEach(([label,key,icon])=>{
   const card=document.createElement('div');card.className=`analysis-card ${key}`;
   const heading=document.createElement('div');heading.className='analysis-card-heading';
@@ -887,16 +1086,21 @@ function renderTypeAnalysis(){
   const title=document.createElement('strong');title.textContent=`${label} (${buckets[key].length})`;
   heading.append(mark,title);
   const text=document.createElement('div');text.className='analysis-card-types';
-  text.textContent=buckets[key].length?buckets[key].join(' · '):'Ningún tipo';
+  const typeEnglish={"Normal":"Normal","Fuego":"Fire","Agua":"Water","Eléctrico":"Electric","Planta":"Grass","Hielo":"Ice","Lucha":"Fighting","Veneno":"Poison","Tierra":"Ground","Volador":"Flying","Psíquico":"Psychic","Bicho":"Bug","Roca":"Rock","Fantasma":"Ghost","Dragón":"Dragon","Siniestro":"Dark","Acero":"Steel","Hada":"Fairy"};
+  const labels=en?buckets[key].map(v=>v.replace(/([^(]+)(\s\(\d+\))?/,(_,t,n)=>typeEnglish[t.trim()]||t.trim()+(n||""))):buckets[key];
+  text.textContent=labels.length?labels.join(' · '):(en?"No types":"Ningún tipo");
   card.append(heading,text);box.appendChild(card);
  });
  const unknown=valid.filter(m=>!m.types.length).map(m=>m.name);
- document.getElementById('analysisNote').textContent=unknown.length?'Tipos no disponibles para: '+unknown.join(', '):'';
+ document.getElementById('analysisNote').textContent=unknown.length?(en?'Types unavailable for: ':'Tipos no disponibles para: ')+unknown.join(', '):'';
 }
+function statGlyph(stat){return ({'PS':'♥','HP':'♥','Ataque':'⚔','Attack':'⚔','Defensa':'⬟','Defense':'⬟','At. Esp.':'✦','Sp. Atk':'✦','Def. Esp.':'◈','Sp. Def':'◈','Velocidad':'➤','Speed':'➤'})[stat]||'✦';}
 function showNature(){
- const m=currentMon(),effect=NATURES[m.nature]||[null,null],box=$("natureEffect");box.innerHTML="";
- if(effect[0]){const up=document.createElement("span");up.className="pill up";up.textContent="▲ Sube +10% "+effect[0];box.appendChild(up)}
- if(effect[1]){const down=document.createElement("span");down.className="pill down";down.textContent="▼ Baja −10% "+effect[1];box.appendChild(down)}
+ const m=currentMon(),effect=NATURES[m.nature]||[null,null],box=$("natureEffect");
+ const natureName=$("natureSelectedName");if(natureName)natureName.textContent=m.nature||"Serious";
+ box.innerHTML="";
+ if(effect[0]){const up=document.createElement("span");up.className="pill up";up.innerHTML=`<span class="stat-glyph">${statGlyph(effect[0])}</span><span>▲ Sube +10% ${effect[0]}</span>`;box.appendChild(up)}
+ if(effect[1]){const down=document.createElement("span");down.className="pill down";down.innerHTML=`<span class="stat-glyph">${statGlyph(effect[1])}</span><span>▼ Baja −10% ${effect[1]}</span>`;box.appendChild(down)}
  if(!effect[0]){const neutral=document.createElement("span");neutral.className="pill neutral";neutral.textContent="Sin cambios en estadísticas";box.appendChild(neutral)}
 }
 function speciesKeyForBuilder(name){
@@ -917,7 +1121,7 @@ function renderStatPreview(mon){
  const entry=getBuilderSpeciesData(mon.name),finalStats=calculateChampionsStats(mon);rows.innerHTML="";radar.innerHTML="";if(label)label.textContent=entry?displaySpeciesName(mon.name):"Datos no disponibles";
  if(!entry||!finalStats){rows.innerHTML='<div class="sub">No hay estadísticas base disponibles para esta forma.</div>';return;}
  const baseStats=entry.stats,baseMax=Math.max(150,...baseStats);
- // Las barras y los números de la izquierda son exclusivamente estadísticas base.
+ // Las barras y los números muestran la vista elegida: base o final.
  baseStats.forEach((v,i)=>{const row=document.createElement("div");row.className="stat-preview-row";const name=document.createElement("span");name.className="name";name.textContent=STAT_NAMES[i];const track=document.createElement("div");track.className="stat-preview-track";const fill=document.createElement("i");fill.style.width=`${Math.max(2,Math.min(100,v/baseMax*100))}%`;track.appendChild(fill);const value=document.createElement("span");value.className="vals";value.textContent=String(v);row.append(name,track,value);rows.appendChild(row);});
  // El radar sí utiliza los valores finales calculados con SP y naturaleza.
  const maxVal=Math.max(180,...finalStats),cx=180,cy=160,r=100;
@@ -926,15 +1130,27 @@ function renderStatPreview(mon){
  const labels=["PS","Ataque","Defensa","At. Esp.","Def. Esp.","Velocidad"];let axes="";labels.forEach((t,i)=>{const a=-Math.PI/2+i*Math.PI/3,x=cx+Math.cos(a)*(r+31),y=cy+Math.sin(a)*(r+31);axes+=`<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle">${t} ${finalStats[i]}</text>`;});
  radar.innerHTML=`<svg viewBox="0 0 360 320" role="img" aria-label="Estadísticas finales con SP y naturaleza: ${finalStats.join(", ")}"><g>${grid}<polygon points="${points.map(p=>p.join(",")).join(" ")}" fill="#9c72ff" fill-opacity=".26" stroke="#bb91ff" stroke-width="3"/>${points.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="#e3c9ff"/>`).join("")}${axes}</g></svg>`;
 }
+
+function megaBaseName(name){return String(name||'').replace(/-Mega(?:-[XYZ])?$/i,'');}
+function renderMegaEvolution(){
+ const select=$('megaEvolution');if(!select)return;const current=currentMon().name;const base=megaBaseName(current);
+ const forms=CATALOG.filter(n=>n.toLowerCase().startsWith((base+'-Mega').toLowerCase()));
+ select.innerHTML='<option value="">Sin megaevolución</option>';
+ forms.forEach(name=>{const o=document.createElement('option');o.value=name;o.textContent=displaySpeciesName(name).replace(/^.*?Mega/i,'Mega');select.appendChild(o);});
+ select.value=current.toLowerCase().includes('-mega')?current:'';
+ select.disabled=forms.length===0;select.title=forms.length?'Selecciona una forma Mega':'Este Pokémon no tiene una forma Mega en el catálogo';
+}
+$('megaEvolution')?.addEventListener('change',e=>{const target=e.target.value;if(target)selectSpecies(target);else{const current=currentMon().name;if(current.toLowerCase().includes('-mega'))selectSpecies(megaBaseName(current));else renderMegaEvolution();}});
 function renderEditor(){
- const m=currentMon();$("selectedIndex").textContent=`0${selected+1} / 06`;$("editorName").textContent=displaySpeciesName(m.name);setPokemonImage($("portrait"),m.name);$("portrait").style.background="transparent";$("portrait").style.border="0";
- $("pokemonSearch").value=m.name;$("itemSearch").value=m.item||"";renderSelectedItem(m);$("ability").value=m.ability||"";
- $("nature").value=m.nature||"Serious";showNature();
+ const m=currentMon();renderMegaEvolution();$("selectedIndex").textContent=`0${selected+1} / 06`;$("editorName").textContent=displaySpeciesName(m.name);setPokemonImage($("portrait"),m.name);$("portrait").style.background="transparent";$("portrait").style.border="0";
+ $("pokemonSearch").value=m.name;$("itemSearch").value="";renderSelectedItem(m);$("ability").value="";
+ const abilityName=$("abilitySelectedName");if(abilityName)abilityName.textContent=m.ability?displayCompetitiveName(m.ability):"Sin habilidad seleccionada";
+ $("nature").value="";showNature();
  renderStatPreview(m);
  const stats=$("stats");stats.innerHTML="";
  m.sp.forEach((value,i)=>{const row=document.createElement("div");row.innerHTML=`<div class="stat-head"><span>${STAT_NAMES[i]}</span><strong>${value} / 32 SP</strong></div><div class="stat-control"><input type="range" min="0" max="32" step="1" value="${value}"><input type="number" min="0" max="32" step="1" value="${value}"></div><div class="bar"><i style="width:${value/32*100}%"></i></div>`;const [range,num]=row.querySelectorAll("input");const change=v=>{const others=m.sp.reduce((a,x,j)=>a+(j===i?0:x),0);const next=Math.max(0,Math.min(32,66-others,Math.round(Number(v)||0)));m.sp[i]=next;persist();renderEditor();renderRoster()};range.oninput=()=>change(range.value);num.onchange=()=>change(num.value);stats.appendChild(row)});
  const total=m.sp.reduce((a,b)=>a+b,0);$("spTotal").textContent=`${total} / 66`;$("spTotal").style.color=total===66?"var(--green)":"#ffcf78";
- const moves=$("moves");moves.innerHTML="";m.moves.forEach((move,i)=>{const f=document.createElement("div");f.className="field move-field move-picker picker";f.dataset.moveIndex=String(i);const label=document.createElement("b");label.className="move-number";label.textContent=String(i+1).padStart(2,"0");const badge=document.createElement("span");badge.className="move-type-badge";badge.textContent="TIPO";const wrap=document.createElement("div");wrap.className="move-input-wrap";const input=document.createElement("input");input.value=move;input.placeholder="Buscar movimiento…";input.autocomplete="off";input.setAttribute("aria-label",`Buscar movimiento ${i+1}`);const results=document.createElement("div");results.className="move-results";results.id=`moveResults${i}`;const category=document.createElement("span");category.className="move-category";const clear=document.createElement("button");clear.type="button";clear.className="move-clear";clear.textContent="×";clear.title=`Vaciar movimiento ${i+1}`;clear.setAttribute("aria-label",`Vaciar movimiento ${i+1}`);clear.onclick=()=>{m.moves[i]="";input.value="";results.classList.remove("open");updateMoveDecorations(f,"");persist();$("status").textContent=`Movimiento ${i+1} vaciado.`};input.oninput=()=>{m.moves[i]=input.value;updateMoveDecorations(f,input.value);persist();renderMoveResults(i,input.value,results)};input.onfocus=()=>renderMoveResults(i,input.value,results);input.onkeydown=e=>{if(e.key==="Escape")results.classList.remove("open");if(e.key==="Enter"){const first=results.querySelector("button");if(first){e.preventDefault();first.click()}}};wrap.append(input,results);f.append(label,badge,wrap,category,clear);moves.appendChild(f);updateMoveDecorations(f,move)});
+ const moves=$("moves");moves.innerHTML="";m.moves.forEach((move,i)=>{const canonicalMove=window.appCanonicalCompetitiveName?window.appCanonicalCompetitiveName(move):move;m.moves[i]=canonicalMove;const f=document.createElement("div");f.className="field move-field move-picker picker";f.dataset.moveIndex=String(i);const label=document.createElement("b");label.className="move-number";label.textContent=String(i+1).padStart(2,"0");const badge=document.createElement("span");badge.className="move-type-badge";badge.textContent="TIPO";const moveIcon=document.createElement("span");moveIcon.className="move-icon";moveIcon.textContent="✦";const wrap=document.createElement("div");wrap.className="move-input-wrap";const input=document.createElement("input");input.value=window.appDisplayCompetitiveName?window.appDisplayCompetitiveName(canonicalMove):canonicalMove;input.placeholder="Buscar movimiento…";input.autocomplete="off";input.setAttribute("aria-label",`Buscar movimiento ${i+1}`);const results=document.createElement("div");results.className="move-results";results.id=`moveResults${i}`;const category=document.createElement("span");category.className="move-category";const clear=document.createElement("button");clear.type="button";clear.className="move-clear";clear.textContent="×";clear.title=`Vaciar movimiento ${i+1}`;clear.setAttribute("aria-label",`Vaciar movimiento ${i+1}`);clear.onclick=()=>{m.moves[i]="";input.value="";results.classList.remove("open");updateMoveDecorations(f,"");persist();$("status").textContent=`Movimiento ${i+1} vaciado.`};input.oninput=()=>{renderMoveResults(i,input.value,results)};input.onfocus=()=>renderMoveResults(i,input.value,results);input.onkeydown=e=>{if(e.key==="Escape")results.classList.remove("open");if(e.key==="Enter"){const first=results.querySelector("button");if(first){e.preventDefault();first.click()}}};wrap.append(input,results);f.append(label,moveIcon,badge,wrap,category,clear);moves.appendChild(f);updateMoveDecorations(f,canonicalMove)});
 }
 function getBuilderAbilityOptions(mon){
  const name=mon.name,key=speciesKeyForBuilder(name),roleSource=window.SHOWDOWN_ABILITY_OPTIONS||{};
@@ -945,36 +1161,40 @@ function getBuilderAbilityOptions(mon){
  const localEntry=getBuilderPokedexEntry(name);
  const localizedAbilities=localEntry&&Array.isArray(localEntry.abilities)?localEntry.abilities:[];
  localizedAbilities.forEach(a=>{if(!opts.some(x=>norm(x.name)===norm(a))){const alreadyHasChampionAbility=champAbilities.some(c=>opts.some(x=>norm(x.name)===norm(c)));if(!alreadyHasChampionAbility||localizedAbilities.length>1)opts.push({name:a,role:"Habilidad alternativa"});}});
- if(mon.ability&&!opts.some(x=>norm(x.name)===norm(mon.ability)))opts.unshift({name:mon.ability,role:"Personalizada"});
+ if(mon.ability&&!opts.some(x=>norm(canonicalCompetitiveName(x.name))===norm(canonicalCompetitiveName(mon.ability))))opts.unshift({name:mon.ability,role:"Personalizada"});
  return opts;
 }
 function renderAbilityResults(query){
- const box=$("abilityResults");if(!box)return;box.innerHTML="";const opts=getBuilderAbilityOptions(currentMon());const q=norm(query||"");const matches=opts.filter(a=>!q||norm(a.name).includes(q));
+ const box=$("abilityResults");if(!box)return;box.innerHTML="";const opts=getBuilderAbilityOptions(currentMon());const q=norm(query||"");const matches=opts.filter(a=>!q||norm(a.name).includes(q)||norm(displayCompetitiveName(canonicalCompetitiveName(a.name))).includes(q));
  if(!matches.length){const p=document.createElement("div");p.className="sub";p.style.padding="10px";p.textContent="No hay habilidades coincidentes para este Pokémon.";box.appendChild(p);}
- matches.forEach(a=>{const b=document.createElement("button");b.type="button";b.className="ability-result";const name=document.createElement("strong");name.textContent=a.name;const tag=document.createElement("small");tag.className="ability-role";tag.textContent=a.role;b.append(name,tag);b.onclick=()=>{currentMon().ability=a.name;$("ability").value=a.name;box.classList.remove("open");persist();$("status").textContent="Habilidad seleccionada: "+a.name;renderRoster();};box.appendChild(b);});
+ matches.forEach(a=>{const b=document.createElement("button");b.type="button";b.className="ability-result";const name=document.createElement("strong");name.textContent=displayCompetitiveName(canonicalCompetitiveName(a.name));const tag=document.createElement("small");tag.className="ability-role";tag.textContent=a.role;b.append(name,tag);b.onclick=()=>{const canonical=canonicalCompetitiveName(a.name);currentMon().ability=canonical;$("ability").value="";const selectedAbility=$("abilitySelectedName");if(selectedAbility)selectedAbility.textContent=displayCompetitiveName(canonical);box.classList.remove("open");$("ability").blur();persist();$("status").textContent=(window.appLanguage&&window.appLanguage()==="en"?"Ability selected: ":"Habilidad seleccionada: ")+displayCompetitiveName(canonical);renderRoster();};box.appendChild(b);});
  box.classList.toggle("open",document.activeElement===$("ability")&&matches.length>0);
 }
 function renderSelectedItem(mon){
  const row=$("itemSelected"),img=$("itemSelectedImage"),name=$("itemSelectedName");if(!row||!img||!name)return;
- const item=(mon&&mon.item||"").trim();row.classList.toggle("empty",!item);name.textContent=item||"Sin objeto";
+ const item=(mon&&mon.item||"").trim();row.classList.toggle("empty",!item);name.textContent=item?displayCompetitiveName(item):((window.appLanguage&&window.appLanguage()==="en")?"No item":"Sin objeto");
  if(item){img.style.display="block";setItemImage(img,item);}else{img.removeAttribute("src");img.style.display="none";}
 }
 function updateMoveDecorations(row,moveName){
  const data=(window.CHAMPIONS_MOVES||{})[moveName]||{};
- const typeNames={Normal:"Normal",Fire:"Fuego",Water:"Agua",Electric:"Eléctrico",Grass:"Planta",Ice:"Hielo",Fighting:"Lucha",Poison:"Veneno",Ground:"Tierra",Flying:"Volador",Psychic:"Psíquico",Bug:"Bicho",Rock:"Roca",Ghost:"Fantasma",Dragon:"Dragón",Dark:"Siniestro",Steel:"Acero",Fairy:"Hada"};
- const categoryNames={Physical:"Físico",Special:"Especial",Status:"Estado"};
- const badge=row.querySelector(".move-type-badge"),category=row.querySelector(".move-category"),clear=row.querySelector(".move-clear");
+ const en=window.appLanguage&&window.appLanguage()==="en";const typeNames=en?{Normal:"Normal",Fire:"Fire",Water:"Water",Electric:"Electric",Grass:"Grass",Ice:"Ice",Fighting:"Fighting",Poison:"Poison",Ground:"Ground",Flying:"Flying",Psychic:"Psychic",Bug:"Bug",Rock:"Rock",Ghost:"Ghost",Dragon:"Dragon",Dark:"Dark",Steel:"Steel",Fairy:"Fairy"}:{Normal:"Normal",Fire:"Fuego",Water:"Agua",Electric:"Eléctrico",Grass:"Planta",Ice:"Hielo",Fighting:"Lucha",Poison:"Veneno",Ground:"Tierra",Flying:"Volador",Psychic:"Psíquico",Bug:"Bicho",Rock:"Roca",Ghost:"Fantasma",Dragon:"Dragón",Dark:"Siniestro",Steel:"Acero",Fairy:"Hada"};
+ const categoryNames=en?{Physical:"Physical",Special:"Special",Status:"Status"}:{Physical:"Físico",Special:"Especial",Status:"Estado"};
+ const badge=row.querySelector(".move-type-badge"),category=row.querySelector(".move-category"),clear=row.querySelector(".move-clear"),icon=row.querySelector(".move-icon");
+ const moveIcons={Normal:"◎",Fire:"♨",Water:"◒",Electric:"ϟ",Grass:"❋",Ice:"❄",Fighting:"✊",Poison:"☣",Ground:"⌁",Flying:"≋",Psychic:"✦",Bug:"⬡",Rock:"◆",Ghost:"◌",Dragon:"⟠",Dark:"◐",Steel:"⛭",Fairy:"✧"};
+ const moveTypeColors={Normal:"#A8A878",Fire:"#F08030",Water:"#6890F0",Electric:"#F8D030",Grass:"#78C850",Ice:"#98D8D8",Fighting:"#C03028",Poison:"#A040A0",Ground:"#E0C068",Flying:"#A890F0",Psychic:"#F85888",Bug:"#A8B820",Rock:"#B8A038",Ghost:"#705898",Dragon:"#4860A8",Dark:"#705848",Steel:"#B8B8D0",Fairy:"#EE99AC"};
+ if(icon){icon.textContent=moveIcons[data.type]||"✦";icon.title=typeNames[data.type]||data.type||"Movimiento";icon.style.setProperty("--move-type-color",moveTypeColors[data.type]||"#7da6c9");icon.dataset.type=data.type||"";}
  const type=data.type||"";badge.textContent=typeNames[type]||(type?type:"TIPO");badge.dataset.type=type;badge.classList.toggle("is-empty",!type);
  category.textContent=categoryNames[data.category]||"";category.classList.toggle("is-empty",!data.category);
  clear.classList.toggle("is-visible",!!(moveName||"").trim());
 }
 function renderMoveResults(index,query,box){
  box.innerHTML="";const all=Object.keys(window.CHAMPIONS_MOVES||{}).filter(x=>x!=="(No Move)");const q=norm(query||"");if(!q){box.classList.remove("open");return;}
- const matches=all.filter(x=>norm(x).includes(q)).slice(0,12);
+ const matches=all.filter(x=>norm(x).includes(q)||norm(window.appDisplayCompetitiveName?window.appDisplayCompetitiveName(x):x).includes(q)).slice(0,12);
  if(!matches.length){const p=document.createElement("div");p.className="sub";p.style.padding="10px";p.textContent="No hay movimientos coincidentes.";box.appendChild(p);}
- matches.forEach(name=>{const b=document.createElement("button");b.type="button";b.className="move-result";const data=window.CHAMPIONS_MOVES[name]||{};const left=document.createElement("span");left.textContent=name;const right=document.createElement("small");right.textContent=[data.type||"",data.category||"",data.bp?`${data.bp} potencia`:""].filter(Boolean).join(" · ");b.append(left,right);b.onclick=()=>{currentMon().moves[index]=name;const row=box.closest(".move-field");const input=row.querySelector("input");input.value=name;updateMoveDecorations(row,name);box.classList.remove("open");persist();$("status").textContent="Movimiento seleccionado: "+name;};box.appendChild(b);});
+ matches.forEach(name=>{const b=document.createElement("button");b.type="button";b.className="move-result";const data=window.CHAMPIONS_MOVES[name]||{};const left=document.createElement("span");left.textContent=window.appDisplayCompetitiveName?window.appDisplayCompetitiveName(name):name;const right=document.createElement("small");const en=window.appLanguage&&window.appLanguage()==="en";const typeLabel=en?(data.type||""):(data.type==="Fire"?"Fuego":data.type==="Water"?"Agua":data.type==="Electric"?"Eléctrico":data.type==="Grass"?"Planta":data.type==="Ice"?"Hielo":data.type==="Fighting"?"Lucha":data.type==="Poison"?"Veneno":data.type==="Ground"?"Tierra":data.type==="Flying"?"Volador":data.type==="Psychic"?"Psíquico":data.type==="Bug"?"Bicho":data.type==="Rock"?"Roca":data.type==="Ghost"?"Fantasma":data.type==="Dragon"?"Dragón":data.type==="Dark"?"Siniestro":data.type==="Steel"?"Acero":data.type==="Fairy"?"Hada":data.type||"");const catLabel=en?(data.category||""):(data.category==="Physical"?"Físico":data.category==="Special"?"Especial":data.category==="Status"?"Estado":data.category||"");right.textContent=[typeLabel,catLabel,data.bp?(en?`${data.bp} power`:`${data.bp} potencia`):""].filter(Boolean).join(" · ");b.append(left,right);b.onclick=()=>{currentMon().moves[index]=name;const row=box.closest(".move-field");const input=row.querySelector("input");input.value=window.appDisplayCompetitiveName?window.appDisplayCompetitiveName(name):name;updateMoveDecorations(row,name);box.classList.remove("open");persist();$("status").textContent="Movimiento seleccionado: "+input.value;};box.appendChild(b);});
  box.classList.add("open");
 }
+document.addEventListener("app-language-changed",()=>{renderEditor();renderRoster();renderTypeAnalysis();});
 function renderTeams(){const s=$("teamSelect");s.innerHTML="";teams.forEach((t,i)=>{const o=document.createElement("option");o.value=i;o.textContent=t.name||`Equipo ${i+1}`;s.appendChild(o)});s.value=activeTeam}
 function save(){persist();$("status").textContent="Cambios guardados automáticamente."}
 function selectSpecies(name){const m=currentMon();m.name=name;m.sprite=null;renderEditor();renderRoster();$("pokemonResults").classList.remove("open");$("pokemonSearch").value=name;persist();$("status").textContent=name+" seleccionado."}
@@ -989,40 +1209,53 @@ $("pokemonSearch").addEventListener("input",e=>renderPokemonResults(e.target.val
 $("pokemonSearch").addEventListener("focus",e=>{if(e.target.value!==currentMon().name)e.target.select();renderPokemonResults(e.target.value)});
 $("pokemonSearch").addEventListener("keydown",e=>{if(e.key==="Escape")$("pokemonResults").classList.remove("open");if(e.key==="Enter"){const first=$("pokemonResults").querySelector("button.result");if(first){e.preventDefault();first.click()}}});
 document.addEventListener("click",e=>{if(!e.target.closest(".picker"))$("pokemonResults").classList.remove("open")});
+function canonicalCompetitiveName(value){
+ return window.appCanonicalCompetitiveName?window.appCanonicalCompetitiveName(value):value;
+}
+function displayCompetitiveName(value){
+ return window.appDisplayCompetitiveName?window.appDisplayCompetitiveName(value):value;
+}
 function selectItem(item){
- currentMon().item=item;
- $("itemSearch").value=item;
- $("itemResults").classList.remove("open");
- renderSelectedItem(currentMon());renderRoster();persist();$("status").textContent=item+" seleccionado.";
+ const canonical=canonicalCompetitiveName(item);
+ currentMon().item=canonical;
+ $("itemSearch").value="";
+ $("itemResults").classList.remove("open");$("itemSearch").blur();
+ renderSelectedItem(currentMon());renderRoster();persist();$("status").textContent=displayCompetitiveName(canonical)+" "+(window.appLanguage&&window.appLanguage()==="en"?"selected.":"seleccionado.");
 }
 function normalizeItemQuery(query){
- const raw=norm(query);
+ const canonical=canonicalCompetitiveName(String(query||"").trim());
+ const raw=norm(canonical);
  const aliases={rechui:"raichu",rechuitai:"raichunitey",raichunitei:"raichunitey",raichunitai:"raichunitey"};
  return aliases[raw]||raw;
 }
 function renderItemResults(query){
  const box=$("itemResults");box.innerHTML="";const q=normalizeItemQuery(query);
  if(!q){box.classList.remove("open");return}
- const matches=ITEMS.filter(item=>norm(item).includes(q)).sort((a,b)=>{
+ const matches=ITEMS.filter(item=>norm(item).includes(q)||norm(displayCompetitiveName(item)).includes(q)).sort((a,b)=>{
   const an=norm(a),bn=norm(b);
   const score=x=>x===q?0:(x.startsWith(q)?1:2);
   const raichuPriority=x=>(q==="raichu"||q==="raichunite")?(x==="raichunitey"?0:(x==="raichunitex"?1:2)):0;
   return score(an)-score(bn)||raichuPriority(an)-raichuPriority(bn)||an.length-bn.length||a.localeCompare(b);
  }).slice(0,14);
- if(!matches.length){const p=document.createElement("div");p.className="sub";p.style.padding="12px";p.textContent="No hay objetos que coincidan.";box.appendChild(p)}
+ if(!matches.length){const p=document.createElement("div");p.className="sub";p.style.padding="12px";p.textContent=(window.appLanguage&&window.appLanguage()==="en")?"No matching items.":"No hay objetos que coincidan.";box.appendChild(p)}
  matches.forEach(item=>{
   const b=document.createElement("button");b.className="result";
   const icon=document.createElement("img");icon.alt="";icon.style.cssText="width:48px;height:48px;object-fit:contain;background:transparent;flex:none";setItemImage(icon,item);
-  const txt=document.createElement("span");const strong=document.createElement("strong");strong.textContent=item;
-  const small=document.createElement("small");small.textContent="Objeto disponible en el catálogo";
+  const txt=document.createElement("span");const strong=document.createElement("strong");strong.textContent=displayCompetitiveName(item);
+  const small=document.createElement("small");small.textContent=(window.appLanguage&&window.appLanguage()==="en")?"Item available in catalogue":"Objeto disponible en el catálogo";
   txt.append(strong,small);b.append(icon,txt);b.onclick=()=>selectItem(item);box.appendChild(b);
  });
  box.classList.add("open");
 }
+$("itemSelected").addEventListener("click",()=>{$("itemSearch").focus();});
+$("natureSelected").addEventListener("click",()=>{$("nature").focus();});
+$("abilitySelected").addEventListener("click",()=>{$("ability").focus();});
 $("itemSearch").addEventListener("input",e=>{
- currentMon().item=e.target.value;renderRoster();persist();renderItemResults(e.target.value);
+ $("itemSearch").closest(".item-picker")?.classList.add("is-editing");
+ renderItemResults(e.target.value);
 });
-$("itemSearch").addEventListener("focus",e=>{if(e.target.value!==currentMon().item)e.target.select();renderItemResults(e.target.value)});
+$("itemSearch").addEventListener("blur",()=>{$("itemSearch").closest(".item-picker")?.classList.remove("is-editing");});
+$("itemSearch").addEventListener("focus",e=>{$("itemSearch").closest(".item-picker")?.classList.add("is-editing");e.target.value="";renderItemResults(e.target.value)});
 $("itemSearch").addEventListener("keydown",e=>{
  if(e.key==="Escape")$("itemResults").classList.remove("open");
  if(e.key==="Enter"){
@@ -1039,9 +1272,12 @@ document.addEventListener("click",e=>{
  if(!e.target.closest(".picker")){$("pokemonResults").classList.remove("open");$("itemResults").classList.remove("open")}
 });
 Object.keys(NATURES).forEach(n=>{const o=document.createElement("option");o.value=n;o.textContent=n;$("nature").appendChild(o)});
-$("nature").addEventListener("change",e=>{currentMon().nature=e.target.value;showNature();renderStatPreview(currentMon());persist();save()});
-$("ability").addEventListener("input",e=>{currentMon().ability=e.target.value;persist();renderAbilityResults(e.target.value);});
-$("ability").addEventListener("focus",e=>renderAbilityResults(e.target.value));
+$("nature").addEventListener("focus",()=>{$("nature").closest(".nature-picker")?.classList.add("is-editing");});
+$("nature").addEventListener("change",e=>{if(!e.target.value)return;currentMon().nature=e.target.value;showNature();e.target.value="";$("nature").blur();renderStatPreview(currentMon());persist();save()});
+$("nature").addEventListener("blur",()=>{$("nature").closest(".nature-picker")?.classList.remove("is-editing");});
+$("ability").addEventListener("input",e=>{$("ability").closest(".ability-picker")?.classList.add("is-editing");renderAbilityResults(e.target.value);});
+$("ability").addEventListener("focus",e=>{$("ability").closest(".ability-picker")?.classList.add("is-editing");e.target.value="";renderAbilityResults(e.target.value);});
+$("ability").addEventListener("blur",()=>{$("ability").closest(".ability-picker")?.classList.remove("is-editing");});
 $("ability").addEventListener("keydown",e=>{if(e.key==="Escape")$("abilityResults").classList.remove("open");if(e.key==="Enter"){const first=$("abilityResults").querySelector("button");if(first){e.preventDefault();first.click();}}});
 document.addEventListener("click",e=>{if(!e.target.closest(".ability-picker"))$("abilityResults").classList.remove("open");if(!e.target.closest(".move-picker"))document.querySelectorAll(".move-results.open").forEach(x=>x.classList.remove("open"));});
 $("teamName").addEventListener("input",e=>{currentTeam().name=e.target.value;renderTeams();persist()});

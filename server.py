@@ -5,13 +5,39 @@ from urllib.parse import urlparse, parse_qs, urljoin, urlencode
 from html.parser import HTMLParser
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
-import json, threading, urllib.request, urllib.error, re, time, html, os
+import json, threading, urllib.request, urllib.error, re, time, html, os, shutil
 
 QUEUE=[]
 LOCK=threading.Lock()
 APP_DIR = Path(__file__).resolve().parent
 CACHE_DIR = APP_DIR / 'data'
 CACHE_FILE = CACHE_DIR / 'metavgc-md-imported.json'
+SHOWDOWN_FILE = CACHE_DIR / 'showdown-records.json'
+SHOWDOWN_LOCK = threading.Lock()
+
+SHOWDOWN_BACKUP = CACHE_DIR / 'showdown-records.json.bak'
+
+def _load_showdown_records():
+    if not SHOWDOWN_FILE.exists():
+        return []
+    try:
+        data=json.loads(SHOWDOWN_FILE.read_text(encoding='utf-8'))
+    except Exception as exc:
+        # Never silently turn a damaged archive into an empty one.
+        raise RuntimeError('El archivo de combates no se puede leer. Se conserva intacto para evitar perder datos.') from exc
+    if not isinstance(data,list):
+        raise RuntimeError('El archivo de combates tiene un formato inesperado y no se modificará.')
+    return data
+
+def _save_showdown_records(records):
+    CACHE_DIR.mkdir(parents=True,exist_ok=True)
+    payload=json.dumps(records,ensure_ascii=False,indent=2)
+    temp=SHOWDOWN_FILE.with_suffix('.json.tmp')
+    if SHOWDOWN_FILE.exists():
+        shutil.copy2(SHOWDOWN_FILE,SHOWDOWN_BACKUP)
+    temp.write_text(payload,encoding='utf-8')
+    os.replace(temp,SHOWDOWN_FILE)
+
 META_LIST_URL = 'https://metavgc.com/es/equipos/reglamento-md'
 META_HOSTS = ('https://metavgc.com', 'https://www.metavgc.com')
 IMPORT_LOCK = threading.Lock()
@@ -323,7 +349,7 @@ def _run_import(target):
 class Handler(SimpleHTTPRequestHandler):
     def end_headers(self):
         self.send_header('Access-Control-Allow-Origin','*')
-        self.send_header('Access-Control-Allow-Methods','GET, POST, OPTIONS')
+        self.send_header('Access-Control-Allow-Methods','GET, POST, PATCH, DELETE, OPTIONS')
         self.send_header('Access-Control-Allow-Headers','Content-Type')
         super().end_headers()
     def _json(self, code, payload):
@@ -336,7 +362,26 @@ class Handler(SimpleHTTPRequestHandler):
     def do_OPTIONS(self):
         self.send_response(204); self.end_headers()
     def do_POST(self):
-        if urlparse(self.path).path != '/api/import':
+        path=urlparse(self.path).path
+        if path == '/api/showdown/records':
+            try:
+                length=int(self.headers.get('Content-Length','0'))
+                if length<=0 or length>1_000_000: raise ValueError('Tamaño no válido')
+                item=json.loads(self.rfile.read(length).decode('utf-8'))
+                if not isinstance(item,dict): raise ValueError('Registro no válido')
+                if item.get('username','').lower() != 'byalbertoxx05': raise ValueError('Usuario Showdown no coincide')
+                if item.get('result') not in ('win','loss','tie'): raise ValueError('Resultado no válido')
+                if not item.get('id'): raise ValueError('Falta el identificador')
+                SHOWDOWN_FILE.parent.mkdir(parents=True,exist_ok=True)
+                with SHOWDOWN_LOCK:
+                    records=_load_showdown_records()
+                    if not any(x.get('id')==item['id'] for x in records):
+                        records.insert(0,item)
+                        _save_showdown_records(records)
+                self._json(200,{'ok':True,'saved':True})
+            except Exception as e: self._json(400,{'ok':False,'error':str(e)})
+            return
+        if path != '/api/import':
             self.send_error(404); return
         try:
             length=int(self.headers.get('Content-Length','0'))
@@ -353,9 +398,55 @@ class Handler(SimpleHTTPRequestHandler):
             self._json(200,{'ok':True})
         except Exception as e:
             self._json(400,{'ok':False,'error':str(e)})
+    def do_PATCH(self):
+        path=urlparse(self.path).path
+        if path.startswith('/api/showdown/records/'):
+            rid=path.rsplit('/',1)[-1]
+            try:
+                length=int(self.headers.get('Content-Length','0'))
+                if length<=0 or length>100_000: raise ValueError('Tamaño no válido')
+                payload=json.loads(self.rfile.read(length).decode('utf-8'))
+                replay=str(payload.get('replay','')).strip()
+                if not replay.startswith('https://replay.pokemonshowdown.com/'):
+                    raise ValueError('Enlace de replay no válido')
+                SHOWDOWN_FILE.parent.mkdir(parents=True,exist_ok=True)
+                with SHOWDOWN_LOCK:
+                    records=_load_showdown_records()
+                    found=False
+                    for item in records:
+                        if str(item.get('id'))==rid:
+                            item['replay']=replay
+                            item['replaySavedAt']=time.strftime('%Y-%m-%dT%H:%M:%S')
+                            found=True
+                            break
+                    if not found: raise ValueError('No se encontró el combate que se quiere actualizar')
+                    _save_showdown_records(records)
+                self._json(200,{'ok':True,'replay':replay})
+            except Exception as e:
+                self._json(400,{'ok':False,'error':str(e)})
+            return
+        self.send_error(404)
+    def do_DELETE(self):
+        path=urlparse(self.path).path
+        if path.startswith('/api/showdown/records/'):
+            rid=path.rsplit('/',1)[-1]
+            with SHOWDOWN_LOCK:
+                records=_load_showdown_records()
+                records=[x for x in records if str(x.get('id'))!=rid]
+                _save_showdown_records(records)
+            self._json(200,{'ok':True}); return
+        self.send_error(404)
     def do_GET(self):
         path=urlparse(self.path).path
         query=parse_qs(urlparse(self.path).query)
+        if path == '/api/showdown/records':
+            try:
+                with SHOWDOWN_LOCK:
+                    records=_load_showdown_records()
+                self._json(200,{'records':records,'count':len(records)})
+            except Exception as e:
+                self._json(500,{'error':str(e),'records':[]})
+            return
         if path == '/api/queue':
             with LOCK:
                 items=QUEUE[:]; QUEUE.clear()

@@ -15,10 +15,81 @@ a{color:inherit}.app{max-width:1180px;margin:auto;padding:25px 22px 50px}.top{di
 .menu-drawer{max-height:min(80vh,520px);overflow-y:auto;z-index:2000}
 .menu-drawer a{display:flex;align-items:center;gap:10px;min-height:48px}
 .menu-drawer .menu-icon{flex:0 0 22px;text-align:center}
-</style><style>.app-language-control{display:flex;align-items:center;gap:7px;color:var(--muted,#9aabc8);font:700 11px/1.2 Inter,system-ui,sans-serif}.app-language-control label{white-space:nowrap}.app-language-control select{width:auto;min-width:104px;background:#0d1629;color:var(--text,#edf3ff);border:1px solid var(--line,#2b3a58);border-radius:9px;padding:7px 9px;font:inherit}.menu-language-control{padding:9px 10px;border-top:1px solid #344966;margin-top:4px}.home-language-control{padding:7px 9px;border:1px solid var(--line,#2b3a58);border-radius:10px;background:#101b2d}.menu-drawer .app-language-control{display:flex!important}.floating-language-control{position:fixed;right:14px;top:14px;z-index:5000;padding:8px 10px;border-radius:10px;background:#101b2d;border:1px solid #344966}</style></head>
+</style><style>.app-language-control{display:flex;align-items:center;gap:7px;color:var(--muted,#9aabc8);font:700 11px/1.2 Inter,system-ui,sans-serif}.app-language-control label{white-space:nowrap}.app-language-control select{width:auto;min-width:104px;background:#0d1629;color:var(--text,#edf3ff);border:1px solid var(--line,#2b3a58);border-radius:9px;padding:7px 9px;font:inherit}.menu-language-control{padding:9px 10px;border-top:1px solid #344966;margin-top:4px}.home-language-control{padding:7px 9px;border:1px solid var(--line,#2b3a58);border-radius:10px;background:#101b2d}.menu-drawer .app-language-control{display:flex!important}.floating-language-control{position:fixed;right:14px;top:14px;z-index:5000;padding:8px 10px;border-radius:10px;background:#101b2d;border:1px solid #344966}</style><style id="app-mobile-responsive">
+/* Responsive móvil/tablet: navegación táctil, columnas fluidas y sin desbordamiento horizontal. */
+*,*::before,*::after{box-sizing:border-box}
+html{width:100%;max-width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{width:100%;max-width:100%;overflow-x:hidden}
+img,svg,canvas,video{max-width:100%;height:auto}
+input,select,textarea,button{max-width:100%;font-size:16px}
+button,a,[role="button"]{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+@media(max-width:900px){
+  body{overflow-y:auto!important}
+  .app{width:100%!important;max-width:100%!important;height:auto!important;min-height:100vh!important;min-height:100dvh!important;overflow:visible!important;padding-left:clamp(10px,3vw,18px)!important;padding-right:clamp(10px,3vw,18px)!important}
+  .layout,.builder-layout,.builder-workspace,.dashboard-grid,.tool-grid,.content-grid{grid-template-columns:minmax(0,1fr)!important;min-width:0!important;height:auto!important;min-height:0!important;overflow:visible!important}
+  .panel,.card,.section,.config-panel,.stats-panel,.roster-panel{min-width:0!important;max-width:100%!important;height:auto!important;max-height:none!important;overflow:visible!important}
+  .top{min-width:0!important;flex-wrap:wrap!important;gap:10px!important}
+  .top-actions{flex-wrap:wrap!important;max-width:100%}
+  .top-actions button{flex:1 1 auto}
+  .builder-workspace{display:grid!important;grid-template-columns:minmax(0,1fr)!important}
+  .roster-panel{display:block!important}
+  #roster{overflow:visible!important}
+  #roster .cards,.cards{grid-template-columns:repeat(3,minmax(0,1fr))!important;height:auto!important}
+  #roster .mon-card,.mon-card{height:auto!important;min-height:110px!important}
+  .team-meta-row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .team-meta-actions{grid-column:1/-1!important;flex-wrap:wrap!important}
+  .config-panel .moves{grid-template-columns:minmax(0,1fr)!important}
+  .stat-preview-layout,.detail-grid,.analysis-grid,.two-column{grid-template-columns:minmax(0,1fr)!important}
+  .stat-radar{max-width:340px!important;margin:auto!important}
+  .table-wrap,.table-scroll,.results-table,.data-table-wrap{max-width:100%;overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+  table{min-width:560px}
+  .menu-drawer{position:absolute!important;max-width:calc(100vw - 24px)!important}
+  .nav,.champions-app-nav,.tabs{max-width:100%;overflow-x:auto!important;flex-wrap:nowrap!important;-webkit-overflow-scrolling:touch}
+  .nav a,.champions-app-nav a,.tabs button{flex:0 0 auto}
+}
+@media(max-width:600px){
+  .app{padding:10px 10px 24px!important;gap:10px!important}
+  .top{display:flex!important;align-items:center!important;justify-content:space-between!important}
+  .brand{min-width:0!important;flex:1 1 190px}
+  .brand .title,.top .title{font-size:clamp(20px,6vw,27px)!important;overflow-wrap:anywhere}
+  .top .sub{font-size:10px!important}
+  .logo{width:40px!important;height:40px!important;flex-basis:40px!important}
+  .top-actions{width:100%!important;display:flex!important;gap:7px!important}
+  .top-actions button{min-height:42px!important;padding:9px 10px!important}
+  .panel{padding:12px!important;border-radius:15px!important}
+  .panel-head{flex-wrap:wrap!important;align-items:flex-start!important}
+  .panel h2{font-size:16px!important}
+  input,select,textarea{min-height:42px!important;padding:9px 10px!important}
+  button{min-height:42px!important;padding:9px 12px!important}
+  .cards,#roster .cards{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  .mon-card,#roster .mon-card{min-height:104px!important;padding:8px!important}
+  .mon-card img,#roster .mon-card img{height:74px!important;max-height:74px!important}
+  .team-meta-row{grid-template-columns:minmax(0,1fr)!important}
+  .team-meta-actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .team-meta-actions button{width:100%!important;white-space:normal!important}
+  .config-panel .move-field{grid-template-columns:22px 50px minmax(0,1fr) 46px 24px!important;gap:4px!important}
+  .config-panel .move-field input{min-width:0!important;font-size:16px!important}
+  .move-results,.ability-results,.results{max-width:calc(100vw - 48px)!important;max-height:40vh!important;overflow-y:auto!important}
+  .stat-preview-row{grid-template-columns:65px minmax(40px,1fr) 38px!important}
+  .analysis-summary{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .analysis-table,.data-table{font-size:11px!important}
+  .footer-actions{flex-wrap:wrap!important}
+  .footer-actions button{flex:1 1 130px}
+}
+@media(max-width:380px){
+  .app{padding-left:8px!important;padding-right:8px!important}
+  .panel{padding:10px!important}
+  .cards,#roster .cards{gap:6px!important}
+  .mon-card .mon-name{font-size:10px!important}
+  .config-panel .move-field{grid-template-columns:20px minmax(0,1fr) 42px 22px!important}
+  .config-panel .move-number{display:none!important}
+  .config-panel .move-category{font-size:8px!important}
+  .analysis-summary{grid-template-columns:1fr 1fr!important}
+}
+</style></head>
 <body data-language-home><main class="app">
-<header class="top"><div class="brand"><div class="logo">✦</div><div><div class="eyebrow">TU CENTRO DE ESTRATEGIA</div><div class="brand-title">POKÉMON CHAMPIONS</div></div></div><div class="menu-wrap"><button class="menu-button" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button><nav class="menu-drawer" id="mainMenu" aria-label="Navegación principal"><a href="inicio.html" class="active" aria-current="page"><span class="menu-icon">⌂</span><span>Inicio<small>Portada principal</small></span></a><a href="index.html"><span class="menu-icon">▦</span><span>Team Builder<small>Crear y editar equipos</small></span></a><a href="calculadora.html"><span class="menu-icon">⚔</span><span>Calculadora<small>Calcular daños y enfrentamientos</small></span></a><a href="calculos-guardados.html"><span class="menu-icon">▤</span><span>Cálculos guardados<small>Consultar tus pruebas</small></span></a><a href="velocidades.html"><span class="menu-icon">⚡</span><span>Velocidades<small>Tabla y comparación</small></span></a></nav></div></header>
-<section class="hero"><div class="hero-content"><div class="tag">Pokémon Champions · Regulación M-D</div><h1>Prepara tu equipo.<br><span>Domina el combate.</span></h1><p>Tu espacio para construir equipos, estudiar enfrentamientos y guardar los cálculos importantes. Todo organizado en una sola aplicación.</p><div class="actions"><a class="btn primary" href="index.html">▦ &nbsp; Abrir Team Builder</a><a class="btn" href="calculadora.html">⚔ &nbsp; Ir a la calculadora</a></div></div></section>
+<header class="top"><div class="brand"><div class="logo">✦</div><div><div class="eyebrow">TU CENTRO DE ESTRATEGIA</div><div class="brand-title">POKÉMON CHAMPIONS</div></div></div><div class="menu-wrap"><button class="menu-button" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button><nav class="menu-drawer" id="mainMenu" aria-label="Navegación principal"><a href="inicio.html" class="active" aria-current="page"><span class="menu-icon">⌂</span><span>Inicio<small>Portada principal</small></span></a><a href="index.html"><span class="menu-icon">▦</span><span>Team Builder<small>Crear y editar equipos</small></span></a><a href="calculadora.html"><span class="menu-icon">⚔</span><span>Calculadora<small>Calcular daños y enfrentamientos</small></span></a><a href="calculos-guardados.html"><span class="menu-icon">▤</span><span>Cálculos guardados<small>Consultar tus pruebas</small></span></a><a href="registros-combate.html"><span class="menu-icon">🏆</span><span>Registros de combate<small>Showdown · Ladder y BO3</small></span></a><a href="velocidades.html"><span class="menu-icon">⚡</span><span>Velocidades<small>Tabla y comparación</small></span></a></nav></div></header>
+<section class="hero"><div class="hero-content"><div class="tag">Pokémon Champions · Regulación M-D</div><h1>Prepara tu equipo.<br><span>Domina el combate.</span></h1><p>Tu espacio para construir equipos, estudiar enfrentamientos y guardar los cálculos importantes. Todo organizado en una sola aplicación.</p><div class="actions"><a class="btn primary" href="index.html">▦ &nbsp; <span>Open Team Builder</span></a><a class="btn" href="calculadora.html">⚔ &nbsp; <span>Go to the Calculator</span></a></div></div></section>
 <div class="stats"><div class="stat"><strong id="teamCount">—</strong><span>Equipos creados</span></div><div class="stat"><strong id="calcCount">—</strong><span>Cálculos guardados</span></div><div class="stat"><strong>6</strong><span>Pokémon por equipo</span></div></div>
 <div class="section-head"><div><h2>Tu espacio de trabajo</h2><p>Accede directamente a cada herramienta.</p></div></div>
 <section class="modules"><a class="module" href="index.html"><div class="module-icon">▦</div><h3>Team Builder</h3><p>Crea tus equipos, configura Pokémon, habilidades, objetos, naturalezas y movimientos.</p><div class="go">Gestionar equipos →</div></a><a class="module" href="calculadora.html"><div class="module-icon">⚔</div><h3>Calculadora</h3><p>Comprueba el daño de tus movimientos y analiza enfrentamientos con las condiciones del combate.</p><div class="go">Calcular daño →</div></a><a class="module" href="calculos-guardados.html"><div class="module-icon">▤</div><h3>Cálculos guardados</h3><p>Guarda resultados por equipo, revisa configuraciones, duplica pruebas y compara escenarios.</p><div class="go">Ver biblioteca →</div></a><a class="module" href="velocidades.html"><div class="module-icon">⚡</div><h3>Tabla de velocidades</h3><p>Busca Pokémon, ordena sus velocidades y compara los valores de la tabla.</p><div class="go">Consultar velocidades →</div></a></section>

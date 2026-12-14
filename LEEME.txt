@@ -50,3 +50,7 @@ CATALOGO LOCAL DE 101 EQUIPOS RECONSTRUIDO DESDE TU ARCHIVO
 - El botón Usar como rival envía los seis integrantes a la segunda pestaña.
 
 - 12 sets no incluian nivel y 9 no incluian linea de reparto; ambos campos se muestran como no indicados.
+
+
+REGISTROS DE COMBATE / SHOWDOWN
+Abre Registros de combate desde el menú. La beta de la extensión Showdown Tracker para Edge envía resultados al servidor local de la app (puerto 8798). Consulta Showdown_Tracker_Edge/LEEME.txt en el paquete complementario para instalarla.
