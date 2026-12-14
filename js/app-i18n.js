@@ -7,7 +7,7 @@
     'Domina el combate.':'Master the battle.',
     'Tu espacio para construir equipos, estudiar enfrentamientos y guardar los cálculos importantes. Todo organizado en una sola aplicación.':'Your space to build teams, study matchups and save important calculations. Everything organised in one app.',
     'Abrir Team Builder':'Open Team Builder',
-    'Ir a la calculadora':'Open Damage Calculator',
+    'Ir a la calculadora':'Go to the Calculator',
     'Equipos creados':'Teams created',
     'Cálculos guardados':'Saved calculations', 'Cálculo guardado':'Saved calculation', 'Velocidades':'Speed tiers',
     'Pokémon por equipo':'Pokémon per team',
@@ -24,8 +24,8 @@
     'Consultar velocidades →':'View Speed tiers →',
     'Pokémon Champions · Herramientas de equipo y combate':'Pokémon Champions · Team and battle tools',
     'Los datos se guardan en este navegador.':'Data is saved in this browser.',
-    'Inicio':'Home', 'Portada principal':'Main page', 'Creador de equipo':'Team Builder', 'Team Builder':'Creador de equipo',
-    'Crear y editar equipos':'Build and edit teams', 'Team Builder':'Creador de equipo',
+    'Inicio':'Home', 'Portada principal':'Main page', 'Creador de equipo':'Team Builder',
+    'Crear y editar equipos':'Build and edit teams',
     'Calculadora':'Damage Calculator',
     'Calcular daños y enfrentamientos':'Calculate damage and matchups',
     'Consultar tus pruebas':'Review your saved tests',
@@ -72,6 +72,17 @@
     'Lado derecho · afecta al rival que entra aquí':'Right side · affects the opponent entering here',
     'Peligros de entrada':'Entry hazards', 'Pantallas':'Screens',
     'Otros efectos de combate':'Other battle effects',
+    'Hierba':'Grassy', 'Niebla':'Misty', 'Campo Psíquico':'Psychic Terrain',
+    'Sol':'Sun', 'Lluvia':'Rain', 'Tormenta de arena':'Sand', 'Nieve':'Snow',
+    'Zona Mágica':'Magic Room', 'Zona Extraña':'Wonder Room',
+    'Trampa Rocas':'Stealth Rock', 'Púas':'Spikes',
+    'Reflejo':'Reflect', 'Pantalla Luz':'Light Screen',
+    'Protección':'Protect', 'Drenadoras':'Leech Seed', 'Pesadilla':'Nightmare',
+    'Limpieza Salina':'Salt Cure', 'Carga':'Charge', 'Absorbe Fuego':'Flash Fire',
+    'Refuerzo':'Helping Hand', 'Viento Afín':'Tailwind', 'Truco Fuerza':'Power Trick',
+    'Compiescolta':'Friend Guard', 'Velo Aurora':'Aurora Veil',
+    'Lado izquierdo · afecta al rival que entra aquí':'Left side · affects the opponent entering here',
+    'Lado derecho · afecta al rival que entra aquí':'Right side · affects the opponent entering here',
     'Tus enfrentamientos quedan archivados por equipo. Guardarlos aquí no modifica los seis Pokémon del Team Builder.':'Your matchups are archived by team. Saving them here does not change the six Pokémon in Team Builder.',
     'Equipo':'Team', 'Todos los equipos':'All teams',
     'Buscar Pokémon o movimiento…':'Search Pokémon or move…',
@@ -245,6 +256,48 @@
     'Bashful':'Tímida','Docile':'Dócil','Hardy':'Fuerte','Quirky':'Rara','Serious':'Seria'
   };
 
+
+  Object.assign(translations,{
+    'TU CENTRO DE ESTRATEGIA':'YOUR STRATEGY HUB',
+    'Pokémon Champions · Regulación M-D':'Pokémon Champions · Regulation M-D',
+    'Prepara tu equipo.':'Build your team.',
+    'Domina el combate.':'Master the battle.',
+    'Tu espacio para construir equipos, estudiar enfrentamientos y guardar los cálculos importantes. Todo organizado en una sola aplicación.':'Your space to build teams, study matchups and save important calculations. Everything organised in one app.',
+    'Abrir Team Builder':'Open Team Builder',
+    'Ir a la calculadora':'Go to the Calculator',
+    'Equipos creados':'Teams created',
+    'Pokémon por equipo':'Pokémon per team',
+    'Tu espacio de trabajo':'Your workspace',
+    'Accede directamente a cada herramienta.':'Jump straight to each tool.',
+    'Crear y editar equipos':'Build and edit teams',
+    'Calcular daños y enfrentamientos':'Calculate damage and matchups',
+    'Consultar tus pruebas':'Review your saved tests',
+    'Tabla y comparación':'Table and comparison',
+    'Creador de equipo':'Team Builder',
+    'Gestionar equipos →':'Manage teams →',
+    'Calculadora':'Damage Calculator',
+    'Calcular daño →':'Calculate damage →',
+    'Cálculos guardados':'Saved calculations',
+    'Ver biblioteca →':'View library →',
+    'Tabla de velocidades':'Speed tiers',
+    'Velocidades':'Speed tiers',
+    'Consultar velocidades →':'View Speed tiers →',
+    'Pokémon Champions · Herramientas de equipo y combate':'Pokémon Champions · Team and battle tools',
+    'Los datos se guardan en este navegador.':'Data is saved in this browser.',
+    'Análisis de tipos del equipo':'Team Type Analysis',
+    'Análisis de tipos':'Type Analysis',
+    'Coberturas, debilidades y resistencias de tus seis Pokémon.':'Coverage, weaknesses and resistances for your six Pokémon.',
+    'Debilidades':'Weaknesses','Resistencias':'Resistances','Inmunidades':'Immunities',
+    'Ningún tipo':'No types','Tipos no disponibles para:':'Types unavailable for:',
+    'Pokémon seleccionado':'Selected Pokémon','Equipo completo':'Full team',
+    'Nevada':'Snow Warning','Fuego':'Fire','Agua':'Water','Eléctrico':'Electric',
+    'Planta':'Grass','Hielo':'Ice','Lucha':'Fighting','Veneno':'Poison',
+    'Tierra':'Ground','Volador':'Flying','Psíquico':'Psychic','Bicho':'Bug',
+    'Roca':'Rock','Fantasma':'Ghost','Dragón':'Dragon','Siniestro':'Dark',
+    'Acero':'Steel','Hada':'Fairy','Normal':'Normal'
+  });
+  Object.assign(reverseTranslations,Object.fromEntries(Object.entries(translations).map(([es,en])=>[en,es])));
+
   Object.assign(pokemonNames,{
     'Accelerock':'Roca veloz','Acoso':'Infestación','Acrobatics':'Acróbata','Aerial Ace':'Golpe aéreo',
     'Ancient Power':'Poder pasado','Armor Cannon':'Cañón armadura','Aurora Veil':'Velo aurora',
@@ -399,8 +452,130 @@
     'Icicle Spear':'Carámbano','Defiant':'Competitivo','Competitive':'Tenacidad'
   });
 
+
+
+  Object.assign(pokemonNames,{
+    'Chandelurite':'Chandelurita','Chesnaughtite':'Chesnaughtita','Chimechite':'Chimechita',
+    'Chople Berry':'Baya Pomaro','Clefablite':'Clefablita','Coba Berry':'Baya Caoca',
+    'Colbur Berry':'Baya Dillo','Crabominite':'Crabominita','Delphoxite':'Delphoxita',
+    'Dragalgeite':'Dragalgita','Dragoninite':'Dragoninita','Drampanite':'Drampanita',
+    'Eelektrossite':'Eelektrossita','Emboarite':'Emboarita','Excadrite':'Excadrillita',
+    'Fairy Feather':'Pluma Hada','Falinksite':'Falinksite','Feraligite':'Feraligatríta',
+    'Floettite':'Floettita','Froslassite':'Froslassita','Garchompite Z':'Garchompita Z',
+    'Glimmoranite':'Glimmoranita','Golisopite':'Golisopodita','Golurkite':'Golurkita',
+    'Greninjite':'Greninjita','Hawluchanite':'Hawluchanita','Kasib Berry':'Baya Dillo',
+    'Kebia Berry':'Baya Kebia','King\'s Rock':'Roca del Rey','Leek':'Puerro',
+    'Lucarionite Z':'Lucarionita Z','Malamarite':'Malamarita','Mawileite':'Mawilita',
+    'Meganiumite':'Meganiumita','Meowsticite':'Meowsticita','Pyroarite':'Pyroarita',
+    'Raichunite X':'Raichunita X','Raichunite Y':'Raichunita Y','Sceptileite':'Sceptilita',
+    'Scolipedeite':'Scolipedita','Scovillainite':'Scovillainita','Scraftyite':'Scraftyita',
+    'Skarmorite':'Skarmorita','Staraptorite':'Staraptorita','Starminite':'Starminita',
+    'Victreebelite':'Victreebelita'
+  });
+
+  Object.assign(pokemonNames,{
+    'Abomasite':'Abomasnowita','Absolite':'Absolita','Absolite Z':'Absolita Z',
+    'Adrenaline Orb':'Esfera Adrenalina','Aerodactylite':'Aerodactylita','Aggronite':'Aggronita',
+    'Air Balloon':'Globo Helio','Alakazite':'Alakazamita','Altarianite':'Altarianita',
+    'Ampharosite':'Ampharosita','Aspear Berry':'Baya Perasi','Assault Vest':'Chaleco Asalto',
+    'Audinite':'Audinita','Babiri Berry':'Baya Baribá','Banettite':'Banettita',
+    'Barbaracleite':'Barbaraclita','Baxcalibrite':'Baxcalibrita','Beedrillite':'Beedrillita',
+    'Big Root':'Raíz Grande','Binding Band':'Banda Atadura','Black Belt':'Cinturón Negro',
+    'Black Glasses':'Gafas de Sol','BrightPowder':'Polvo Brillo','Charcoal':'Carbón',
+    'Charti Berry':'Baya Alcho','Cheri Berry':'Baya Zreza','Chesto Berry':'Baya Atania',
+    'Chilan Berry':'Baya Chilan','Choice Band':'Cinta Elegida','Choice Scarf':'Pañuelo Elegido',
+    'Choice Specs':'Gafas Elegidas','Damp Rock':'Roca Lluvia','Dragon Fang':'Colmillo Dragón',
+    'Eject Button':'Botón Escape','Electric Seed':'Semilla Eléctrica','Expert Belt':'Cinta Experto',
+    'Flame Orb':'Llamasfera','Focus Band':'Cinta Focus','Focus Sash':'Banda Focus',
+    'Grassy Seed':'Semilla Hierba','Haban Berry':'Baya Rimoya','Hard Stone':'Piedra Dura',
+    'Heat Rock':'Roca Calor','Icy Rock':'Roca Helada','Iron Ball':'Bola Férrea',
+    'King’s Rock':'Roca del Rey','King\'s Rock':'Roca del Rey','Leppa Berry':'Baya Ziuela',
+    'Light Ball':'Bola Luz','Light Clay':'Refleluz','Magnet':'Imán','Metal Coat':'Metalocapa',
+    'Metronome':'Metrónomo','Miracle Seed':'Semilla Milagro','Mirror Herb':'Hierba Espejo',
+    'Misty Seed':'Semilla Bruma','Muscle Band':'Banda X','Mystic Water':'Agua Mística',
+    'Never-Melt Ice':'Antiderretir','Normal Gem':'Gema Normal','Occa Berry':'Baya Caoca',
+    'Oran Berry':'Baya Aranja','Passho Berry':'Baya Pasio','Payapa Berry':'Baya Payapa',
+    'Pecha Berry':'Baya Meloc','Persim Berry':'Baya Caquic','Poison Barb':'Flecha Veneno',
+    'Psychic Seed':'Semilla Psique','Quick Claw':'Garra Rápida','Rawst Berry':'Baya Safre',
+    'Rindo Berry':'Baya Tamar','Roseli Berry':'Baya Hibis','Scope Lens':'Periscopio',
+    'Sharp Beak':'Pico Afilado','Shed Shell':'Muda Concha','Shell Bell':'Campana Concha',
+    'Shuca Berry':'Baya Acardo','Silk Scarf':'Pañuelo Seda','SilverPowder':'Polvo Plata',
+    'Smooth Rock':'Roca Suave','Soft Sand':'Arena Fina','Spell Tag':'Hechizo',
+    'Starf Berry':'Baya Enigma','Tanga Berry':'Baya Drasi','Terrain Extender':'Cubresuelos',
+    'Toxic Orb':'Toxisfera','TwistedSpoon':'Cuchara Torcida','Wacan Berry':'Baya Gualot',
+    'White Herb':'Hierba Blanca','Wide Lens':'Lupa','Wise Glasses':'Gafas Especiales',
+    'Yache Berry':'Baya Rimoya','Zoom Lens':'Telescopio',
+    'Abomasnowite':'Abomasnowita','Baxcalibrite':'Baxcalibrita',
+    'Venusaurite':'Venusaurita','Charizardite X':'Charizardita X','Charizardite Y':'Charizardita Y',
+    'Blastoisinite':'Blastoisita','Gengarite':'Gengarita','Kangaskhanite':'Kangaskhanita',
+    'Pinsirite':'Pinsirita','Gyaradosite':'Gyaradosita','Aerodactylite':'Aerodactylita',
+    'Mewtwonite X':'Mewtwoita X','Mewtwonite Y':'Mewtwoita Y','Ampharosite':'Ampharosita',
+    'Scizorite':'Scizorita','Heracronite':'Heracronita','Houndoominite':'Houndoominita',
+    'Tyranitarite':'Tyranitarita','Blazikenite':'Blazikenita','Gardevoirite':'Gardevoirita',
+    'Mawilite':'Mawilita','Aggronite':'Aggronita','Medichamite':'Medichamita',
+    'Manectite':'Manectita','Banettite':'Banettita','Absolite':'Absolita',
+    'Latiasite':'Latiasita','Latiosite':'Latiosita','Lucarionite':'Lucarionita',
+    'Abomasite':'Abomasnowita','Galladite':'Galladita','Audinite':'Audinita',
+    'Diancite':'Diancita','Metagrossite':'Metagrossita','Salamencite':'Salamencita',
+    'Lopunnite':'Lopunnita','Garchompite':'Garchompita','Sceptilite':'Sceptilita',
+    'Swampertite':'Swampertita','Sablenite':'Sableynita','Altarianite':'Altarianita',
+    'Sharpedonite':'Sharpedonita','Cameruptite':'Cameruptita','Glalitite':'Glalitita',
+    'Steelixite':'Steelixita','Pidgeotite':'Pidgeotita','Slowbronite':'Slowbronita',
+    'Beedrillite':'Beedrillita','Pidgeotite':'Pidgeotita',
+    'Defiant':'Competitivo','Competitive':'Tenacidad','Intimidate':'Intimidación',
+    'Pressure':'Presión','Inner Focus':'Foco Interno','Prankster':'Bromista',
+    'Regenerator':'Regeneración','Levitate':'Levitación','Mold Breaker':'Rompemoldes',
+    'Adaptability':'Adaptable','Huge Power':'Potencia','Guts':'Agallas','Technician':'Experto',
+    'Protean':'Mutatipo','Libero':'Líbero','Unaware':'Ignorante','Flash Fire':'Absorbe Fuego',
+    'Water Absorb':'Absorbe Agua','Volt Absorb':'Absorbe Electricidad','Lightning Rod':'Pararrayos',
+    'Swift Swim':'Nado Rápido','Chlorophyll':'Clorofila','Drought':'Sequía','Drizzle':'Llovizna',
+    'Sand Stream':'Chorro Arena','Snow Warning':'Nevada','Sheer Force':'Potencia Bruta',
+    'Supreme Overlord':'General Supremo','Supersweet Syrup':'Néctar Dulce','Clear Body':'Cuerpo Puro',
+    'Cursed Body':'Cuerpo Maldito','Electric Surge':'Electrogénesis','Tough Claws':'Garra Dura',
+    'Cute Charm':'Gran Encanto','Magic Guard':'Muro Mágico','Solar Power':'Poder Solar',
+    'Thick Fat':'Sebo','Shadow Tag':'Sombratrampa','Moody':'Veleta','Swarm':'Enjambre',
+    'Overgrow':'Espesura','Sniper':'Francotirador','Soundproof':'Insonorizar','Justified':'Justiciero',
+    'Shed Skin':'Mudar','Unnerve':'Nerviosismo','Own Tempo':'Ritmo Propio',
+    'Synchronize':'Sincronía','Tangled Feet':'Tumbos','Analytic':'Cálculo Final',
+    'Rain Dish':'Cura Lluvia','Quick Feet':'Pies Rápidos','Static':'Electricidad Estática',
+    'Gluttony':'Gula','Steadfast':'Impasible','No Guard':'Indefenso','Mega Launcher':'Megadisparador',
+    'Contrary':'Respondón','Big Pecks':'Sacapecho','Quick Draw':'Mano Rápida','Rock Head':'Cabeza Roca',
+    'Imposter':'Impostor','Limber':'Flexibilidad','Fur Coat':'Pelaje Recio','Rattled':'Cobardía',
+    'Trace':'Calco','Shell Armor':'Caparazón','Snow Cloak':'Manto Níveo','Filter':'Filtro',
+    'Hyper Cutter':'Corte Fuerte','Anger Point':'Irascible','Parental Bond':'Amor Filial',
+    'Fairy Aura':'Aura Feérica','Dark Aura':'Aura Oscura'
+  });
+  const extraTranslations={
+    'Sin habilidad registrada':'No ability registered','No hay habilidades registradas para esta entrada':'No abilities registered for this entry',
+    'Elige una de las':'Choose one of the','habilidades disponibles':'available abilities',
+    '174 objetos disponibles en la Regulación M-D':'174 items available in Regulation M-D',
+    'Elige un objeto':'Choose an item','Seleccionar objeto':'Select item',
+    'Sin objeto':'No item','Sin habilidad':'No ability','Objeto':'Held item','Habilidad':'Ability',
+    'Objeto equipado':'Held item','OBJETO EQUIPADO':'HELD ITEM','HABILIDAD':'ABILITY',
+    'Calculadora de daño':'Damage Calculator','Cálculos guardados':'Saved calculations',
+    'Tabla de velocidades':'Speed tiers','Analizador de combates':'Battle analyser',
+    'No hay cálculos guardados para esta selección.':'There are no saved calculations for this selection.',
+    'Buscar Pokémon o movimiento…':'Search Pokémon or move…','Buscar equipo o Pokémon':'Search team or Pokémon',
+    'Ordenar por':'Sort by','Velocidad máxima':'Maximum Speed','Velocidad efectiva':'Effective Speed',
+    'Velocidad calculada':'Calculated Speed','Pañuelo Elegido':'Choice Scarf','Viento Afín':'Tailwind',
+    'No hay Pokémon que coincidan con esa búsqueda.':'No Pokémon match that search.',
+    'No se encontraron Pokémon con esa búsqueda.':'No Pokémon found for that search.',
+    'Cargando Pokémon…':'Loading Pokémon…','Selecciona un equipo…':'Select a team…',
+    'Guardar cálculo':'Save calculation','Ver detalles':'View details','Eliminar':'Delete',
+    'Duplicar':'Duplicate','Equipo rival':'Opponent team','Amenazas del rival y tus respuestas':'Opponent threats and your answers',
+    'Puntos de atención':'Points to watch','Sets habituales del rival':'Common opponent sets',
+    'Preparación competitiva':'Competitive preparation','Datos competitivos':'Competitive data',
+    'Analizar enfrentamiento':'Analyze matchup','Limpiar rival':'Clear opponent',
+    'Objeto:':'Held item:','Habilidad:':'Ability:','Naturaleza:':'Nature:'
+  };
+  Object.assign(translations,extraTranslations);
+
+  Object.assign(reverseTranslations,Object.fromEntries(Object.entries(translations).map(([es,en])=>[en,es])));
   const reversePokemonNames=Object.fromEntries(Object.entries(pokemonNames).map(([en,es])=>[es,en]));
 
+  window.appLanguage=()=>lang;
+  window.appDisplayCompetitiveName=(name)=>{if(!name)return name;return lang==='es'?(pokemonNames[name]||name):(reversePokemonNames[name]||name);};
+  window.appCanonicalCompetitiveName=(name)=>{if(!name)return name;return reversePokemonNames[name]||name;};
   const translateValue=(value)=>{
     if(!value)return value;
     if(lang==='es')return pokemonNames[value]||reverseTranslations[value]||null;
@@ -441,6 +616,20 @@
   let lang='es';
   const escapeRe=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
   function setAttrIfChanged(el,attr,value){if(el.getAttribute(attr)!==value)el.setAttribute(attr,value);}
+
+  function translateCompound(value){
+    const pairs=lang==='es'
+      ? [...Object.entries(pokemonNames),...Object.entries(Object.fromEntries(Object.entries(translations).map(([es,en])=>[en,es])))]
+      : [...Object.entries(reversePokemonNames),...Object.entries(translations)];
+    let result=value;
+    pairs.sort((a,b)=>b[0].length-a[0].length).forEach(([from,to])=>{
+      if(!from||from===to)return;
+      const escaped=escapeRe(from);
+      result=result.replace(new RegExp(`(^|[^\\p{L}\\p{N}])${escaped}(?=$|[^\\p{L}\\p{N}])`,'giu'),(m,prefix)=>prefix+to);
+    });
+    return result;
+  }
+
   function translateText(node){
     if(!node||!node.parentElement)return;
     if(node.parentElement.closest('script,style,textarea,pre,code,option[data-no-translate]'))return;
@@ -449,6 +638,7 @@
     const trimmed=source.trim();if(!trimmed)return;
     let out=translateValue(trimmed);
     if(!out&&lang==='en')out=translations[trimmed]||(!trimmed.includes(' ')?wordMap[trimmed]||trimmed:trimmed);
+    if(!out)out=translateCompound(trimmed);
     const leading=source.match(/^\s*/)?.[0]||'',trailing=source.match(/\s*$/)?.[0]||'';
     const result=leading+(out||trimmed)+trailing;if(node.nodeValue!==result)node.nodeValue=result;
   }
