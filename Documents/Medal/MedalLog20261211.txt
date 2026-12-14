@@ -1,0 +1,1120 @@
+[Info | 12:03:28 AM | 1] [Medal Log Init] 2650.4361.1 - 12/11/2026 12:03:28 AM
+
+[Debug | 12:03:28 AM | 1] Settings [scope:<global>]: Environment changed from  --> production
+[Info | 12:03:28 AM | 1] Remote config downloaded
+[Debug | 12:03:28 AM | 1] Initialising Sentry with environment production and URL System.Func`1[System.String]
+[Info | 12:03:28 AM | 1] Parent process: name=Medal.exe, electronVersion=2649.724.1
+[Info | 12:03:28 AM | 1] Recorder arguments: "--electronPort", "10603", "--environment", "production", "--wsComms"
+[Info | 12:03:29 AM | 1] Honeycomb init successful, environment production and local sample rate 30
+[Info | 12:03:29 AM | 1] Trace initialized (device.id=6c16f471-ca8e-468f-86b7-836c17a20081, service.instance.id=cde5251e-d76d-4301-bb10-ea0a3a299c47)
+[Debug | 12:03:29 AM | 1] [Scope] [00:03:29.379240] [000001] trying to load Scope native library with default paths
+[Debug | 12:03:29 AM | 1] [Scope] [00:03:29.407239] [000001] Scope native library loaded (runtime 24.1, ScopeSharp 24.1)
+[Debug | 12:03:29 AM | 13] [Scope] [00:03:29.411458] [00CFA8] Scope context initialising (API 24.1)
+[Debug | 12:03:29 AM | 13] [Scope] [00:03:29.411490] [00CFA8] machine GUID: 6c16f471-ca8e-468f-86b7-836c17a20081
+[Info | 12:03:29 AM | 13] [Scope] [00:03:29.430469] [00CFA8] sentry initialized successfully
+[Info | 12:03:29 AM | 13] [Scope] [00:03:29.430676] [00CFA8] running on OS: Windows 10.0.26300.0
+[Debug | 12:03:29 AM | 13] [Scope] [00:03:29.430698] [00CFA8] initialising DX device manager
+[Debug | 12:03:29 AM | 13] [Scope] [00:03:29.430721] [00CFA8] initialising DX factories (iteration 1)
+[Debug | 12:03:29 AM | 13] [Scope] [00:03:29.434973] [00CFA8] created DXGI factory at feature level 2
+[Debug | 12:03:29 AM | 13] [Scope] [00:03:29.435002] [00CFA8] created D2D factory at feature level 7
+[Debug | 12:03:29 AM | 13] [Scope] [00:03:29.498526] [00CFA8] created D3D9Ex factory
+[Debug | 12:03:29 AM | 13] [Scope] [00:03:29.557802] [00CFA8] DXDeviceManager got default adapter LUID: 66098
+[Debug | 12:03:29 AM | 1] [PerfAnalyzer] Disabled by config, skipping initialization
+[Info | 12:03:29 AM | 1] Custom database location is C:\Users\Alberto\AppData\Roaming\Medal\CustomGameDatabase.db
+[Debug | 12:03:29 AM | 14] Window thread message loop starting: Common
+[Info | 12:03:29 AM | 1] Recorder running elevated: no
+[Info | 12:03:29 AM | 1] Performance Log Users member: no
+[Info | 12:03:29 AM | 1] No other MedalEncoder instances running
+[Info | 12:03:29 AM | 1] [WSConnection] Attempting to connect to WebSocket at ws://127.0.0.1:10603
+[Info | 12:03:29 AM | 1] [WSConnection] WebSocket connection successful
+[Info | 12:03:29 AM | 1] [WSRequests] Handshake successful. Using version 1
+[Debug | 12:03:29 AM | 13] [Scope] [00:03:29.836064] [00CFA8] WASAPI loopback device enum: found 5 devices, default: Audífono de los auriculares con micrófono (CORSAIR VOID WIRELESS v2 Gaming Receiver) ({0.0.0.00000000}.{a8c0d22f-7537-44c1-aebc-9e44b3c5dbd0})
+[Debug | 12:03:29 AM | 13] [Scope] [00:03:29.837515] [00CFA8] WASAPI capture device enum: found 2 devices, default: Micrófono (DGM20 USB Microphone) ({0.0.1.00000000}.{32c3f699-9c7e-47c8-9cf2-44ae2d059ce5})
+[Debug | 12:03:29 AM | 13] [Scope] [00:03:29.872817] [00C5A4] DXDeviceManager created DXDevice for adapter NVIDIA GeForce RTX 4080 (LUID 66098) with usage 0
+[Info | 12:03:29 AM | 4] Codec probe luid=66098: 3 codecs in 57 ms
+[Info | 12:03:29 AM | 4] Codec probe luid=0: 1 codecs in 75 ms
+[Info | 12:03:29 AM | 4] Found 1 adapters:
+[Info | 12:03:29 AM | 4]     66098: NVIDIA GeForce RTX 4080 (10DE:2704), VRAM: 16048 MiB, codecs: AV1 (BGRA32 @ 192x128-8192x8192), H.264 (BGRA32 @ 145x49-4096x4096), H.265 (BGRA32 @ 129x33-8192x8192)
+[Info | 12:03:29 AM | 4] Supported video encoder options: NVIDIA GeForce RTX 4080
+[Info | 12:03:29 AM | 4] Completed hardware encoder detection, found 1 hardware encoder options
+[Info | 12:03:29 AM | 1] Encoder detection took 143 ms
+[Info | 12:03:30 AM | 1] [Settings] Settings received: [{"key":"AdvancedWindowCapture","value":false,"categoryId":null},{"key":"AspectRatio","value":"Custom","categoryId":null},{"key":"AudioModeConfig","value":{"type":"splitByProcess","sources":[{"id":"game-audio","enabled":true,"volume":100},{"id":"MedalEncoder.exe","enabled":true,"volume":100},{"id":"Discord.exe","enabled":true,"volume":100}]},"categoryId":null},{"key":"Bitrate","value":10,"categoryId":null},{"key":"ClipFolder","value":"C:\\Medal\\","categoryId":null},{"key":"Codec","value":"H265","categoryId":null},{"key":"DevelopmentMode","value":false,"categoryId":null},{"key":"ProfileRecommendationServicesEnabled","value":true,"categoryId":null},{"key":"Encoder","value":"GPU","categoryId":null},{"key":"ExperimentalCapture","value":false,"categoryId":null},{"key":"ExternalFileSources","value":"{\"folders\":[]}","categoryId":null},{"key":"ForceWindowCapture","value":false,"categoryId":null},{"key":"FpsMode","value":"VFR","categoryId":null},{"key":"FullSessionMode","value":false,"categoryId":null},{"key":"GameAudioOnly","value":false,"categoryId":null},{"key":"GameControlsCollectionEnabled","value":false,"categoryId":null},{"key":"ClipSavedSoundAlerts","value":true,"categoryId":null},{"key":"BookmarkSavedSoundAlerts","value":true,"categoryId":null},{"key":"SessionToggleSoundAlerts","value":true,"categoryId":null},{"key":"AutoClippingSoundAlerts","value":false,"categoryId":null},{"key":"DiskFullSoundAlerts","value":true,"categoryId":null},{"key":"ScreenshotSoundAlerts","value":true,"categoryId":null},{"key":"GlobalSoundAlerts","value":true,"categoryId":null},{"key":"ClipSound","value":"default","categoryId":null},{"key":"ClipSoundPath","value":null,"categoryId":null},{"key":"AudioNotificationVolume","value":1,"categoryId":null},{"key":"HDRCompatibility","value":false,"categoryId":null},{"key":"Hotkeys","value":{"hotkeys":[{"action":"clip;length=30","device":"keyboard","type":"short_press","inputs":"F8"},{"action":"segment_toggle","device":"keyboard","type":"short_press","inputs":"ALT + F7"},{"action":"bookmark","device":"keyboard","type":"short_press","inputs":"F8"},{"action":"switch_game","device":"keyboard","type":"short_press","inputs":"F10"},{"action":"screenshot","device":"keyboard","type":"short_press","inputs":"F7"}]},"categoryId":null},{"key":"ICYMIEnabled","value":true,"categoryId":null},{"key":"ICYMIEventSettings","value":{"23F-rzvT_Wq":{"GameName":"Airport Security Sucks!","Enabled":true,"CategoryStringID":"23F-rzvT_Wq","ForceDisabled":false,"Events":{"1":{"EventName":"Game Over","Enabled":false,"EventID":"1","Icon":"icymiTombstone","ForceDisabled":false},"2":{"EventName":"Jailed","Enabled":false,"EventID":"2","Icon":"icymiCastle","ForceDisabled":false},"3":{"EventName":"Ragdolled","Enabled":false,"EventID":"3","Icon":"icymiDeadSkull","ForceDisabled":false},"4":{"EventName":"Cupcake Attacks You","Enabled":false,"EventID":"4","Icon":"icymiFist","ForceDisabled":false},"5":{"EventName":"Smuggle Contraband","Enabled":false,"EventID":"5","Icon":"icymiFlag","ForceDisabled":false},"6":{"EventName":"3+ Ragdolls Explode","Enabled":true,"EventID":"6","Icon":"icymiThreeSkulls","ForceDisabled":false},"7":{"EventName":"Boom Vest","Enabled":true,"EventID":"7","Icon":"icymiExplosion","ForceDisabled":false}}},"31sDPVvnKB":{"GameName":"American Truck Simulator","Enabled":true,"CategoryStringID":"31sDPVvnKB","ForceDisabled":false,"Events":{"1":{"EventName":"Plugin Events","Enabled":true,"EventID":1,"Icon":"","ForceDisabled":false}}},"1yiAFx4tcmo":{"GameName":"Arena Breakout Infinite","Enabled":true,"CategoryStringID":"1yiAFx4tcmo","ForceDisabled":false,"Events":{"1":{"EventName":"Player kill","Enabled":true,"EventID":"1","Icon":"icymiDeadSkull","ForceDisabled":false},"2":{"EventName":"Bot kill","Enabled":true,"EventID":"2","Icon":"icymiDeadSkull","ForceDisabled":false},"3":{"EventName":"Death","Enabled":true,"EventID":"3","Icon":"icymiTombstone","ForceDisabled":false}}},"1giLEcuGln2":{"GameName":"Counter-Strike 2","Enabled":true,"CategoryStringID":"1giLEcuGln2","ForceDisabled":false,"Events":{"1":{"EventName":"Kill","Enabled":false,"GroupID":"1","EventID":"1","Icon":"icymiDeadSkull","ForceDisabled":false},"2":{"EventName":"Headshot","Enabled":false,"GroupID":2,"EventID":"2","Icon":"icymiTarget","ForceDisabled":false},"3":{"EventName":"Death","Enabled":false,"EventID":"3","Icon":"icymiTombstone","ForceDisabled":false},"4":{"EventName":"Assist","Enabled":false,"EventID":"4","Icon":"icymiFist","ForceDisabled":false},"7":{"EventName":"2K","Enabled":false,"GroupID":"1","EventID":"7","Icon":"icymiDeadSkull","ForceDisabled":false},"8":{"EventName":"3K","Enabled":true,"GroupID":"1","EventID":"8","Icon":"icymiDeadSkull","ForceDisabled":false},"9":{"EventName":"4K","Enabled":true,"GroupID":"1","EventID":"9","Icon":"icymiDeadSkull","ForceDisabled":false},"10":{"EventName":"Ace","Enabled":true,"GroupID":"1","EventID":"10","Icon":"icymiDeadSkull","ForceDisabled":false},"11":{"EventName":"Knife","Enabled":true,"GroupID":2,"EventID":11,"Icon":"icymiKnife","ForceDisabled":false},"12":{"EventName":"Zeus","Enabled":true,"GroupID":2,"EventID":12,"Icon":"icymiExplosion","ForceDisabled":false},"13":{"EventName":"One Tap","Enabled":true,"GroupID":2,"EventID":13,"Icon":"icymiSights","ForceDisabled":false},"14":{"EventName":"Collateral","Enabled":true,"GroupID":2,"EventID":14,"Icon":"icymiCrossbones","ForceDisabled":false}},"Groups":{"1":"All Kills","2":"Special Kills"},"GameModes":{"competitive":{"Name":"Competitive","Description":"Premier, Competitive, FACEIT, and some custom servers.","Enabled":true},"scrimcomp2v2":{"Name":"Wingman","Enabled":true},"casual":{"Name":"Casual","Enabled":true},"deathmatch":{"Name":"Deathmatch","Enabled":false},"gungameprogressive":{"Name":"Arms Race","Enabled":false},"retakes":{"Name":"Retakes","Enabled":false},"rush":{"Name":"Rush","Enabled":true},"other":{"Name":"Other","Description":"Other modes, custom servers, or unavailable mode information.","Enabled":false}}},"fXsm6JtON7":{"GameName":"Cyberpunk 2077","Enabled":true,"CategoryStringID":"fXsm6JtON7","ForceDisabled":false,"Events":{"1":{"EventName":"Plugin Events","Enabled":true,"EventID":1,"Icon":"","ForceDisabled":false}}},"1MC_BVn3W7R":{"GameName":"Dead as Disco","Enabled":true,"CategoryStringID":"1MC_BVn3W7R","ForceDisabled":false,"Events":{"1":{"EventName":"Takedown","Enabled":false,"EventID":"1","Icon":"icymiCrossbones","ForceDisabled":false},"2":{"EventName":"Round Finished","Enabled":false,"EventID":"2","Icon":"icymiFlag","ForceDisabled":false},"3":{"EventName":"Perfect Counter","Enabled":false,"EventID":"3","Icon":"icymiTarget","ForceDisabled":false},"4":{"EventName":"Charlie Down","Enabled":false,"EventID":"4","Icon":"icymiSkull","ForceDisabled":false},"5":{"EventName":"Dance","Enabled":false,"EventID":"5","Icon":"icymiHearts","ForceDisabled":false},"6":{"EventName":"Level Complete","Enabled":true,"EventID":"6","Icon":"icymiCrown","ForceDisabled":false},"7":{"EventName":"Combo Streak","Enabled":true,"EventID":"7","Icon":"icymiFire","ForceDisabled":false},"8":{"EventName":"Multi K.O","Enabled":true,"EventID":"8","Icon":"icymiThreeSkulls","ForceDisabled":false}}},"1AcDGLTcrTa":{"GameName":"Deadlock","Enabled":true,"CategoryStringID":"1AcDGLTcrTa","ForceDisabled":false,"Events":{"1":{"EventName":"Kill","Enabled":false,"GroupID":1,"EventID":1,"Icon":"icymiDeadSkull","ForceDisabled":false},"2":{"EventName":"Death","Enabled":false,"EventID":2,"Icon":"icymiTombstone","ForceDisabled":false},"3":{"EventName":"2K","Enabled":true,"GroupID":1,"EventID":3,"Icon":"icymiCrossbones","ForceDisabled":false},"4":{"EventName":"3K","Enabled":true,"GroupID":1,"EventID":4,"Icon":"icymiThreeSkulls","ForceDisabled":false},"5":{"EventName":"4K","Enabled":true,"GroupID":1,"EventID":5,"Icon":"icymiSkull","ForceDisabled":false},"6":{"EventName":"5K","Enabled":true,"GroupID":1,"EventID":6,"Icon":"icymiNotch","ForceDisabled":false},"7":{"EventName":"6K","Enabled":true,"GroupID":1,"EventID":7,"Icon":"icymiCrown","ForceDisabled":false},"8":{"EventName":"Objective Destroyed","Enabled":false,"EventID":8,"Icon":"icymiCastle","ForceDisabled":true},"9":{"EventName":"Respawn","Enabled":false,"EventID":9,"Icon":"icymiMedicalCross","ForceDisabled":true},"10":{"EventName":"Phase","Enabled":false,"EventID":10,"Icon":"icymiFlag","ForceDisabled":true}},"Groups":{"1":"All Kills"}},"f-7RbbhET":{"GameName":"Dota 2","Enabled":true,"CategoryStringID":"f-7RbbhET","ForceDisabled":false,"Events":{"1":{"EventName":"Kill","Enabled":false,"GroupID":"1","EventID":"1","Icon":"icymiDeadSkull","ForceDisabled":false},"2":{"EventName":"Death","Enabled":false,"EventID":"2","Icon":"icymiTombstone","ForceDisabled":false},"3":{"EventName":"Assist","Enabled":false,"EventID":"3","Icon":"icymiFist","ForceDisabled":false},"4":{"EventName":"Aegis Picked Up","Enabled":false,"EventID":"4","Icon":"icymiDeadSkull","ForceDisabled":false},"5":{"EventName":"Aegis Snatched","Enabled":true,"EventID":"5","Icon":"icymiDeadSkull","ForceDisabled":false},"6":{"EventName":"Double Kill","Enabled":false,"GroupID":"1","EventID":"6","Icon":"icymiDeadSkull","ForceDisabled":false},"7":{"EventName":"TRIPLE Kill","Enabled":true,"GroupID":"1","EventID":"7","Icon":"icymiDeadSkull","ForceDisabled":false},"8":{"EventName":"ULTRA KILL!","Enabled":true,"GroupID":"1","EventID":"8","Icon":"icymiDeadSkull","ForceDisabled":false},"9":{"EventName":"RAMPAGE!!!","Enabled":true,"GroupID":"1","EventID":"9","Icon":"icymiDeadSkull","ForceDisabled":false}},"Groups":{"1":"All Kills"}},"fah-qzqo6No":{"GameName":"DREGS","Enabled":true,"CategoryStringID":"fah-qzqo6No","ForceDisabled":false,"Events":{"1":{"EventName":"Death","Enabled":true,"EventID":"1","Icon":"icymiDeadSkull","ForceDisabled":false}}},"3C6RvNAImg":{"GameName":"EA Sports FC Online","Enabled":true,"CategoryStringID":"3C6RvNAImg","ForceDisabled":false,"Events":{"1":{"EventName":"Goal","Enabled":true,"EventID":"1","Icon":"icymiFireball","ForceDisabled":false},"2":{"EventName":"Goal (Opponent)","Enabled":true,"EventID":"2","Icon":"icymiF","ForceDisabled":false},"3":{"EventName":"Own Goal","Enabled":true,"EventID":"3","Icon":"icymiF","ForceDisabled":false},"4":{"EventName":"Own Goal (Opponent)","Enabled":true,"EventID":"4","Icon":"icymiExplosion","ForceDisabled":false},"5":{"EventName":"Save","Enabled":true,"EventID":"5","Icon":"icymiExplosion2","ForceDisabled":false},"6":{"EventName":"Save (Opponent)","Enabled":true,"EventID":"6","Icon":"icymiFist","ForceDisabled":false},"7":{"EventName":"Shots","Enabled":true,"EventID":"7","Icon":"icymiF","ForceDisabled":false},"8":{"EventName":"Rules","Enabled":true,"EventID":"8","Icon":"icymiFlag","ForceDisabled":false},"9":{"EventName":"Player Crafting","Enabled":true,"EventID":"9","Icon":"icymiFireball","ForceDisabled":false},"10":{"EventName":"Player Pack Opening","Enabled":true,"EventID":"10","Icon":"icymiMagicSmoke","ForceDisabled":false}}},"dt7WA3OzKNM":{"GameName":"EMPULSE","Enabled":true,"CategoryStringID":"dt7WA3OzKNM","ForceDisabled":false,"Events":{"1":{"EventName":"Double Kill","Enabled":false,"GroupID":"1","EventID":"1","Icon":"icymiCrossbones","ForceDisabled":false},"2":{"EventName":"Triple Kill","Enabled":false,"GroupID":"1","EventID":"2","Icon":"icymiThreeSkulls","ForceDisabled":false},"3":{"EventName":"Quad Kill","Enabled":true,"GroupID":"1","EventID":"3","Icon":"icymiThreeSkulls","ForceDisabled":false},"4":{"EventName":"Penta Kill","Enabled":true,"GroupID":"1","EventID":"4","Icon":"icymiThreeSkulls","ForceDisabled":false},"5":{"EventName":"Hexa Kill","Enabled":true,"GroupID":"1","EventID":"5","Icon":"icymiThreeSkulls","ForceDisabled":false},"6":{"EventName":"Hepta Kill","Enabled":true,"GroupID":"1","EventID":"6","Icon":"icymiThreeSkulls","ForceDisabled":false},"7":{"EventName":"Octa Kill","Enabled":true,"GroupID":"1","EventID":"7","Icon":"icymiThreeSkulls","ForceDisabled":false},"8":{"EventName":"5 Kill Streak","Enabled":false,"GroupID":"2","EventID":"8","Icon":"icymiSkull","ForceDisabled":false},"9":{"EventName":"10 Kill Streak","Enabled":true,"GroupID":"2","EventID":"9","Icon":"icymiSkull","ForceDisabled":false},"10":{"EventName":"15 Kill Streak","Enabled":true,"GroupID":"2","EventID":"10","Icon":"icymiSkull","ForceDisabled":false},"11":{"EventName":"20 Kill Streak","Enabled":true,"GroupID":"2","EventID":"11","Icon":"icymiSkull","ForceDisabled":false},"12":{"EventName":"25 Kill Streak","Enabled":true,"GroupID":"2","EventID":"12","Icon":"icymiSkull","ForceDisabled":false},"13":{"EventName":"Grand Slam","Enabled":true,"EventID":"13","Icon":"icymiCrown","ForceDisabled":false},"14":{"EventName":"Clutch","Enabled":true,"EventID":"14","Icon":"icymiDeadSkull","ForceDisabled":false},"15":{"EventName":"Lockdown","Enabled":true,"EventID":"15","Icon":"icymiDeadSkull","ForceDisabled":false},"16":{"EventName":"Lone Wolf","Enabled":true,"EventID":"16","Icon":"icymiDeadSkull","ForceDisabled":false},"17":{"EventName":"Hard Carry","Enabled":true,"EventID":"17","Icon":"icymiDeadSkull","ForceDisabled":false},"18":{"EventName":"Mech Ace","Enabled":true,"EventID":"18","Icon":"icymiThreeSkulls","ForceDisabled":false},"19":{"EventName":"Hail Mary","Enabled":true,"EventID":"19","Icon":"icymiLudicrousShot","ForceDisabled":false},"20":{"EventName":"Shoot the Messenger","Enabled":true,"EventID":"20","Icon":"icymiGun","ForceDisabled":false}},"Groups":{"1":"Multi-Kills","2":"Kill Streaks"}},"1HkRV7MERT":{"GameName":"Euro Truck Simulator 2","Enabled":true,"CategoryStringID":"1HkRV7MERT","ForceDisabled":false,"Events":{"1":{"EventName":"Plugin Events","Enabled":true,"EventID":1,"Icon":"","ForceDisabled":false}}},"10cJzcPADb":{"GameName":"Fortnite","Enabled":true,"CategoryStringID":"10cJzcPADb","ForceDisabled":false,"Events":{"1":{"EventName":"Eliminated Player","Enabled":false,"GroupID":"1","EventID":"1","Icon":"icymiDeadSkull","ForceDisabled":false},"2":{"EventName":"Got Eliminated","Enabled":false,"EventID":"2","Icon":"icymiTombstone","ForceDisabled":false},"3":{"EventName":"Victory Royale","Enabled":true,"EventID":"3","Icon":"icymiCrown","ForceDisabled":false},"4":{"EventName":"Long Distance Shot","Enabled":true,"GroupID":"2","EventID":"4","Icon":"icymiTarget","ForceDisabled":false},"5":{"EventName":"Ludicrous Shot","Enabled":true,"GroupID":"2","EventID":"5","Icon":"icymiSights","ForceDisabled":false},"6":{"EventName":"Double Kill","Enabled":true,"GroupID":"1","EventID":"6","Icon":"icymiCrossbones","ForceDisabled":false},"7":{"EventName":"Multi Kill","Enabled":true,"GroupID":"1","EventID":"7","Icon":"icymiThreeSkulls","ForceDisabled":false},"8":{"EventName":"Knocked Player","Enabled":false,"EventID":8,"Icon":"icymiBoxingGlove","ForceDisabled":false},"9":{"EventName":"Knock Finished","Enabled":false,"EventID":9,"Icon":"icymiSkull","ForceDisabled":false},"10":{"EventName":"Headshot","Enabled":false,"GroupID":2,"EventID":10,"Icon":"icymiTarget","ForceDisabled":false},"11":{"EventName":"Got Knocked","Enabled":false,"EventID":11,"Icon":"icymiSleepFace","ForceDisabled":false}},"Groups":{"1":"All Kills","2":"Special Kills"},"GameModes":{"battle_royale":{"Name":"Battle Royale","Description":"Battle Royale and Zero Build, including ranked, tournaments and limited-time modes.","Enabled":true},"reload":{"Name":"Reload","Enabled":true},"og":{"Name":"OG","Enabled":true},"blitz_royale":{"Name":"Blitz Royale","Enabled":true},"ballistic":{"Name":"Ballistic","Enabled":true},"creative":{"Name":"Creative","Description":"Creative and UEFN islands.","Enabled":true},"other":{"Name":"Other","Description":"Other modes, such as Rocket Racing, LEGO Fortnite and Festival, or unavailable mode information.","Enabled":true}}},"1zecpLn85O7":{"GameName":"Ghost Janitors","Enabled":true,"CategoryStringID":"1zecpLn85O7","ForceDisabled":false,"Events":{"1":{"EventName":"Jump Scares","Enabled":false,"GroupID":"1","EventID":"1","Icon":"icymiDeadSkull","ForceDisabled":false},"2":{"EventName":"Brutal Jump Scares","Enabled":true,"EventID":"2","Icon":"icymiDeadSkull","ForceDisabled":false},"3":{"EventName":"Death","Enabled":true,"EventID":"3","Icon":"icymiDeadSkull","ForceDisabled":false}}},"r-K7qepLC":{"GameName":"GTA V","Enabled":true,"CategoryStringID":"r-K7qepLC","ForceDisabled":false,"Events":{"1":{"EventName":"FiveM Server Events","Enabled":true,"EventID":"1","Icon":"","ForceDisabled":false}}},"1GiXcAXZ7Ty":{"GameName":"Kingdom Come: Deliverance II","Enabled":true,"CategoryStringID":"1GiXcAXZ7Ty","ForceDisabled":false,"Events":{"1":{"EventName":"Plugin Events","Enabled":true,"EventID":1,"Icon":"","ForceDisabled":false}}},"bQnfO2HXP":{"GameName":"League of Legends","Enabled":true,"CategoryStringID":"bQnfO2HXP","ForceDisabled":false,"Events":{"1":{"EventName":"Enemy Slain","Enabled":false,"GroupID":"1","EventID":"1","Icon":"icymiDeadSkull","ForceDisabled":false},"2":{"EventName":"Triple Kill","Enabled":true,"GroupID":"1","EventID":"2","Icon":"icymiThreeSkulls","ForceDisabled":false},"3":{"EventName":"Quadra Kill","Enabled":true,"GroupID":"1","EventID":"3","Icon":"icymiSkull","ForceDisabled":false},"4":{"EventName":"Pentakill","Enabled":true,"GroupID":"1","EventID":"4","Icon":"icymiNotch","ForceDisabled":false},"5":{"EventName":"Double Kill","Enabled":false,"GroupID":"1","EventID":"5","Icon":"icymiCrossbones","ForceDisabled":false},"6":{"EventName":"Ace","Enabled":false,"GroupID":"1","EventID":"6","Icon":"icymiCrown","ForceDisabled":false},"7":{"EventName":"Player Slain","Enabled":false,"EventID":"7","Icon":"icymiTombstone","ForceDisabled":false},"8":{"EventName":"Baron Steal","Enabled":true,"GroupID":"2","EventID":"8","Icon":"icymiSkull","ForceDisabled":false},"9":{"EventName":"Baron Kill","Enabled":false,"GroupID":"2","EventID":"9","Icon":"icymiSkull","ForceDisabled":false},"10":{"EventName":"Turret Destroyed","Enabled":false,"GroupID":"3","EventID":"10","Icon":"icymiCastle","ForceDisabled":false},"11":{"EventName":"Inhibitor Destroyed","Enabled":false,"GroupID":"3","EventID":"11","Icon":"icymiCastle","ForceDisabled":false},"12":{"EventName":"Dragon Steal","Enabled":true,"GroupID":"2","EventID":"12","Icon":"icymiFireball","ForceDisabled":false},"13":{"EventName":"Dragon Kill","Enabled":false,"GroupID":"2","EventID":"13","Icon":"icymiFireball","ForceDisabled":false},"14":{"EventName":"Herald Steal","Enabled":false,"GroupID":"2","EventID":"14","Icon":"icymiSkull","ForceDisabled":false},"15":{"EventName":"Herald Kill","Enabled":false,"GroupID":"2","EventID":"15","Icon":"icymiSkull","ForceDisabled":false},"16":{"EventName":"Assist","Enabled":false,"EventID":"16","Icon":"icymiFist","ForceDisabled":false},"17":{"EventName":"Voidgrub Steal","Enabled":false,"GroupID":"2","EventID":"17","Icon":"icymiSkull","ForceDisabled":false},"18":{"EventName":"Voidgrub Kill","Enabled":false,"GroupID":"2","EventID":"18","Icon":"icymiSkull","ForceDisabled":false}},"Groups":{"1":"All Kills","2":"All Epic Monsters","3":"All Objectives"}},"1ypWQtSKBOL":{"GameName":"Marvel Rivals","Enabled":true,"CategoryStringID":"1ypWQtSKBOL","ForceDisabled":false,"Events":{"1":{"EventName":"2K","Enabled":true,"EventID":1,"Icon":"icymiCrossbones","ForceDisabled":false},"2":{"EventName":"3K","Enabled":true,"EventID":2,"Icon":"icymiThreeSkulls","ForceDisabled":false},"3":{"EventName":"4K","Enabled":true,"EventID":3,"Icon":"icymiSkull","ForceDisabled":false},"4":{"EventName":"5K","Enabled":true,"EventID":4,"Icon":"icymiNotch","ForceDisabled":false},"5":{"EventName":"Team Kill","Enabled":true,"EventID":5,"Icon":"icymiDeadSkull","ForceDisabled":false},"6":{"EventName":"Consecutive Kill","Enabled":false,"EventID":6,"Icon":"icymiFist","ForceDisabled":false},"7":{"EventName":"Overtime Round Win","Enabled":true,"EventID":7,"Icon":"icymiBoxingGlove","ForceDisabled":false},"8":{"EventName":"Death","Enabled":false,"EventID":8,"Icon":"icymiTombstone","ForceDisabled":false}}},"hAXdelx2t":{"GameName":"Minecraft","Enabled":true,"CategoryStringID":"hAXdelx2t","ForceDisabled":false,"Events":{"1":{"EventName":"Minecraft Events","Enabled":true,"EventID":"1","Icon":"","ForceDisabled":false}}},"17TfcRrk82u":{"GameName":"Overwatch","Enabled":true,"CategoryStringID":"17TfcRrk82u","ForceDisabled":false,"Events":{"1":{"EventName":"Manual Highlight","Enabled":true,"GroupID":1,"EventID":1,"Icon":"icymiFlag","ForceDisabled":false},"2":{"EventName":"Top5","Enabled":true,"GroupID":1,"EventID":2,"Icon":"icymiLudicrousShot","ForceDisabled":false},"3":{"EventName":"Play of the Game","Enabled":true,"GroupID":1,"EventID":3,"Icon":"icymiCrown","ForceDisabled":false},"4":{"EventName":"Final Blow","Enabled":true,"GroupID":2,"EventID":4,"Icon":"icymiDeadSkull","ForceDisabled":false},"5":{"EventName":"Elimination","Enabled":true,"GroupID":2,"EventID":5,"Icon":"icymiSkull","ForceDisabled":false},"6":{"EventName":"Assist","Enabled":true,"GroupID":2,"EventID":6,"Icon":"icymiFist","ForceDisabled":false},"7":{"EventName":"Death","Enabled":false,"GroupID":2,"EventID":7,"Icon":"icymiTombstone","ForceDisabled":false}},"Groups":{"1":"All Highlights","2":"Highlight Events"}},"1DoGZXjSERT":{"GameName":"Path of Exile 2","Enabled":true,"CategoryStringID":"1DoGZXjSERT","ForceDisabled":false,"Events":{"1":{"EventName":"Top Tier Drop","Enabled":true,"EventID":1,"Icon":"icymiDiamond","ForceDisabled":false},"2":{"EventName":"Boss Kill","Enabled":true,"EventID":2,"Icon":"icymiCrown","ForceDisabled":false},"3":{"EventName":"Death","Enabled":true,"EventID":3,"Icon":"icymiTombstone","ForceDisabled":false}}},"F6MuXa5mt":{"GameName":"PUBG","Enabled":true,"CategoryStringID":"F6MuXa5mt","ForceDisabled":false,"Events":{"1":{"EventName":"Chicken Dinner","Enabled":true,"EventID":"1","Icon":"icymiCrown","ForceDisabled":false},"2":{"EventName":"Kill","Enabled":true,"EventID":"2","Icon":"icymiDeadSkull","ForceDisabled":false},"3":{"EventName":"Groggy","Enabled":true,"EventID":"3","Icon":"icymiSights","ForceDisabled":false},"4":{"EventName":"Down","Enabled":false,"EventID":"4","Icon":"icymiCrossbones","ForceDisabled":false},"5":{"EventName":"Death","Enabled":false,"EventID":"5","Icon":"icymiTombstone","ForceDisabled":false}}},"HAuR_DD5N":{"GameName":"Rainbow Six Siege","Enabled":true,"CategoryStringID":"HAuR_DD5N","ForceDisabled":false,"Events":{"1":{"EventName":"Kill","Enabled":false,"GroupID":"1","EventID":"1","Icon":"icymiDeadSkull","ForceDisabled":false},"2":{"EventName":"2K","Enabled":false,"GroupID":"1","EventID":"2","Icon":"icymiCrossbones","ForceDisabled":false},"3":{"EventName":"3K","Enabled":true,"GroupID":"1","EventID":"3","Icon":"icymiThreeSkulls","ForceDisabled":false},"4":{"EventName":"4K","Enabled":true,"GroupID":"1","EventID":"4","Icon":"icymiDeadSkull","ForceDisabled":false},"5":{"EventName":"Ace","Enabled":true,"GroupID":"1","EventID":"5","Icon":"icymiCrown","ForceDisabled":false},"6":{"EventName":"Death","Enabled":false,"EventID":"6","Icon":"icymiTombstone","ForceDisabled":false},"7":{"EventName":"DBNO","Enabled":false,"EventID":7,"Icon":"icymiSicle","ForceDisabled":false},"8":{"EventName":"Downed","Enabled":false,"EventID":8,"Icon":"icymiSleepFace","ForceDisabled":false},"9":{"EventName":"Revive","Enabled":false,"EventID":9,"Icon":"icymiPotion","ForceDisabled":false},"10":{"EventName":"Revived","Enabled":false,"EventID":10,"Icon":"icymiPotion","ForceDisabled":false},"11":{"EventName":"Plant Attempt (You)","Enabled":false,"GroupID":2,"EventID":11,"Icon":"icymiMushroomCloud","ForceDisabled":false},"12":{"EventName":"Planted (You)","Enabled":false,"GroupID":2,"EventID":12,"Icon":"icymiMushroomCloud","ForceDisabled":false},"13":{"EventName":"Planted (Any)","Enabled":false,"GroupID":2,"EventID":13,"Icon":"icymiMushroomCloud","ForceDisabled":false},"14":{"EventName":"Defused (Any)","Enabled":false,"EventID":14,"Icon":"icymiSiren","ForceDisabled":false}},"Groups":{"1":"All Kills","2":"All Plants"}},"1JsGrcAjjoZ":{"GameName":"Rematch","Enabled":true,"CategoryStringID":"1JsGrcAjjoZ","ForceDisabled":false,"Events":{"1":{"EventName":"Goal Scored","Enabled":true,"EventID":"1","Icon":"icymiFireball","ForceDisabled":false}}},"1HfH5qHqa1y":{"GameName":"REPO","Enabled":true,"CategoryStringID":"1HfH5qHqa1y","ForceDisabled":false,"Events":{"1":{"EventName":"Death","Enabled":true,"EventID":"1","Icon":"icymiSkull","ForceDisabled":false},"2":{"EventName":"Item Break","Enabled":true,"EventID":"2","Icon":"icymiExplosion","ForceDisabled":false}}},"1e2Ad6EOaE":{"GameName":"Roblox","Enabled":true,"CategoryStringID":"1e2Ad6EOaE","ForceDisabled":false,"Events":{"1":{"EventName":"Roblox Events","Enabled":true,"EventID":"1","Icon":"","ForceDisabled":false}}},"adufon9HW":{"GameName":"Rocket League","Enabled":true,"CategoryStringID":"adufon9HW","ForceDisabled":false,"Events":{"1":{"EventName":"High Five","Enabled":true,"EventID":"1","Icon":"icymiPeace","ForceDisabled":false},"2":{"EventName":"Epic Save","Enabled":false,"GroupID":"2","EventID":"2","Icon":"icymiSiren","ForceDisabled":false},"4":{"EventName":"Overtime Goal","Enabled":true,"GroupID":"1","EventID":"4","Icon":"icymiRocket","ForceDisabled":false},"5":{"EventName":"Aerial Goal","Enabled":false,"GroupID":"1","EventID":"5","Icon":"icymiParachute","ForceDisabled":false},"6":{"EventName":"Pool Shot","Enabled":true,"GroupID":"1","EventID":"6","Icon":"icymiMeteor","ForceDisabled":false},"7":{"EventName":"Demolish","Enabled":false,"EventID":"7","Icon":"icymiBomb","ForceDisabled":false},"8":{"EventName":"Backwards Goal","Enabled":false,"GroupID":"1","EventID":"8","Icon":"icymiExplosion2","ForceDisabled":false},"9":{"EventName":"Bicycle Goal","Enabled":false,"GroupID":"1","EventID":"9","Icon":"icymiFireball","ForceDisabled":false},"10":{"EventName":"Long Goal","Enabled":false,"GroupID":"1","EventID":"10","Icon":"icymiSights","ForceDisabled":false},"11":{"EventName":"Turtle Goal","Enabled":true,"GroupID":"1","EventID":"11","Icon":"icymiVikingHelmet","ForceDisabled":false},"12":{"EventName":"Assist","Enabled":false,"EventID":"12","Icon":"icymiFist","ForceDisabled":false},"13":{"EventName":"Hoops Swish Goal","Enabled":false,"GroupID":"1","EventID":"13","Icon":"icymiWing","ForceDisabled":false},"14":{"EventName":"Goal","Enabled":false,"GroupID":"1","EventID":"14","Icon":"icymiFireball","ForceDisabled":false},"15":{"EventName":"Save","Enabled":false,"GroupID":"2","EventID":"15","Icon":"icymiMedicalCross","ForceDisabled":false},"16":{"EventName":"Low Five","Enabled":false,"EventID":"16","Icon":"icymiPeace","ForceDisabled":false},"17":{"EventName":"Zero Second Goal","Enabled":true,"GroupID":"1","EventID":"17","Icon":"icymiStopwatch","ForceDisabled":false}},"Groups":{"1":"All Goals","2":"All Saves"}},"1JWwOyWC_fi":{"GameName":"Runescape: Dragonwilds","Enabled":true,"CategoryStringID":"1JWwOyWC_fi","ForceDisabled":false,"Events":{"1":{"EventName":"Player Died","Enabled":true,"EventID":"1","Icon":"icymiDeadSkull","ForceDisabled":false}}},"45IvaQ6UIQc":{"GameName":"Sol Mates","Enabled":true,"CategoryStringID":"45IvaQ6UIQc","ForceDisabled":false,"Events":{"1":{"EventName":"Knocked Out","Enabled":false,"EventID":"1","Icon":"icymiDeadSkull","ForceDisabled":false},"2":{"EventName":"Multi-kill","Enabled":false,"EventID":"2","Icon":"icymiThreeSkulls","ForceDisabled":false},"3":{"EventName":"Falling Overboard","Enabled":true,"EventID":"3","Icon":"icymiDeadSkull","ForceDisabled":false},"4":{"EventName":"Boss Battle Win","Enabled":true,"EventID":"4","Icon":"icymiFireball","ForceDisabled":false},"5":{"EventName":"Pet the Cat","Enabled":true,"EventID":"5","Icon":"icymiFist","ForceDisabled":false}}},"2aTbIjiixLV":{"GameName":"Steam Achievements","Enabled":true,"CategoryStringID":"2aTbIjiixLV","ForceDisabled":false,"Events":{"1":{"EventName":"All Achievements","Enabled":false,"EventID":"1","Icon":"icymiTrophy","ForceDisabled":false},"2":{"EventName":"Rare (10% completion rate)","Enabled":true,"EventID":"2","Icon":"icymiTrophy","ForceDisabled":false},"3":{"EventName":"Ultra Rare (5% completion rate)","Enabled":true,"EventID":"3","Icon":"icymiTrophy","ForceDisabled":false}}},"2KcRYLvxuMX":{"GameName":"Teenage Mutant Ninja Turtles: Splintered Fate","Enabled":true,"CategoryStringID":"2KcRYLvxuMX","ForceDisabled":false,"Events":{"1":{"EventName":"Boss Defeat","Enabled":true,"EventID":1,"Icon":"icymiFlag","ForceDisabled":false}}},"doKANxF1102":{"GameName":"V.A.U.L.T Protocol","Enabled":true,"CategoryStringID":"doKANxF1102","ForceDisabled":false,"Events":{"1":{"EventName":"Mine Triggered","Enabled":true,"EventID":"1","Icon":"icymiExplosion","ForceDisabled":false},"2":{"EventName":"Two for two","Enabled":true,"EventID":"2","Icon":"icymiCrossbones","ForceDisabled":false},"3":{"EventName":"Observer Sighting","Enabled":true,"EventID":"3","Icon":"icymiBinoculars","ForceDisabled":false},"4":{"EventName":"Summary Verdict","Enabled":true,"EventID":"4","Icon":"icymiFlag","ForceDisabled":false},"5":{"EventName":"Dice Backfire","Enabled":true,"EventID":"5","Icon":"icymiExplosion2","ForceDisabled":false},"6":{"EventName":"Friendly Fire Last Hit","Enabled":true,"EventID":"6","Icon":"icymiSkull","ForceDisabled":false},"7":{"EventName":"Killed by Creature","Enabled":true,"EventID":"7","Icon":"icymiDeadSkull","ForceDisabled":false},"8":{"EventName":"Mushroom Trap","Enabled":true,"EventID":"8","Icon":"icymiMushroomCloud","ForceDisabled":false},"9":{"EventName":"Megaphone Moment","Enabled":false,"EventID":"9","Icon":"icymiSiren","ForceDisabled":false},"10":{"EventName":"Cat Attack","Enabled":true,"EventID":"10","Icon":"icymiFist","ForceDisabled":false}}},"yhmatYtVhB":{"GameName":"Valheim","Enabled":true,"CategoryStringID":"yhmatYtVhB","ForceDisabled":false,"Events":{"1":{"EventName":"Player Death","Enabled":true,"EventID":1,"Icon":"icymiTombstone","ForceDisabled":false},"2":{"EventName":"First Time Boss Kill","Enabled":true,"EventID":2,"Icon":"icymiCrossbones","ForceDisabled":false},"3":{"EventName":"Mini Boss Loot","Enabled":true,"EventID":3,"Icon":"icymiVikingHelmet","ForceDisabled":false}}},"fW3AZxHf_c":{"GameName":"Valorant","Enabled":true,"CategoryStringID":"fW3AZxHf_c","ForceDisabled":false,"Events":{"1":{"EventName":"Kill","Enabled":false,"EventID":"1","Icon":"icymiDeadSkull","ForceDisabled":false},"2":{"EventName":"2K","Enabled":false,"EventID":"2","Icon":"icymiCrossbones","ForceDisabled":false},"3":{"EventName":"3K","Enabled":true,"EventID":"3","Icon":"icymiThreeSkulls","ForceDisabled":false},"4":{"EventName":"4K","Enabled":true,"EventID":"4","Icon":"icymiSkull","ForceDisabled":false},"5":{"EventName":"Ace","Enabled":true,"EventID":"5","Icon":"icymiNotch","ForceDisabled":false},"6":{"EventName":"Death","Enabled":false,"EventID":"6","Icon":"icymiTombstone","ForceDisabled":false},"7":{"EventName":"Assist","Enabled":false,"EventID":"7","Icon":"icymiFist","ForceDisabled":false},"8":{"EventName":"Knife Kill","Enabled":true,"EventID":"8","Icon":"icymiKnife","ForceDisabled":false},"9":{"EventName":"First Blood","Enabled":false,"EventID":9,"Icon":"icymiSicle","ForceDisabled":false},"10":{"EventName":"Clutch","Enabled":true,"EventID":10,"Icon":"icymiBoxingGlove","ForceDisabled":false},"11":{"EventName":"Thrifty","Enabled":true,"EventID":11,"Icon":"icymiMoneyBag","ForceDisabled":false},"12":{"EventName":"Flawless","Enabled":false,"EventID":12,"Icon":"icymiDiamond","ForceDisabled":false}}},"1FBXjDOK9a":{"GameName":"War Thunder","Enabled":true,"CategoryStringID":"1FBXjDOK9a","ForceDisabled":false,"Events":{"1":{"EventName":"Plane Kill","Enabled":true,"GroupID":"1","EventID":"1","Icon":"icymiDeadSkull","ForceDisabled":false},"2":{"EventName":"Tank Kill","Enabled":true,"GroupID":"2","EventID":"2","Icon":"icymiDeadSkull","ForceDisabled":false},"3":{"EventName":"Ship Kill","Enabled":true,"GroupID":"3","EventID":"3","Icon":"icymiDeadSkull","ForceDisabled":false},"4":{"EventName":"Plane Crash","Enabled":false,"GroupID":"1","EventID":"4","Icon":"icymiExplosion","ForceDisabled":false},"5":{"EventName":"Ship Crash","Enabled":false,"GroupID":"3","EventID":"5","Icon":"icymiExplosion","ForceDisabled":false},"6":{"EventName":"Plane Death","Enabled":false,"GroupID":"1","EventID":"6","Icon":"icymiSkull","ForceDisabled":false},"7":{"EventName":"Tank Death","Enabled":false,"GroupID":"2","EventID":"7","Icon":"icymiSkull","ForceDisabled":false},"8":{"EventName":"Ship Death","Enabled":false,"GroupID":"3","EventID":"8","Icon":"icymiSkull","ForceDisabled":false}},"Groups":{"1":"Plane","2":"Tank","3":"Ship"}},"eCOc-Rgh4GH":{"GameName":"Wardogs","Enabled":true,"CategoryStringID":"eCOc-Rgh4GH","ForceDisabled":false,"Events":{"1":{"EventName":"Kill","Enabled":true,"EventID":1,"Icon":"icymiDeadSkull","ForceDisabled":false},"2":{"EventName":"2K","Enabled":true,"EventID":2,"Icon":"icymiCrossbones","ForceDisabled":false},"3":{"EventName":"3K","Enabled":true,"EventID":3,"Icon":"icymiThreeSkulls","ForceDisabled":false},"4":{"EventName":"4K","Enabled":true,"EventID":4,"Icon":"icymiSkull","ForceDisabled":false},"5":{"EventName":"5K","Enabled":true,"EventID":5,"Icon":"icymiNotch","ForceDisabled":false},"6":{"EventName":"Multi Kill","Enabled":true,"EventID":6,"Icon":"icymiCrown","ForceDisabled":false},"7":{"EventName":"Assist","Enabled":true,"EventID":7,"Icon":"icymiFist","ForceDisabled":false},"8":{"EventName":"Death","Enabled":true,"EventID":8,"Icon":"icymiTombstone","ForceDisabled":false},"9":{"EventName":"Revive","Enabled":true,"EventID":9,"Icon":"icymiPotion","ForceDisabled":true}}},"21OKfsPNf8h":{"GameName":"Whisk","Enabled":true,"CategoryStringID":"21OKfsPNf8h","ForceDisabled":false,"Events":{"1":{"EventName":"Stage Completion (New Best)","Enabled":true,"EventID":"1","Icon":"icymiCrown","ForceDisabled":false},"2":{"EventName":"Other Stage Completions","Enabled":false,"EventID":"2","Icon":"icymiCrown","ForceDisabled":false},"3":{"EventName":"Dream Cat Lost","Enabled":false,"EventID":"3","Icon":"icymiDeadSkull","ForceDisabled":false},"4":{"EventName":"Character Fall","Enabled":false,"EventID":"4","Icon":"icymiTombstone","ForceDisabled":false}}},"1T4SFvd94FA":{"GameName":"YAPYAP","Enabled":true,"CategoryStringID":"1T4SFvd94FA","ForceDisabled":false,"Events":{"1":{"EventName":"Deaths","Enabled":true,"EventID":"1","Icon":"","ForceDisabled":false}}},"1KyRdCKVT35":{"GameName":"ZeroSpace","Enabled":true,"CategoryStringID":"1KyRdCKVT35","ForceDisabled":false,"Events":{"1":{"EventName":"Victory","Enabled":false,"EventID":"1","Icon":"icymiFlag","ForceDisabled":false},"2":{"EventName":"Defeat","Enabled":false,"EventID":"2","Icon":"icymiF","ForceDisabled":false},"3":{"EventName":"Hero Takedown","Enabled":true,"EventID":"3","Icon":"icymiCrossbones","ForceDisabled":false},"4":{"EventName":"Hero Lost","Enabled":false,"EventID":"4","Icon":"icymiDeadSkull","ForceDisabled":false},"5":{"EventName":"Base Razed","Enabled":true,"EventID":"5","Icon":"icymiExplosion","ForceDisabled":false},"6":{"EventName":"Massacre","Enabled":true,"EventID":"6","Icon":"icymiThreeSkulls","ForceDisabled":false},"7":{"EventName":"Emperor Summoned","Enabled":true,"EventID":"7","Icon":"icymiMagicSmoke","ForceDisabled":false},"8":{"EventName":"Sol Invictus Down","Enabled":true,"EventID":"8","Icon":"icymiCrown","ForceDisabled":false}}},"1IJGmlRF3HI":{"CategoryStringID":"1IJGmlRF3HI","Events":{},"Enabled":true,"ForceDisabled":false},"26D5hV0gTqu":{"CategoryStringID":"26D5hV0gTqu","Events":{},"Enabled":true,"ForceDisabled":false},"5FsRVgww4b":{"CategoryStringID":"5FsRVgww4b","Events":{},"Enabled":true,"ForceDisabled":false},"RB-1hJHjsI":{"CategoryStringID":"RB-1hJHjsI","Events":{},"Enabled":true,"ForceDisabled":true},"2H1yPNnaVS":{"CategoryStringID":"2H1yPNnaVS","Events":{},"Enabled":true,"ForceDisabled":false},"fLk_vTAVwP2":{"CategoryStringID":"fLk_vTAVwP2","Events":{"1":{"EventID":"1","EventName":"Galley Curtain Jumpscare","Enabled":true,"ForceDisabled":false},"2":{"EventID":"2","EventName":"Bathroom Stall Jumpscare","Enabled":true,"ForceDisabled":false},"3":{"EventID":"3","EventName":"Thing On The Wing","Enabled":true,"ForceDisabled":false},"4":{"EventID":"4","EventName":"Joke Ending Scanner","Enabled":true,"ForceDisabled":false},"5":{"EventID":"5","EventName":"Joke Ending Fired","Enabled":true,"ForceDisabled":false},"6":{"EventID":"6","EventName":"Joke Ending Wheelie Chair","Enabled":false,"ForceDisabled":false},"7":{"EventID":"7","EventName":"Vending Machine Baby","Enabled":false,"ForceDisabled":false}},"Enabled":true,"ForceDisabled":false},"gnmBjz_euQE":{"CategoryStringID":"gnmBjz_euQE","Events":{"1":{"EventID":"1","EventName":"Stronghold Cleared","Enabled":true,"ForceDisabled":false,"Icon":"icymiAxe"},"2":{"EventID":"2","EventName":"Zodiac Defeated","Enabled":true,"ForceDisabled":false,"Icon":"icymiDeadSkull"},"3":{"EventID":"3","EventName":"Death","Enabled":true,"ForceDisabled":false,"Icon":"icymiDeadSkull"},"4":{"EventID":"4","EventName":"Miniboss Defeated","Enabled":true,"ForceDisabled":false,"Icon":"icymiExplosion"}},"Enabled":true,"ForceDisabled":false},"eAab0vVm_d4":{"CategoryStringID":"eAab0vVm_d4","Events":{"1":{"EventID":"1","EventName":"Critical Hit","Enabled":true,"ForceDisabled":false,"Icon":"icymiExplosion"}},"Enabled":true,"ForceDisabled":false},"1PwhuhJlTFq":{"CategoryStringID":"1PwhuhJlTFq","Events":{"1":{"EventID":"1","EventName":"Bike Smash","Enabled":true,"ForceDisabled":false}},"Enabled":true,"ForceDisabled":false},"ilQu88KHf-J":{"CategoryStringID":"ilQu88KHf-J","Events":{"1":{"EventID":"1","EventName":"Scam Success","Enabled":true,"ForceDisabled":false,"Icon":"icymiDollarSign"},"2":{"EventID":"2","EventName":"Call Hangup","Enabled":false,"ForceDisabled":false,"Icon":"icymiHeadset"},"3":{"EventID":"3","EventName":"Boss Review","Enabled":false,"ForceDisabled":false,"Icon":"icymiStopwatch"}},"Enabled":true,"ForceDisabled":false},"BgNo7im9Fcf":{"CategoryStringID":"BgNo7im9Fcf","Events":{"1":{"EventID":"1","EventName":"Teacher Knocks Out Friend","Enabled":true,"ForceDisabled":false,"Icon":"icymiSkull"}},"Enabled":true,"ForceDisabled":false},"UEqc2b6NTQ":{"CategoryStringID":"UEqc2b6NTQ","Events":{"1":{"EventID":"1","EventName":"Tag","Enabled":false,"ForceDisabled":false,"Icon":"icymiFist"},"2":{"EventID":"2","EventName":"Tag Streak","Enabled":true,"ForceDisabled":false,"Icon":"icymiFireball"}},"Enabled":true,"ForceDisabled":false},"hMpO160xhTi":{"CategoryStringID":"hMpO160xhTi","Events":{"1":{"EventID":"1","EventName":"Multi unit kill","Enabled":false,"ForceDisabled":false},"2":{"EventID":"2","EventName":"Large unit kill","Enabled":false,"ForceDisabled":false},"3":{"EventID":"3","EventName":"Multi structure destroy","Enabled":true,"ForceDisabled":false},"4":{"EventID":"4","EventName":"Boss kill","Enabled":true,"ForceDisabled":false},"5":{"EventID":"5","EventName":"Shipyard destroy","Enabled":true,"ForceDisabled":false}},"Enabled":true,"ForceDisabled":false},"BSV64G-qdDk":{"CategoryStringID":"BSV64G-qdDk","Events":{"1":{"EventID":"1","EventName":"Scare","Enabled":true,"ForceDisabled":false,"Icon":"icymiGhost"},"2":{"EventID":"2","EventName":"Treasure chest","Enabled":true,"ForceDisabled":false,"Icon":"icymiDollarSign"},"3":{"EventID":"3","EventName":"Room ended with an axe","Enabled":true,"ForceDisabled":false,"Icon":"icymiAxe"},"4":{"EventID":"4","EventName":"Room burned out","Enabled":true,"ForceDisabled":false,"Icon":"icymiFireball"},"5":{"EventID":"5","EventName":"That was not a guest","Enabled":true,"ForceDisabled":false,"Icon":"icymiDeadSkull"},"6":{"EventID":"6","EventName":"Your double","Enabled":false,"ForceDisabled":false,"Icon":"icymiHearts"},"7":{"EventID":"7","EventName":"Car alarm","Enabled":false,"ForceDisabled":false,"Icon":"icymiHeadset"}},"Enabled":true,"ForceDisabled":false},"Bogjbvcdbtr":{"CategoryStringID":"Bogjbvcdbtr","Events":{"1":{"EventID":"1","EventName":"Discovering the egg","Enabled":true,"ForceDisabled":false},"2":{"EventID":"2","EventName":"Get eaten by kraken","Enabled":true,"ForceDisabled":false},"3":{"EventID":"3","EventName":"Face parasites","Enabled":true,"ForceDisabled":false},"4":{"EventID":"4","EventName":"Power outage","Enabled":true,"ForceDisabled":false}},"Enabled":true,"ForceDisabled":false},"CekKAg-HAig":{"CategoryStringID":"CekKAg-HAig","Events":{"1":{"EventID":"1","EventName":"Kitchen Fire!","Enabled":true,"ForceDisabled":false,"Icon":"icymiFire"},"2":{"EventID":"2","EventName":"Slipped!","Enabled":true,"ForceDisabled":false,"Icon":"icymiDeadSkull"},"3":{"EventID":"3","EventName":"Smashed It","Enabled":true,"ForceDisabled":false},"4":{"EventID":"4","EventName":"Guest Stormed Out","Enabled":true,"ForceDisabled":false},"5":{"EventID":"5","EventName":"Health Inspector Verdict","Enabled":true,"ForceDisabled":false},"6":{"EventID":"6","EventName":"The Don Collects","Enabled":false,"ForceDisabled":false,"Icon":"icymiMoneyBag"},"7":{"EventID":"7","EventName":"The Big Finish","Enabled":false,"ForceDisabled":false}},"Enabled":true,"ForceDisabled":false},"qBG7rncLPB":{"CategoryStringID":"qBG7rncLPB","Events":{},"Enabled":true,"ForceDisabled":false},"xJSkOPqjopP":{"CategoryStringID":"xJSkOPqjopP","Events":{},"Enabled":true,"ForceDisabled":false},"DbS5FREj7WA":{"CategoryStringID":"DbS5FREj7WA","Events":{"1":{"EventID":"1","EventName":"Caught","Enabled":true,"ForceDisabled":false,"Icon":"icymiAngryBomb"},"2":{"EventID":"2","EventName":"Escaped","Enabled":true,"ForceDisabled":false,"Icon":"icymiDiamond"}},"Enabled":true,"ForceDisabled":false},"DdmempY9d2Q":{"CategoryStringID":"DdmempY9d2Q","Events":{"1":{"EventID":"1","EventName":"Multikill","Enabled":true,"ForceDisabled":false,"Icon":"icymiGun"},"2":{"EventID":"2","EventName":"Wallbang","Enabled":true,"ForceDisabled":false,"Icon":"icymiHeartSkull"},"3":{"EventID":"3","EventName":"Flickshot","Enabled":true,"ForceDisabled":false,"Icon":"icymiMeteor"},"4":{"EventID":"4","EventName":"Play of the Game","Enabled":true,"ForceDisabled":false,"Icon":"icymiCrown"},"5":{"EventID":"5","EventName":"Match Won","Enabled":true,"ForceDisabled":false,"Icon":"icymiFlag"},"6":{"EventID":"6","EventName":"Clan War Won","Enabled":false,"ForceDisabled":false,"Icon":"icymiThreeSkulls"}},"Enabled":true,"ForceDisabled":false},"pC6whykfIMT":{"CategoryStringID":"pC6whykfIMT","Events":{"1":{"EventID":"1","EventName":"Death Recap","Enabled":true,"ForceDisabled":false,"Icon":"icymiDeadSkull"},"2":{"EventID":"2","EventName":"Beat Biome","Enabled":true,"ForceDisabled":false,"Icon":"icymiFlag"}},"Enabled":true,"ForceDisabled":false},"t9mrPpDlqIH":{"CategoryStringID":"t9mrPpDlqIH","Events":{"1":{"EventID":"1","EventName":"Game Over","Enabled":true,"ForceDisabled":false,"Icon":"icymiDeadSkull"}},"Enabled":true,"ForceDisabled":false}},"categoryId":null},{"key":"RobloxAutoClipBlacklist","value":[],"categoryId":null},{"key":"MinecraftAutoClipBlacklist","value":[],"categoryId":null},{"key":"GTAAutoClipBlacklist","value":[],"categoryId":null},{"key":"KCD2AutoClipBlacklist","value":[],"categoryId":null},{"key":"SteamAchievementsAutoClipBlacklist","value":[],"categoryId":null},{"key":"InMemoryBuffer","value":true,"categoryId":null},{"key":"LiveStreamingEnabled","value":false,"categoryId":null},{"key":"LiveStreamingPlatform","value":"twitch","categoryId":null},{"key":"LiveStreamingStreamKeys","value":{},"categoryId":null},{"key":"LiveStreamingIngestUrl","value":"","categoryId":null},{"key":"MicEnabled","value":true,"categoryId":null},{"key":"MicNoiseGateEnabled","value":false,"categoryId":null},{"key":"MicNoiseGateThreshold","value":-100,"categoryId":null},{"key":"MicNoiseSuppressionEnabled","value":false,"categoryId":null},{"key":"MicSoundGain","value":0.5,"categoryId":null},{"key":"MonitorDeviceName","value":null,"categoryId":null},{"key":"MonoMicAudio","value":false,"categoryId":null},{"key":"MultipleAudioTracks","value":true,"categoryId":null},{"key":"PassiveGameSwitchEnabled","value":true,"categoryId":null},{"key":"PreferGameCapture","value":true,"categoryId":null},{"key":"PushToTalkEnabled","value":false,"categoryId":null},{"key":"RecordingEnabled","value":true,"categoryId":null},{"key":"Resolution","value":{"width":1280,"height":720},"categoryId":null},{"key":"SDKMode","value":false,"categoryId":null},{"key":"SelectedAudioDevices","value":["Auto"],"categoryId":null},{"key":"SelectedGPUDevice","value":"Auto","categoryId":null},{"key":"SelectedMicDevice","value":"Auto","categoryId":null},{"key":"ShowCursor","value":true,"categoryId":null},{"key":"ShowOverlay","value":true,"categoryId":null},{"key":"TargetFPS","value":60,"categoryId":null},{"key":"VoiceClippingEnabled","value":false,"categoryId":null},{"key":"VoiceClippingAssistantNames","value":["Medal"],"categoryId":null},{"key":"VoiceCommandsActiveConfig","value":{"commands":[]},"categoryId":null},{"key":"VideoOverlayConfig","value":[],"categoryId":null}]
+[Debug | 12:03:30 AM | 1] Settings [scope:<global>]: Audio Mode Configuration changed from {"type":null,"sources":null,"devices":null,"volume":50,"pcAudioEnabled":false} --> {"type":"splitByProcess","sources":[{"id":"game-audio","enabled":true,"volume":100},{"id":"MedalEncoder.exe","enabled":true,"volume":100},{"id":"Discord.exe","enabled":true,"volume":100}],"devices":null,"volume":50,"pcAudioEnabled":false}
+[Debug | 12:03:30 AM | 1] Settings [scope:<global>]: Clip Folder changed from C:\Medal --> C:\Medal\
+[Debug | 12:03:30 AM | 1] Settings [scope:<global>]: Codec changed from H264 --> H265
+[Warning | 12:03:30 AM | 1] Setting not found: ExternalFileSources
+[Debug | 12:03:30 AM | 1] Settings [scope:<global>]: Game Controls Collection Enabled changed from True --> False
+[Debug | 12:03:30 AM | 1] Settings [scope:<global>]: Auto Clipping Sound Alerts changed from True --> False
+[Debug | 12:03:30 AM | 1] Settings [scope:<global>]: Clip Sound Path changed from  --> <null>
+[Debug | 12:03:30 AM | 1] Settings [scope:<global>]: Hotkeys changed from [clip: short_press of keyboard:F8] --> [clip;length=30: short_press of keyboard:F8, segment_toggle: short_press of keyboard:ALT + F7, bookmark: short_press of keyboard:F8, switch_game: short_press of keyboard:F10, screenshot: short_press of keyboard:F7]
+[Debug | 12:03:30 AM | 1] Settings [scope:<global>]: ICYMI Enabled changed from False --> True
+[Debug | 12:03:30 AM | 1] Settings [scope:various]: ICYMI Event Settings changed (23F-rzvT_Wq + 31sDPVvnKB + 1yiAFx4tcmo + 1giLEcuGln2 + fXsm6JtON7 + 1MC_BVn3W7R + 1AcDGLTcrTa + f-7RbbhET + fah-qzqo6No + 3C6RvNAImg + dt7WA3OzKNM + 1HkRV7MERT + 10cJzcPADb + 1zecpLn85O7 + r-K7qepLC + 1GiXcAXZ7Ty + bQnfO2HXP + 1ypWQtSKBOL + hAXdelx2t + 17TfcRrk82u + 1DoGZXjSERT + F6MuXa5mt + HAuR_DD5N + 1JsGrcAjjoZ + 1HfH5qHqa1y + 1e2Ad6EOaE + adufon9HW + 1JWwOyWC_fi + 45IvaQ6UIQc + 2aTbIjiixLV + 2KcRYLvxuMX + doKANxF1102 + yhmatYtVhB + fW3AZxHf_c + 1FBXjDOK9a + eCOc-Rgh4GH + 21OKfsPNf8h + 1T4SFvd94FA + 1KyRdCKVT35 + 1IJGmlRF3HI + 26D5hV0gTqu + 5FsRVgww4b + RB-1hJHjsI + 2H1yPNnaVS + fLk_vTAVwP2 + gnmBjz_euQE + eAab0vVm_d4 + 1PwhuhJlTFq + ilQu88KHf-J + BgNo7im9Fcf + UEqc2b6NTQ + hMpO160xhTi + BSV64G-qdDk + Bogjbvcdbtr + CekKAg-HAig + qBG7rncLPB + xJSkOPqjopP + DbS5FREj7WA + DdmempY9d2Q + pC6whykfIMT + t9mrPpDlqIH)
+[Warning | 12:03:30 AM | 1] Setting not found: LiveStreamingEnabled
+[Warning | 12:03:30 AM | 1] Setting not found: LiveStreamingPlatform
+[Warning | 12:03:30 AM | 1] Setting not found: LiveStreamingStreamKeys
+[Warning | 12:03:30 AM | 1] Setting not found: LiveStreamingIngestUrl
+[Debug | 12:03:30 AM | 1] Settings [scope:<global>]: Mic Enabled changed from False --> True
+[Debug | 12:03:30 AM | 1] Settings [scope:<global>]: Mic Noise Gate Threshold changed from -30 --> -100
+[Info | 12:03:30 AM | 1] Empty monitor device name, using primary monitor \\.\DISPLAY1
+[Debug | 12:03:30 AM | 1] Settings [scope:<global>]: Monitor Device Name changed from  --> \\.\DISPLAY1
+[Warning | 12:03:30 AM | 4] Process tracker WMI start failed (access denied)
+[Debug | 12:03:30 AM | 1] Settings [scope:<global>]: Show Cursor changed from False --> True
+[Debug | 12:03:30 AM | 1] Settings [scope:<global>]: Target FPS changed from 30 --> 60
+[Debug | 12:03:30 AM | 4] ProcessTracker using polling backend (interval: 5.0s)
+[Debug | 12:03:30 AM | 4] Going to switch to new game info DB from C:\Users\Alberto\AppData\Local\Medal\recorder-2650.4361.1\MedalGameInfo.db
+[Debug | 12:03:30 AM | 4] Acquired game info DB write lock
+[Debug | 12:03:30 AM | 4] Successfully switched to new game info DB
+[Debug | 12:03:30 AM | 4] Released game info DB write lock
+[Debug | 12:03:30 AM | 4] Opened existing default game info DB
+[Info | 12:03:30 AM | 4] GameDB: C:\Users\Alberto\AppData\Local\Medal\recorder-2650.4361.1\MedalGameInfo.db
+[Info | 12:03:30 AM | 7] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:03:30 AM | 1] Current disk space 156274114560, min disk space requirement 1094000000
+[Info | 12:03:30 AM | 1] [ESM Event] - ConfigChanged
+[Info | 12:03:30 AM | 7] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:03:30 AM | 7] Local Info: {"Version":"0.0","Command":"none","Environment":"production"}
+[Info | 12:03:30 AM | 7] Downloading new game database from https://cdn.medal.tv/asset/games-db/production/MedalGameInfo-2.2257.db
+[Debug | 12:03:30 AM | 1] Config change: MaxClipDuration (<global> + 23F-rzvT_Wq + 31sDPVvnKB + 1yiAFx4tcmo + 1giLEcuGln2 + fXsm6JtON7 + 1MC_BVn3W7R + 1AcDGLTcrTa + f-7RbbhET + fah-qzqo6No + 3C6RvNAImg + dt7WA3OzKNM + 1HkRV7MERT + 10cJzcPADb + 1zecpLn85O7 + r-K7qepLC + 1GiXcAXZ7Ty + bQnfO2HXP + 1ypWQtSKBOL + hAXdelx2t + 17TfcRrk82u + 1DoGZXjSERT + F6MuXa5mt + HAuR_DD5N + 1JsGrcAjjoZ + 1HfH5qHqa1y + 1e2Ad6EOaE + adufon9HW + 1JWwOyWC_fi + 45IvaQ6UIQc + 2KcRYLvxuMX + doKANxF1102 + yhmatYtVhB + fW3AZxHf_c + 1FBXjDOK9a + eCOc-Rgh4GH + 21OKfsPNf8h + 1T4SFvd94FA + 1KyRdCKVT35 + 1IJGmlRF3HI + 26D5hV0gTqu + 5FsRVgww4b + RB-1hJHjsI + 2H1yPNnaVS + fLk_vTAVwP2 + gnmBjz_euQE + eAab0vVm_d4 + 1PwhuhJlTFq + ilQu88KHf-J + BgNo7im9Fcf + UEqc2b6NTQ + hMpO160xhTi + BSV64G-qdDk + Bogjbvcdbtr + CekKAg-HAig + qBG7rncLPB + xJSkOPqjopP + DbS5FREj7WA + DdmempY9d2Q + pC6whykfIMT + t9mrPpDlqIH), VideoCaptureProperties (<global>), VideoEncoderProperties (<global>), AudioInputLayout (<global>), AudioProcessorProperties (<global>), AudioOutputLayout (<global>), ScreenRecordingMonitor (<global>), IsCursorRecorded (<global>), ICYMIEventSettings (<global> + 23F-rzvT_Wq + 31sDPVvnKB + 1yiAFx4tcmo + 1giLEcuGln2 + fXsm6JtON7 + 1MC_BVn3W7R + 1AcDGLTcrTa + f-7RbbhET + fah-qzqo6No + 3C6RvNAImg + dt7WA3OzKNM + 1HkRV7MERT + 10cJzcPADb + 1zecpLn85O7 + r-K7qepLC + 1GiXcAXZ7Ty + bQnfO2HXP + 1ypWQtSKBOL + hAXdelx2t + 17TfcRrk82u + 1DoGZXjSERT + F6MuXa5mt + HAuR_DD5N + 1JsGrcAjjoZ + 1HfH5qHqa1y + 1e2Ad6EOaE + adufon9HW + 1JWwOyWC_fi + 45IvaQ6UIQc + 2KcRYLvxuMX + doKANxF1102 + yhmatYtVhB + fW3AZxHf_c + 1FBXjDOK9a + eCOc-Rgh4GH + 21OKfsPNf8h + 1T4SFvd94FA + 1KyRdCKVT35 + 1IJGmlRF3HI + 26D5hV0gTqu + 5FsRVgww4b + RB-1hJHjsI + 2H1yPNnaVS + fLk_vTAVwP2 + gnmBjz_euQE + eAab0vVm_d4 + 1PwhuhJlTFq + ilQu88KHf-J + BgNo7im9Fcf + UEqc2b6NTQ + hMpO160xhTi + BSV64G-qdDk + Bogjbvcdbtr + CekKAg-HAig + qBG7rncLPB + xJSkOPqjopP + DbS5FREj7WA + DdmempY9d2Q + pC6whykfIMT + t9mrPpDlqIH)
+[Info | 12:03:30 AM | 1] [WSRequests] Sending KV encoderOptions + System.String[]
+[Info | 12:03:30 AM | 1] [Settings] Custom game settings received: []
+[Info | 12:03:30 AM | 1] Initial app settings - Advanced Window Capture is False - Aspect Ratio is Custom - Auth Key is <hidden> - Bitrate is 10 - Clip Folder is C:\Medal\ - Codec is H265 - Detect All Games is False - Development Mode Enabled is False - Discord Audio Enabled is False - Encoder is GPU - Environment is production - Experimental Capture is False - Force Window Capture is False - Full Session Mode Enabled is False - History Mode Enabled is False - History Storage Limit Minutes is 120 - Game Audio Only Enabled is False - Game Controls Collection Enabled is False - Profile Recommendation Services Enabled is True - Clip Saved Sound Alerts is True - Bookmark Saved Sound Alerts is True - Session Toggle Sound Alerts is True - Auto Clipping Sound Alerts is False - Disk Full Sound Alerts is True - Screenshot Sound Alerts is True - Global Sound Alerts is True - Clip Sound is default - Clip Sound Path is <null> - Audio Notification Volume is 1 - HDR Compatibility is False - Hotkeys is [clip;length=30: short_press of keyboard:F8, segment_toggle: short_press of keyboard:ALT + F7, bookmark: short_press of keyboard:F8, switch_game: short_press of keyboard:F10, screenshot: short_press of keyboard:F7] - ICYMI Enabled is True - ICYMI Event Settings is <hidden> - In Memory Buffer is True - Keyboard Mouse Overlay Enabled is False - Keyboard Mouse Overlay Position is 2 - Keyboard Mouse Overlay Layout is qwerty_truncated - Manual Recording Enabled is False - Mic Enabled is True - Mic Noise Gate Enabled is False - Mic Noise Gate Threshold is -100 - Mic Noise Suppression Enabled is False - Mic Sound Gain is 0.5 - Monitor Device Name is \\.\DISPLAY1 - Mono Mic Audio is False - Multiple Audio Tracks is True - Audio Mode Configuration is {"type":"splitByProcess","sources":[{"id":"game-audio","enabled":true,"volume":100},{"id":"MedalEncoder.exe","enabled":true,"volume":100},{"id":"Discord.exe","enabled":true,"volume":100}],"devices":null,"volume":50,"pcAudioEnabled":false} - Passive Game Switching Enabled is True - Prefer Game Capture is True - Push To Talk Enabled is False - Recording Enabled is True - Resolution is {Width=1280, Height=720} - Screen Capture Enabled is False - SDK Mode Enabled is False - Selected Audio Devices is [Auto] - Selected GPU Device is Auto - Selected Mic Device is Auto - Selected Webcam Device is {"id":"<None>","label":"<None>","value":"<None>","type":"<None>"} - Show Cursor is True - Show Overlay is True - Target FPS is 60 - Framerate Mode is SCOPE_VID_FPS_MODE_VFR - User ID is -1 - Username is  - Video Overlay Config is [] - Voice Clipping Enabled is False - Voice Clipping Assistant Names is [Medal] - Roblox Auto Clip Blacklist is [] - Minecraft Auto Clip Blacklist is [] - GTA Auto Clip Blacklist is [] - KCD2 Auto Clip Blacklist is [] - Third Party Server Auto Clip Blacklist is [] - Steam Achievements Auto Clip Blacklist is [] - Voice Commands Active Config is [] voskModelPath='' - Webcam Overlay Enabled is False - Webcam Overlay Position is 1
+[Info | 12:03:30 AM | 8] [GameState] Contexts updated to [STEAM_APP:431960], resending game state to backend.
+[Info | 12:03:30 AM | 8] [GameScanner] Sent Steam process info for 'wallpaper64' with app id: 431960
+[Info | 12:03:30 AM | 18] [GameState] Session ID generated: f900d325-2346-43ee-80e3-5f3f785ebbff
+[Debug | 12:03:30 AM | 8] Checking window: WPELiveWallpaper (196802, WPEDesktopDX11Window)
+[Info | 12:03:30 AM | 1] Set process priority to High
+[Debug | 12:03:30 AM | 8] Checking window under process wallpaper64 against 0 games with LTs 
+[Info | 12:03:30 AM | 8] [GameScanner] Found Steam app 431960 for process wallpaper64. Attempting to grab from steam games DB...
+[Debug | 12:03:30 AM | 8] Checking window against 0 Steam apps
+[Info | 12:03:30 AM | 8] [GameState] Contexts updated to [STEAM_APP:431960], resending game state to backend.
+[Info | 12:03:30 AM | 8] [GameScanner] Sent Steam process info for 'wallpaper64' with app id: 431960
+[Debug | 12:03:30 AM | 8] Checking window: WPELiveWallpaper (131554, WPEDesktopDX11Window)
+[Debug | 12:03:30 AM | 8] Checking window under process wallpaper64 against 0 games with LTs 
+[Info | 12:03:30 AM | 8] [GameScanner] Found Steam app 431960 for process wallpaper64. Attempting to grab from steam games DB...
+[Debug | 12:03:30 AM | 8] Checking window against 0 Steam apps
+[Debug | 12:03:30 AM | 21] Window thread message loop starting: InputManager
+[Info | 12:03:30 AM | 1] Found 1 adapters:
+[Info | 12:03:30 AM | 1]     66098: NVIDIA GeForce RTX 4080 (10DE:2704), VRAM: 16048 MiB, codecs: AV1 (BGRA32 @ 192x128-8192x8192), H.264 (BGRA32 @ 145x49-4096x4096), H.265 (BGRA32 @ 129x33-8192x8192)
+[Info | 12:03:30 AM | 1] Supported video encoder options: NVIDIA GeForce RTX 4080
+[Info | 12:03:30 AM | 1] Completed hardware encoder detection, found 1 hardware encoder options
+[Info | 12:03:30 AM | 4] Updated hotkeys for (none), now have 5 hotkeys configured
+[Info | 12:03:30 AM | 1] [WSRequests] Sending KV gpuDevices + System.Collections.Generic.List`1[System.String]
+[Info | 12:03:30 AM | 1] [WSRequests] Sending KV gpuCodecs + System.Collections.Generic.Dictionary`2[System.String,System.String[]]
+[Info | 12:03:30 AM | 1] GPUPreference: no existing preference found
+[Info | 12:03:30 AM | 1] GPUPreference: current preference 0 is OK, continuing
+[Info | 12:03:30 AM | 1] Performing MPO capability checks. IsForceDisabled: False
+[Info | 12:03:30 AM | 1]   Adapter: NVIDIA GeForce RTX 4080 (Vendor 0x10DE, Device 0x2704)
+[Info | 12:03:30 AM | 1]     Output 0: \\.\DISPLAY1 2560x1440 at (0,0) | SupportsOverlays: False | Formats: B8G8R8A8_UNorm, R10G10B10A2_UNorm | Planes (total/RGB/YUV): 4/3/3 | ColorSpace: RgbFullG22NoneP709
+[Info | 12:03:30 AM | 1]     Output 1: \\.\DISPLAY2 1920x1080 at (-1920,215) | SupportsOverlays: False | Formats: B8G8R8A8_UNorm, R10G10B10A2_UNorm | Planes (total/RGB/YUV): 1/3/3 | ColorSpace: RgbFullG22NoneP709
+[Debug | 12:03:30 AM | 1] OpenGL present mode not set
+[Debug | 12:03:30 AM | 7] Going to switch to new game info DB from C:\Users\Alberto\AppData\Local\Medal\recorder-2650.4361.1\MedalGameInfo.db
+[Debug | 12:03:30 AM | 7] Acquired game info DB write lock
+[Debug | 12:03:30 AM | 1] HookLibraryManager cleaned up 1 old hook DLLs, leaving 0
+[Info | 12:03:30 AM | 1] Removed existing Vulkan registry info [C:\Users\Alberto\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134413958046295541\medal-vulkan64-v2.json]
+[Info | 12:03:30 AM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Alberto\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134414174106090049\medal-hook64-v2.dll
+[Info | 12:03:30 AM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Alberto\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134414174106090049\medal-vulkan64-v2.json
+[Debug | 12:03:30 AM | 1] Copied hook files for Vulkan-v2 support
+[Info | 12:03:30 AM | 1] Updated Vulkan v2 registry info [C:\Users\Alberto\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134414174106090049]
+[Debug | 12:03:30 AM | 7] Successfully switched to new game info DB
+[Debug | 12:03:30 AM | 7] Released game info DB write lock
+[Info | 12:03:30 AM | 7] Game database updated. Version: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Debug | 12:03:30 AM | 1] [OpenXR Layer] OpenXR tracking disabled, removed layer registration
+[Info | 12:03:30 AM | 7] GameDB: C:\Users\Alberto\AppData\Local\Medal\recorder-2650.4361.1\MedalGameInfo.db
+[Info | 12:03:30 AM | 7] Initial game DB update check: update attempted and succeeded
+[Info | 12:03:30 AM | 1] [StatsApiUtils] Parsed D:\rocketleague\TAGame\Config\DefaultStatsAPI.ini: Port=49123, PacketSendRate=1
+[Warning | 12:03:30 AM | 1] [Dota2] Game Library Base Path is null -- cannot write GSI file.
+[Warning | 12:03:30 AM | 1] [CounterStrike2] Game Library Base Path is null -- cannot write GSI file.
+[Info | 12:03:30 AM | 1] [GameState] Timer started
+[Warning | 12:03:30 AM | 1] [DiscordVoiceChatListener] Error initializing voice chat state from log: The process cannot access the file 'C:\Users\Alberto\AppData\Roaming\discord\logs\renderer_js.log' because it is being used by another process.
+[Info | 12:03:30 AM | 1] [DiscordUserIdHandler] Discord user ID set to: 477154271939264543
+[Info | 12:03:30 AM | 1] [DiscordUserIdListener] Initialized user ID from log file
+[Info | 12:03:30 AM | 1] Started monitoring log file at C:\Users\Alberto\AppData\Roaming\discord\logs\renderer_js.log
+[Info | 12:03:30 AM | 1] Incremental mode detected: starting from end of log file
+[Info | 12:03:30 AM | 1] Started monitoring log file at C:\Users\Alberto\AppData\Roaming\discord\logs\discord_hook.log
+[Info | 12:03:30 AM | 1] Initial scan complete
+[Info | 12:03:30 AM | 1] [DiscordVoiceChatService] Started Discord voice chat monitoring
+[Info | 12:03:30 AM | 1] System supports GAO / process capture audio
+[Info | 12:03:30 AM | 4] Memory-mapped file does not exist.
+[Info | 12:03:30 AM | 4] Config file not found at C:\Users\Alberto\AppData\Local\NVIDIA Corporation\NvNode\nodejs.json
+[Info | 12:03:30 AM | 4] Config file does not exist
+[Info | 12:03:30 AM | 1] TPGame API started at http://localhost:12665
+[Info | 12:03:30 AM | 7] Event queue health check has started.
+[Info | 12:03:30 AM | 22] Event queue processing has started.
+[Info | 12:03:30 AM | 1] ----[ESM State]: SelectTarget----
+[Info | 12:03:30 AM | 1] [ESM Event] - ConsiderSwitchRecording
+[Debug | 12:03:30 AM | 22] [EventProcessor] [->] ConsiderSwitchRecording
+[Info | 12:03:30 AM | 22] [SelectTarget] Considering switching target while idle (SystemInitiated, category: <none>, process: <none>)
+[Debug | 12:03:30 AM | 22] Considering recording with 0 hint targets and 0 avoid targets
+[Debug | 12:03:30 AM | 22] No viable targets available
+[Debug | 12:03:30 AM | 22] [EventProcessor] [<-] ConsiderSwitchRecording ElapsedTime: 13ms
+[Info | 12:03:30 AM | 1] Started monitoring log file at C:\Program Files (x86)\Steam\logs\steamui_librarycache.txt
+[Info | 12:03:30 AM | 1] Initial scan complete
+[Debug | 12:03:30 AM | 20] [HAGS] Status for NVIDIA GeForce RTX 4080 (66098): enabled (default disabled), driver support Stable, from D3DKMT/WDDM2.9
+[Debug | 12:03:31 AM | 20] Hardware collection completed in 699.505ms
+[Debug | 12:03:31 AM | 20] {"GPU":[{"Name":"NVIDIA GeForce RTX 4080","VideoProcessor":"NVIDIA GeForce RTX 4080","AdapterDACType":"Integrated RAMDAC","InstalledDisplayDrivers":"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvmd.inf_amd64_ffd9a18b05442e28\\nvldumdx.dll,C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvmd.inf_amd64_ffd9a18b05442e28\\nvldumdx.dll,C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvmd.inf_amd64_ffd9a18b05442e28\\nvldumdx.dll,C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\nvmd.inf_amd64_ffd9a18b05442e28\\nvldumdx.dll","AdapterRAM":"16.0 GB","AdapterRAMBytes":"17171480576","DriverVersion":"610.88","Vendor":"Nvidia"},{"Name":"Intel(R) UHD Graphics 770","VideoProcessor":"Intel(R) UHD Graphics 770","AdapterDACType":"Internal","InstalledDisplayDrivers":"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_68fe65fbc646d3a4\\igdumdim64.dll,C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_68fe65fbc646d3a4\\igd10iumd64.dll,C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_68fe65fbc646d3a4\\igd10iumd64.dll,C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_68fe65fbc646d3a4\\igd12umd64.dll","AdapterRAM":"2.0 GB","AdapterRAMBytes":"2147479552","DriverVersion":"101.7082","Vendor":"Intel"}],"HardDrives":[{"Name":"Drive C:\\","Drive type":"Fixed","Volume label":"","File system":"NTFS","Available space to current user":"145.5 GB","Total available space":"145.5 GB","Total size of drive":"930.5 GB","Root directory":"C:\\","MediaType":"HDD"},{"Name":"Drive D:\\","Drive type":"Fixed","Volume label":"juegos","File system":"NTFS","Available space to current user":"2.4 TB","Total available space":"2.4 TB","Total size of drive":"3.6 TB","Root directory":"D:\\","MediaType":"SSD"}],"CPU":[{"Name":"Intel(R) Core(TM) i9-14900K","DeviceID":"CPU0","Manufacturer":"GenuineIntel","CurrentClockSpeed":"3200","Caption":"Intel64 Family 6 Model 183 Stepping 1","NumberOfCores":"24","NumberOfEnabledCore":"24","NumberOfLogicalProcessors":"32","Architecture":"x64","Family":"207","ProcessorType":"Central Processor","AddressWidth":"64","MaxClockSpeed":"3200 MHz","InstructionSet":"AVX2"}],"Memory":[{"Capacity":"16384","Manufacturer":"Kingston","PartNumber":"KF552C40-16","Speed":"5200","MemoryType":"Unknown"},{"Capacity":"16384","Manufacturer":"Kingston","PartNumber":"KF552C40-16","Speed":"5200","MemoryType":"Unknown"}],"OS":[{"Caption":"Microsoft Windows 11 Pro","WindowsDirectory":"C:\\WINDOWS","ProductType":"1","SystemDirectory":"C:\\WINDOWS\\system32","CountryCode":"34","CurrentTimeZone":"60","Locale":"0c0a","EncryptionLevel":"256","OSArchitecture":"64 bits","OSLanguage":"3082","OSType":"18","Version":"10.0.26300.9974","HAGSEnabled":"True"}],"Monitors":[{"Name":"OMEN 27qs","BitsPerPixel":"32","ScreenWidth":"2560","ScreenHeight":"1440","Primary":"True","AspectRatio":"16:9","Diagonal":"24"},{"Name":"VG248","BitsPerPixel":"32","ScreenWidth":"1920","ScreenHeight":"1080","Primary":"False","AspectRatio":"16:9","Diagonal":"27"}],"Sound":[{"Name":"Dispositivo de High Definition Audio","ProductName":"Dispositivo de High Definition Audio","DeviceID":"HDAUDIO\\FUNC_01&VEN_10EC&DEV_1168&SUBSYS_1043887A&REV_1001\\4&198F9169&0&0001","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"},{"Name":"NVIDIA High Definition Audio","ProductName":"NVIDIA High Definition Audio","DeviceID":"HDAUDIO\\FUNC_01&VEN_10DE&DEV_00A4&SUBSYS_14625118&REV_1001\\5&236D79C&0&0001","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"},{"Name":"NVIDIA Virtual Audio Device (Wave Extensible) (WDM)","ProductName":"NVIDIA Virtual Audio Device (Wave Extensible) (WDM)","DeviceID":"ROOT\\UNNAMED_DEVICE\\0000","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"},{"Name":"Dispositivo de audio USB","ProductName":"Dispositivo de audio USB","DeviceID":"USB\\VID_1B1C&PID_2A08&MI_00\\6&327CD006&0&0000","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"},{"Name":"Dispositivo de audio USB","ProductName":"Dispositivo de audio USB","DeviceID":"USB\\VID_352F&PID_0105&MI_00\\7&376614CF&0&0000","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"}],"Motherboard":[{"Name":"Placa base","Model":"null","Manufacturer":"ASUSTeK COMPUTER INC.","SlotLayout":"null","Product":"PRIME Z790-A WIFI"}],"Keyboard":[{"Name":"Dispositivo de entrada USB"},{"Name":"Dispositivo de entrada USB"},{"Name":"Dispositivo de teclado HID"}],"Mouse":[{"Name":"Mouse compatible con HID","Manufacturer":"Microsoft"}],"Controllers":[{"Type":"Unknown","Name":"Controller (PC Compact Controller)"}],"Encoder":[{"Name":"GPU"}],"Battery":[{"Present":"False"}],"TobiiEyeTracker":[{"Present":"False"}]}
+[Info | 12:03:31 AM | 20] Hardware info doesn't change - not sending it
+[Info | 12:03:35 AM | 8] [GameState] Contexts updated to [STEAM_APP:431960], resending game state to backend.
+[Info | 12:03:35 AM | 8] [GameScanner] Sent Steam process info for 'wallpaper64' with app id: 431960
+[Debug | 12:03:35 AM | 8] Checking window: WPELiveWallpaper (196802, WPEDesktopDX11Window)
+[Debug | 12:03:35 AM | 8] Checking window under process wallpaper64 against 0 games with LTs 
+[Info | 12:03:35 AM | 8] [GameScanner] Found Steam app 431960 for process wallpaper64. Attempting to grab from steam games DB...
+[Debug | 12:03:35 AM | 8] Checking window against 0 Steam apps
+[Info | 12:03:35 AM | 8] [GameState] Contexts updated to [STEAM_APP:431960], resending game state to backend.
+[Info | 12:03:35 AM | 8] [GameScanner] Sent Steam process info for 'wallpaper64' with app id: 431960
+[Debug | 12:03:35 AM | 8] Checking window: WPELiveWallpaper (131554, WPEDesktopDX11Window)
+[Debug | 12:03:35 AM | 8] Checking window under process wallpaper64 against 0 games with LTs 
+[Info | 12:03:35 AM | 8] [GameScanner] Found Steam app 431960 for process wallpaper64. Attempting to grab from steam games DB...
+[Debug | 12:03:35 AM | 8] Checking window against 0 Steam apps
+[Info | 12:08:30 AM | 18] Queue processing running. Events processed: 1
+[Info | 12:18:30 AM | 25] 1 logs of- Queue processing running. Events processed: 1
+[Info | 12:18:30 AM | 25] Starting periodic game DB update check
+[Info | 12:18:30 AM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:18:30 AM | 25] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:18:30 AM | 25] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:18:30 AM | 25] Periodic game DB update check: no update available
+[Info | 12:18:31 AM | 25] Queue processing running. Events processed: 1
+[Info | 12:33:30 AM | 10] 2 logs of- Queue processing running. Events processed: 1
+[Info | 12:33:30 AM | 10] Starting periodic game DB update check
+[Info | 12:33:30 AM | 10] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:33:30 AM | 10] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:33:30 AM | 10] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:33:30 AM | 10] Periodic game DB update check: no update available
+[Info | 12:33:31 AM | 7] Queue processing running. Events processed: 1
+[Info | 12:48:30 AM | 25] 2 logs of- Queue processing running. Events processed: 1
+[Info | 12:48:30 AM | 25] Starting periodic game DB update check
+[Info | 12:48:30 AM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:48:30 AM | 25] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:48:30 AM | 25] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:48:30 AM | 25] Periodic game DB update check: no update available
+[Info | 12:48:31 AM | 24] Queue processing running. Events processed: 1
+[Info | 1:03:28 AM | 30] 2 logs of- Queue processing running. Events processed: 1
+[Info | 1:03:28 AM | 30] [DynamicConfig] Downloaded and updated. modifiedTime: 12/9/2026 9:12:01 PM ETag: "4dd23f67b5063a66e7142f5aedcb0bb0"
+[Info | 1:03:30 AM | 4] Starting periodic game DB update check
+[Info | 1:03:30 AM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:03:30 AM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:03:30 AM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:03:30 AM | 4] Periodic game DB update check: no update available
+[Info | 1:03:31 AM | 10] Queue processing running. Events processed: 1
+[Info | 1:18:30 AM | 4] 2 logs of- Queue processing running. Events processed: 1
+[Info | 1:18:30 AM | 4] Starting periodic game DB update check
+[Info | 1:18:30 AM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:18:30 AM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:18:30 AM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:18:30 AM | 4] Periodic game DB update check: no update available
+[Info | 1:18:32 AM | 25] Queue processing running. Events processed: 1
+[Info | 1:33:30 AM | 5] 2 logs of- Queue processing running. Events processed: 1
+[Info | 1:33:30 AM | 5] Starting periodic game DB update check
+[Info | 1:33:30 AM | 5] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:33:30 AM | 5] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:33:30 AM | 5] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:33:30 AM | 5] Periodic game DB update check: no update available
+[Info | 1:33:32 AM | 4] Queue processing running. Events processed: 1
+[Info | 1:48:30 AM | 10] 2 logs of- Queue processing running. Events processed: 1
+[Info | 1:48:30 AM | 10] Starting periodic game DB update check
+[Info | 1:48:30 AM | 10] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:48:30 AM | 10] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:48:30 AM | 10] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:48:30 AM | 10] Periodic game DB update check: no update available
+[Info | 1:48:32 AM | 5] Queue processing running. Events processed: 1
+[Info | 2:03:28 AM | 32] 2 logs of- Queue processing running. Events processed: 1
+[Info | 2:03:28 AM | 32] [DynamicConfig] Not modified — using cached config.
+[Info | 2:03:30 AM | 20] Starting periodic game DB update check
+[Info | 2:03:30 AM | 20] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:03:30 AM | 20] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:03:30 AM | 20] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:03:30 AM | 20] Periodic game DB update check: no update available
+[Info | 2:03:32 AM | 10] Queue processing running. Events processed: 1
+[Info | 2:18:30 AM | 10] 2 logs of- Queue processing running. Events processed: 1
+[Info | 2:18:30 AM | 10] Starting periodic game DB update check
+[Info | 2:18:30 AM | 10] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:18:30 AM | 10] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:18:30 AM | 10] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:18:30 AM | 10] Periodic game DB update check: no update available
+[Info | 2:18:33 AM | 18] Queue processing running. Events processed: 1
+[Info | 2:33:30 AM | 25] 2 logs of- Queue processing running. Events processed: 1
+[Info | 2:33:30 AM | 25] Starting periodic game DB update check
+[Info | 2:33:30 AM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:33:30 AM | 25] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:33:30 AM | 25] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:33:30 AM | 25] Periodic game DB update check: no update available
+[Info | 2:33:33 AM | 7] Queue processing running. Events processed: 1
+[Info | 2:48:30 AM | 4] 2 logs of- Queue processing running. Events processed: 1
+[Info | 2:48:30 AM | 4] Starting periodic game DB update check
+[Info | 2:48:30 AM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:48:30 AM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:48:30 AM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:48:30 AM | 4] Periodic game DB update check: no update available
+[Info | 2:48:33 AM | 10] Queue processing running. Events processed: 1
+[Info | 3:03:29 AM | 26] 2 logs of- Queue processing running. Events processed: 1
+[Info | 3:03:29 AM | 26] [DynamicConfig] Not modified — using cached config.
+[Info | 3:03:30 AM | 27] Starting periodic game DB update check
+[Info | 3:03:30 AM | 27] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:03:30 AM | 27] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:03:30 AM | 27] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:03:30 AM | 27] Periodic game DB update check: no update available
+[Info | 3:03:33 AM | 8] Queue processing running. Events processed: 1
+[Info | 3:18:30 AM | 4] 2 logs of- Queue processing running. Events processed: 1
+[Info | 3:18:30 AM | 4] Starting periodic game DB update check
+[Info | 3:18:30 AM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:18:30 AM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:18:30 AM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:18:30 AM | 4] Periodic game DB update check: no update available
+[Info | 3:18:34 AM | 8] Queue processing running. Events processed: 1
+[Info | 3:33:30 AM | 10] 2 logs of- Queue processing running. Events processed: 1
+[Info | 3:33:30 AM | 10] Starting periodic game DB update check
+[Info | 3:33:30 AM | 10] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:33:30 AM | 10] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:33:30 AM | 10] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:33:30 AM | 10] Periodic game DB update check: no update available
+[Info | 3:33:34 AM | 27] Queue processing running. Events processed: 1
+[Info | 3:48:30 AM | 24] 2 logs of- Queue processing running. Events processed: 1
+[Info | 3:48:30 AM | 24] Starting periodic game DB update check
+[Info | 3:48:30 AM | 24] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:48:30 AM | 24] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:48:30 AM | 24] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:48:30 AM | 24] Periodic game DB update check: no update available
+[Info | 3:48:34 AM | 27] Queue processing running. Events processed: 1
+[Info | 4:03:29 AM | 9] 2 logs of- Queue processing running. Events processed: 1
+[Info | 4:03:29 AM | 9] [DynamicConfig] Not modified — using cached config.
+[Info | 4:03:30 AM | 7] Starting periodic game DB update check
+[Info | 4:03:30 AM | 7] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 4:03:30 AM | 7] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:03:30 AM | 7] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:03:30 AM | 7] Periodic game DB update check: no update available
+[Info | 4:03:35 AM | 20] Queue processing running. Events processed: 1
+[Info | 4:18:30 AM | 18] 2 logs of- Queue processing running. Events processed: 1
+[Info | 4:18:30 AM | 18] Starting periodic game DB update check
+[Info | 4:18:30 AM | 18] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 4:18:30 AM | 18] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:18:30 AM | 18] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:18:30 AM | 18] Periodic game DB update check: no update available
+[Info | 4:18:35 AM | 27] Queue processing running. Events processed: 1
+[Info | 4:33:30 AM | 28] 2 logs of- Queue processing running. Events processed: 1
+[Info | 4:33:30 AM | 28] Starting periodic game DB update check
+[Info | 4:33:30 AM | 28] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 4:33:30 AM | 28] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:33:30 AM | 28] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:33:30 AM | 28] Periodic game DB update check: no update available
+[Info | 4:33:35 AM | 8] Queue processing running. Events processed: 1
+[Info | 4:48:30 AM | 10] 2 logs of- Queue processing running. Events processed: 1
+[Info | 4:48:30 AM | 10] Starting periodic game DB update check
+[Info | 4:48:30 AM | 10] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 4:48:30 AM | 10] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:48:30 AM | 10] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:48:30 AM | 10] Periodic game DB update check: no update available
+[Info | 4:48:35 AM | 28] Queue processing running. Events processed: 1
+[Info | 5:03:29 AM | 11] 2 logs of- Queue processing running. Events processed: 1
+[Info | 5:03:29 AM | 11] [DynamicConfig] Not modified — using cached config.
+[Info | 5:03:30 AM | 28] Starting periodic game DB update check
+[Info | 5:03:30 AM | 28] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 5:03:30 AM | 28] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:03:30 AM | 28] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:03:30 AM | 28] Periodic game DB update check: no update available
+[Info | 5:03:36 AM | 27] Queue processing running. Events processed: 1
+[Info | 5:18:30 AM | 23] 2 logs of- Queue processing running. Events processed: 1
+[Info | 5:18:30 AM | 23] Starting periodic game DB update check
+[Info | 5:18:30 AM | 23] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 5:18:30 AM | 23] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:18:30 AM | 23] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:18:30 AM | 23] Periodic game DB update check: no update available
+[Info | 5:18:36 AM | 23] Queue processing running. Events processed: 1
+[Info | 5:33:30 AM | 5] 2 logs of- Queue processing running. Events processed: 1
+[Info | 5:33:30 AM | 5] Starting periodic game DB update check
+[Info | 5:33:30 AM | 5] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 5:33:30 AM | 5] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:33:30 AM | 5] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:33:30 AM | 5] Periodic game DB update check: no update available
+[Info | 5:33:36 AM | 28] Queue processing running. Events processed: 1
+[Info | 5:48:30 AM | 7] 2 logs of- Queue processing running. Events processed: 1
+[Info | 5:48:30 AM | 7] Starting periodic game DB update check
+[Info | 5:48:30 AM | 7] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 5:48:30 AM | 7] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:48:30 AM | 7] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:48:30 AM | 7] Periodic game DB update check: no update available
+[Info | 5:48:37 AM | 24] Queue processing running. Events processed: 1
+[Info | 6:03:29 AM | 11] 2 logs of- Queue processing running. Events processed: 1
+[Info | 6:03:29 AM | 11] [DynamicConfig] Not modified — using cached config.
+[Info | 6:03:30 AM | 25] Starting periodic game DB update check
+[Info | 6:03:30 AM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 6:03:30 AM | 25] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:03:30 AM | 25] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:03:30 AM | 25] Periodic game DB update check: no update available
+[Info | 6:03:37 AM | 5] Queue processing running. Events processed: 1
+[Info | 6:18:30 AM | 7] 2 logs of- Queue processing running. Events processed: 1
+[Info | 6:18:30 AM | 7] Starting periodic game DB update check
+[Info | 6:18:30 AM | 7] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 6:18:30 AM | 7] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:18:30 AM | 7] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:18:30 AM | 7] Periodic game DB update check: no update available
+[Info | 6:18:37 AM | 25] Queue processing running. Events processed: 1
+[Info | 6:33:30 AM | 18] 2 logs of- Queue processing running. Events processed: 1
+[Info | 6:33:30 AM | 18] Starting periodic game DB update check
+[Info | 6:33:30 AM | 18] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 6:33:30 AM | 18] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:33:30 AM | 18] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:33:30 AM | 18] Periodic game DB update check: no update available
+[Info | 6:33:37 AM | 25] Queue processing running. Events processed: 1
+[Info | 6:48:30 AM | 28] 2 logs of- Queue processing running. Events processed: 1
+[Info | 6:48:30 AM | 28] Starting periodic game DB update check
+[Info | 6:48:30 AM | 28] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 6:48:30 AM | 28] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:48:30 AM | 28] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:48:30 AM | 28] Periodic game DB update check: no update available
+[Info | 6:48:38 AM | 23] Queue processing running. Events processed: 1
+[Info | 7:03:29 AM | 9] 2 logs of- Queue processing running. Events processed: 1
+[Info | 7:03:29 AM | 9] [DynamicConfig] Not modified — using cached config.
+[Info | 7:03:30 AM | 28] Starting periodic game DB update check
+[Info | 7:03:30 AM | 28] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 7:03:30 AM | 28] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:03:30 AM | 28] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:03:30 AM | 28] Periodic game DB update check: no update available
+[Info | 7:03:38 AM | 27] Queue processing running. Events processed: 1
+[Info | 7:18:30 AM | 24] 2 logs of- Queue processing running. Events processed: 1
+[Info | 7:18:30 AM | 24] Starting periodic game DB update check
+[Info | 7:18:30 AM | 24] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 7:18:30 AM | 24] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:18:30 AM | 24] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:18:30 AM | 24] Periodic game DB update check: no update available
+[Info | 7:18:38 AM | 8] Queue processing running. Events processed: 1
+[Info | 7:33:30 AM | 24] 2 logs of- Queue processing running. Events processed: 1
+[Info | 7:33:30 AM | 24] Starting periodic game DB update check
+[Info | 7:33:30 AM | 24] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 7:33:30 AM | 24] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:33:30 AM | 24] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:33:30 AM | 24] Periodic game DB update check: no update available
+[Info | 7:33:39 AM | 28] Queue processing running. Events processed: 1
+[Info | 7:48:30 AM | 10] 2 logs of- Queue processing running. Events processed: 1
+[Info | 7:48:30 AM | 10] Starting periodic game DB update check
+[Info | 7:48:30 AM | 10] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 7:48:39 AM | 18] Queue processing running. Events processed: 1
+[Info | 7:48:39 AM | 10] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:48:39 AM | 10] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:48:39 AM | 10] Periodic game DB update check: no update available
+[Info | 7:53:39 AM | 18] Queue processing running. Events processed: 1
+[Info | 8:03:29 AM | 26] 1 logs of- Queue processing running. Events processed: 1
+[Info | 8:03:29 AM | 26] [DynamicConfig] Not modified — using cached config.
+[Info | 8:03:30 AM | 7] Starting periodic game DB update check
+[Info | 8:03:30 AM | 7] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 8:03:30 AM | 7] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:03:30 AM | 7] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:03:30 AM | 7] Periodic game DB update check: no update available
+[Info | 8:03:39 AM | 27] Queue processing running. Events processed: 1
+[Info | 8:18:30 AM | 4] 2 logs of- Queue processing running. Events processed: 1
+[Info | 8:18:30 AM | 4] Starting periodic game DB update check
+[Info | 8:18:30 AM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 8:18:30 AM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:18:30 AM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:18:30 AM | 4] Periodic game DB update check: no update available
+[Info | 8:18:39 AM | 24] Queue processing running. Events processed: 1
+[Info | 8:33:30 AM | 8] 2 logs of- Queue processing running. Events processed: 1
+[Info | 8:33:30 AM | 8] Starting periodic game DB update check
+[Info | 8:33:30 AM | 8] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 8:33:30 AM | 8] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:33:30 AM | 8] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:33:30 AM | 8] Periodic game DB update check: no update available
+[Info | 8:33:40 AM | 18] Queue processing running. Events processed: 1
+[Info | 8:48:30 AM | 25] 2 logs of- Queue processing running. Events processed: 1
+[Info | 8:48:30 AM | 25] Starting periodic game DB update check
+[Info | 8:48:30 AM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 8:48:30 AM | 25] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:48:30 AM | 25] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:48:30 AM | 25] Periodic game DB update check: no update available
+[Info | 8:48:40 AM | 18] Queue processing running. Events processed: 1
+[Info | 9:03:29 AM | 17] 2 logs of- Queue processing running. Events processed: 1
+[Info | 9:03:29 AM | 17] [DynamicConfig] Not modified — using cached config.
+[Info | 9:03:30 AM | 20] Starting periodic game DB update check
+[Info | 9:03:30 AM | 20] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 9:03:30 AM | 20] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:03:30 AM | 20] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:03:30 AM | 20] Periodic game DB update check: no update available
+[Info | 9:03:40 AM | 7] Queue processing running. Events processed: 1
+[Info | 9:18:30 AM | 25] 2 logs of- Queue processing running. Events processed: 1
+[Info | 9:18:30 AM | 25] Starting periodic game DB update check
+[Info | 9:18:30 AM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 9:18:30 AM | 25] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:18:30 AM | 25] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:18:30 AM | 25] Periodic game DB update check: no update available
+[Info | 9:18:40 AM | 5] Queue processing running. Events processed: 1
+[Info | 9:33:30 AM | 23] 2 logs of- Queue processing running. Events processed: 1
+[Info | 9:33:30 AM | 23] Starting periodic game DB update check
+[Info | 9:33:30 AM | 23] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 9:33:30 AM | 23] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:33:30 AM | 23] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:33:30 AM | 23] Periodic game DB update check: no update available
+[Info | 9:33:41 AM | 27] Queue processing running. Events processed: 1
+[Info | 9:48:30 AM | 18] 2 logs of- Queue processing running. Events processed: 1
+[Info | 9:48:30 AM | 18] Starting periodic game DB update check
+[Info | 9:48:30 AM | 18] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 9:48:30 AM | 18] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:48:30 AM | 18] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:48:30 AM | 18] Periodic game DB update check: no update available
+[Info | 9:48:41 AM | 23] Queue processing running. Events processed: 1
+[Info | 10:03:29 AM | 17] 2 logs of- Queue processing running. Events processed: 1
+[Info | 10:03:29 AM | 17] [DynamicConfig] Not modified — using cached config.
+[Info | 10:03:30 AM | 4] Starting periodic game DB update check
+[Info | 10:03:30 AM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 10:03:30 AM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:03:30 AM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:03:30 AM | 4] Periodic game DB update check: no update available
+[Info | 10:03:41 AM | 24] Queue processing running. Events processed: 1
+[Info | 10:18:30 AM | 7] 2 logs of- Queue processing running. Events processed: 1
+[Info | 10:18:30 AM | 7] Starting periodic game DB update check
+[Info | 10:18:30 AM | 7] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 10:18:30 AM | 7] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:18:30 AM | 7] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:18:30 AM | 7] Periodic game DB update check: no update available
+[Info | 10:18:42 AM | 7] Queue processing running. Events processed: 1
+[Info | 10:33:30 AM | 24] 2 logs of- Queue processing running. Events processed: 1
+[Info | 10:33:30 AM | 24] Starting periodic game DB update check
+[Info | 10:33:30 AM | 24] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 10:33:30 AM | 24] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:33:30 AM | 24] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:33:30 AM | 24] Periodic game DB update check: no update available
+[Info | 10:33:42 AM | 25] Queue processing running. Events processed: 1
+[Info | 10:48:30 AM | 7] 2 logs of- Queue processing running. Events processed: 1
+[Info | 10:48:30 AM | 7] Starting periodic game DB update check
+[Info | 10:48:30 AM | 7] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 10:48:30 AM | 7] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:48:30 AM | 7] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:48:30 AM | 7] Periodic game DB update check: no update available
+[Info | 10:48:42 AM | 5] Queue processing running. Events processed: 1
+[Info | 11:03:29 AM | 30] 2 logs of- Queue processing running. Events processed: 1
+[Info | 11:03:29 AM | 30] [DynamicConfig] Not modified — using cached config.
+[Info | 11:03:30 AM | 20] Starting periodic game DB update check
+[Info | 11:03:30 AM | 20] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:03:30 AM | 20] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:03:30 AM | 20] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:03:30 AM | 20] Periodic game DB update check: no update available
+[Info | 11:03:42 AM | 25] Queue processing running. Events processed: 1
+[Info | 11:18:30 AM | 4] 2 logs of- Queue processing running. Events processed: 1
+[Info | 11:18:30 AM | 4] Starting periodic game DB update check
+[Info | 11:18:30 AM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:18:30 AM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:18:30 AM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:18:30 AM | 4] Periodic game DB update check: no update available
+[Info | 11:18:43 AM | 10] Queue processing running. Events processed: 1
+[Info | 11:33:30 AM | 24] 2 logs of- Queue processing running. Events processed: 1
+[Info | 11:33:30 AM | 24] Starting periodic game DB update check
+[Info | 11:33:30 AM | 24] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:33:30 AM | 24] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:33:30 AM | 24] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:33:30 AM | 24] Periodic game DB update check: no update available
+[Info | 11:33:43 AM | 10] Queue processing running. Events processed: 1
+[Info | 11:48:30 AM | 18] 2 logs of- Queue processing running. Events processed: 1
+[Info | 11:48:30 AM | 18] Starting periodic game DB update check
+[Info | 11:48:30 AM | 18] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:48:30 AM | 18] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:48:30 AM | 18] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:48:30 AM | 18] Periodic game DB update check: no update available
+[Info | 11:48:43 AM | 4] Queue processing running. Events processed: 1
+[Info | 12:03:29 PM | 30] 2 logs of- Queue processing running. Events processed: 1
+[Info | 12:03:29 PM | 30] [DynamicConfig] Not modified — using cached config.
+[Info | 12:03:30 PM | 4] Starting periodic game DB update check
+[Info | 12:03:30 PM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:03:30 PM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:03:30 PM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:03:30 PM | 4] Periodic game DB update check: no update available
+[Info | 12:03:43 PM | 18] Queue processing running. Events processed: 1
+[Info | 12:18:30 PM | 4] 2 logs of- Queue processing running. Events processed: 1
+[Info | 12:18:30 PM | 4] Starting periodic game DB update check
+[Info | 12:18:30 PM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:18:30 PM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:18:30 PM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:18:30 PM | 4] Periodic game DB update check: no update available
+[Info | 12:18:44 PM | 20] Queue processing running. Events processed: 1
+[Info | 12:33:30 PM | 8] 2 logs of- Queue processing running. Events processed: 1
+[Info | 12:33:30 PM | 8] Starting periodic game DB update check
+[Info | 12:33:30 PM | 8] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:33:30 PM | 8] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:33:30 PM | 8] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:33:30 PM | 8] Periodic game DB update check: no update available
+[Info | 12:33:44 PM | 7] Queue processing running. Events processed: 1
+[Info | 12:48:30 PM | 8] 2 logs of- Queue processing running. Events processed: 1
+[Info | 12:48:30 PM | 8] Starting periodic game DB update check
+[Info | 12:48:30 PM | 8] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:48:30 PM | 8] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:48:30 PM | 8] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:48:30 PM | 8] Periodic game DB update check: no update available
+[Info | 12:48:44 PM | 20] Queue processing running. Events processed: 1
+[Info | 1:03:29 PM | 17] 2 logs of- Queue processing running. Events processed: 1
+[Info | 1:03:29 PM | 17] [DynamicConfig] Not modified — using cached config.
+[Info | 1:03:30 PM | 23] Starting periodic game DB update check
+[Info | 1:03:30 PM | 23] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:03:30 PM | 23] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:03:30 PM | 23] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:03:30 PM | 23] Periodic game DB update check: no update available
+[Info | 1:03:45 PM | 18] Queue processing running. Events processed: 1
+[Info | 1:18:30 PM | 20] 2 logs of- Queue processing running. Events processed: 1
+[Info | 1:18:30 PM | 20] Starting periodic game DB update check
+[Info | 1:18:30 PM | 20] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:18:30 PM | 20] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:18:30 PM | 20] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:18:30 PM | 20] Periodic game DB update check: no update available
+[Info | 1:18:45 PM | 20] Queue processing running. Events processed: 1
+[Info | 1:33:30 PM | 5] 2 logs of- Queue processing running. Events processed: 1
+[Info | 1:33:30 PM | 5] Starting periodic game DB update check
+[Info | 1:33:30 PM | 5] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:33:30 PM | 5] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:33:30 PM | 5] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:33:30 PM | 5] Periodic game DB update check: no update available
+[Info | 1:33:45 PM | 8] Queue processing running. Events processed: 1
+[Info | 1:48:30 PM | 8] 2 logs of- Queue processing running. Events processed: 1
+[Info | 1:48:30 PM | 8] Starting periodic game DB update check
+[Info | 1:48:30 PM | 8] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:48:30 PM | 8] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:48:30 PM | 8] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 1:48:30 PM | 8] Periodic game DB update check: no update available
+[Info | 1:48:45 PM | 28] Queue processing running. Events processed: 1
+[Info | 2:03:29 PM | 9] 2 logs of- Queue processing running. Events processed: 1
+[Info | 2:03:29 PM | 9] [DynamicConfig] Not modified — using cached config.
+[Info | 2:03:30 PM | 20] Starting periodic game DB update check
+[Info | 2:03:30 PM | 20] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:03:30 PM | 20] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:03:30 PM | 20] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:03:30 PM | 20] Periodic game DB update check: no update available
+[Info | 2:03:46 PM | 23] Queue processing running. Events processed: 1
+[Info | 2:18:30 PM | 24] 2 logs of- Queue processing running. Events processed: 1
+[Info | 2:18:30 PM | 24] Starting periodic game DB update check
+[Info | 2:18:30 PM | 24] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:18:30 PM | 24] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:18:30 PM | 24] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:18:30 PM | 24] Periodic game DB update check: no update available
+[Info | 2:18:46 PM | 28] Queue processing running. Events processed: 1
+[Info | 2:33:30 PM | 20] 2 logs of- Queue processing running. Events processed: 1
+[Info | 2:33:30 PM | 20] Starting periodic game DB update check
+[Info | 2:33:30 PM | 20] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:33:30 PM | 20] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:33:30 PM | 20] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:33:30 PM | 20] Periodic game DB update check: no update available
+[Info | 2:33:46 PM | 24] Queue processing running. Events processed: 1
+[Info | 2:48:30 PM | 4] 2 logs of- Queue processing running. Events processed: 1
+[Info | 2:48:30 PM | 4] Starting periodic game DB update check
+[Info | 2:48:30 PM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:48:30 PM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:48:30 PM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 2:48:30 PM | 4] Periodic game DB update check: no update available
+[Info | 2:48:46 PM | 25] Queue processing running. Events processed: 1
+[Info | 3:03:30 PM | 17] 2 logs of- Queue processing running. Events processed: 1
+[Info | 3:03:30 PM | 17] [DynamicConfig] Not modified — using cached config.
+[Info | 3:03:30 PM | 18] Starting periodic game DB update check
+[Info | 3:03:30 PM | 18] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:03:30 PM | 18] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:03:30 PM | 18] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:03:30 PM | 18] Periodic game DB update check: no update available
+[Info | 3:03:47 PM | 23] Queue processing running. Events processed: 1
+[Info | 3:18:30 PM | 4] 2 logs of- Queue processing running. Events processed: 1
+[Info | 3:18:30 PM | 4] Starting periodic game DB update check
+[Info | 3:18:30 PM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:18:30 PM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:18:30 PM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:18:30 PM | 4] Periodic game DB update check: no update available
+[Info | 3:18:47 PM | 5] Queue processing running. Events processed: 1
+[Info | 3:25:53 PM | 14] 1 logs of- Queue processing running. Events processed: 1
+[Debug | 3:25:53 PM | 14] [SnippingToolWatcher] SnippingTool.exe took focus
+[Debug | 3:28:47 PM | 8] 5 logs of- [SnippingToolWatcher] SnippingTool.exe took focus
+[Info | 3:28:47 PM | 8] Queue processing running. Events processed: 1
+[Info | 3:33:30 PM | 8] Starting periodic game DB update check
+[Info | 3:33:30 PM | 8] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:33:30 PM | 8] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:33:30 PM | 8] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:33:30 PM | 8] Periodic game DB update check: no update available
+[Debug | 3:33:33 PM | 14] [SnippingToolWatcher] SnippingTool.exe took focus
+[Debug | 3:33:47 PM | 25] 3 logs of- [SnippingToolWatcher] SnippingTool.exe took focus
+[Info | 3:33:47 PM | 25] Queue processing running. Events processed: 1
+[Info | 3:48:30 PM | 25] 2 logs of- Queue processing running. Events processed: 1
+[Info | 3:48:30 PM | 25] Starting periodic game DB update check
+[Info | 3:48:30 PM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:48:30 PM | 25] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:48:30 PM | 25] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 3:48:30 PM | 25] Periodic game DB update check: no update available
+[Info | 3:48:47 PM | 23] Queue processing running. Events processed: 1
+[Info | 4:03:30 PM | 26] 2 logs of- Queue processing running. Events processed: 1
+[Info | 4:03:30 PM | 26] [DynamicConfig] Not modified — using cached config.
+[Info | 4:03:30 PM | 4] Starting periodic game DB update check
+[Info | 4:03:30 PM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 4:03:30 PM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:03:30 PM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:03:30 PM | 4] Periodic game DB update check: no update available
+[Info | 4:03:48 PM | 10] Queue processing running. Events processed: 1
+[Info | 4:18:30 PM | 5] 2 logs of- Queue processing running. Events processed: 1
+[Info | 4:18:30 PM | 5] Starting periodic game DB update check
+[Info | 4:18:30 PM | 5] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 4:18:30 PM | 5] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:18:30 PM | 5] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:18:30 PM | 5] Periodic game DB update check: no update available
+[Info | 4:18:48 PM | 4] Queue processing running. Events processed: 1
+[Info | 4:33:30 PM | 20] 2 logs of- Queue processing running. Events processed: 1
+[Info | 4:33:30 PM | 20] Starting periodic game DB update check
+[Info | 4:33:30 PM | 20] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 4:33:30 PM | 20] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:33:30 PM | 20] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:33:30 PM | 20] Periodic game DB update check: no update available
+[Info | 4:33:48 PM | 24] Queue processing running. Events processed: 1
+[Info | 4:48:30 PM | 28] 2 logs of- Queue processing running. Events processed: 1
+[Info | 4:48:30 PM | 28] Starting periodic game DB update check
+[Info | 4:48:30 PM | 28] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 4:48:30 PM | 28] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:48:30 PM | 28] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 4:48:30 PM | 28] Periodic game DB update check: no update available
+[Info | 4:48:49 PM | 8] Queue processing running. Events processed: 1
+[Info | 5:03:30 PM | 9] 2 logs of- Queue processing running. Events processed: 1
+[Info | 5:03:30 PM | 9] [DynamicConfig] Not modified — using cached config.
+[Info | 5:03:30 PM | 7] Starting periodic game DB update check
+[Info | 5:03:30 PM | 7] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 5:03:30 PM | 7] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:03:30 PM | 7] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:03:30 PM | 7] Periodic game DB update check: no update available
+[Info | 5:03:49 PM | 5] Queue processing running. Events processed: 1
+[Info | 5:18:30 PM | 24] 2 logs of- Queue processing running. Events processed: 1
+[Info | 5:18:30 PM | 24] Starting periodic game DB update check
+[Info | 5:18:30 PM | 24] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 5:18:30 PM | 24] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:18:30 PM | 24] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:18:30 PM | 24] Periodic game DB update check: no update available
+[Info | 5:18:49 PM | 25] Queue processing running. Events processed: 1
+[Info | 5:33:30 PM | 4] 2 logs of- Queue processing running. Events processed: 1
+[Info | 5:33:30 PM | 4] Starting periodic game DB update check
+[Info | 5:33:30 PM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 5:33:31 PM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:33:31 PM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:33:31 PM | 4] Periodic game DB update check: no update available
+[Info | 5:33:50 PM | 23] Queue processing running. Events processed: 1
+[Info | 5:48:30 PM | 23] 2 logs of- Queue processing running. Events processed: 1
+[Info | 5:48:30 PM | 23] Starting periodic game DB update check
+[Info | 5:48:30 PM | 23] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 5:48:31 PM | 23] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:48:31 PM | 23] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 5:48:31 PM | 23] Periodic game DB update check: no update available
+[Info | 5:48:50 PM | 28] Queue processing running. Events processed: 1
+[Info | 6:02:37 PM | 25] 2 logs of- Queue processing running. Events processed: 1
+[Warning | 6:02:37 PM | 25] [GameFilePaths] Error getting Steam app path: Value does not fall within the expected range.
+[Info | 6:03:30 PM | 9] [DynamicConfig] Not modified — using cached config.
+[Info | 6:03:30 PM | 28] Starting periodic game DB update check
+[Info | 6:03:30 PM | 28] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 6:03:30 PM | 28] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:03:30 PM | 28] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:03:30 PM | 28] Periodic game DB update check: no update available
+[Info | 6:03:50 PM | 25] Queue processing running. Events processed: 1
+[Info | 6:18:30 PM | 25] 2 logs of- Queue processing running. Events processed: 1
+[Info | 6:18:30 PM | 25] Starting periodic game DB update check
+[Info | 6:18:30 PM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 6:18:31 PM | 25] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:18:31 PM | 25] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:18:31 PM | 25] Periodic game DB update check: no update available
+[Info | 6:18:50 PM | 25] Queue processing running. Events processed: 1
+[Info | 6:33:30 PM | 10] 2 logs of- Queue processing running. Events processed: 1
+[Info | 6:33:30 PM | 10] Starting periodic game DB update check
+[Info | 6:33:30 PM | 10] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 6:33:31 PM | 10] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:33:31 PM | 10] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:33:31 PM | 10] Periodic game DB update check: no update available
+[Info | 6:33:51 PM | 4] Queue processing running. Events processed: 1
+[Info | 6:48:30 PM | 23] 2 logs of- Queue processing running. Events processed: 1
+[Info | 6:48:30 PM | 23] Starting periodic game DB update check
+[Info | 6:48:30 PM | 23] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 6:48:31 PM | 23] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:48:31 PM | 23] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 6:48:31 PM | 23] Periodic game DB update check: no update available
+[Info | 6:48:51 PM | 20] Queue processing running. Events processed: 1
+[Info | 7:03:30 PM | 33] 2 logs of- Queue processing running. Events processed: 1
+[Info | 7:03:30 PM | 33] [DynamicConfig] Not modified — using cached config.
+[Info | 7:03:30 PM | 8] Starting periodic game DB update check
+[Info | 7:03:30 PM | 8] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 7:03:31 PM | 8] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:03:31 PM | 8] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:03:31 PM | 8] Periodic game DB update check: no update available
+[Info | 7:03:51 PM | 18] Queue processing running. Events processed: 1
+[Info | 7:18:30 PM | 10] 2 logs of- Queue processing running. Events processed: 1
+[Info | 7:18:30 PM | 10] Starting periodic game DB update check
+[Info | 7:18:30 PM | 10] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 7:18:31 PM | 10] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:18:31 PM | 10] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:18:31 PM | 10] Periodic game DB update check: no update available
+[Info | 7:18:52 PM | 27] Queue processing running. Events processed: 1
+[Info | 7:33:30 PM | 27] 2 logs of- Queue processing running. Events processed: 1
+[Info | 7:33:30 PM | 27] Starting periodic game DB update check
+[Info | 7:33:30 PM | 27] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 7:33:31 PM | 27] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:33:31 PM | 27] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:33:31 PM | 27] Periodic game DB update check: no update available
+[Info | 7:33:52 PM | 10] Queue processing running. Events processed: 1
+[Info | 7:48:30 PM | 25] 2 logs of- Queue processing running. Events processed: 1
+[Info | 7:48:30 PM | 25] Starting periodic game DB update check
+[Info | 7:48:30 PM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 7:48:31 PM | 25] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:48:31 PM | 25] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 7:48:31 PM | 25] Periodic game DB update check: no update available
+[Info | 7:48:52 PM | 10] Queue processing running. Events processed: 1
+[Info | 8:03:30 PM | 11] 2 logs of- Queue processing running. Events processed: 1
+[Info | 8:03:30 PM | 11] [DynamicConfig] Not modified — using cached config.
+[Info | 8:03:30 PM | 28] Starting periodic game DB update check
+[Info | 8:03:30 PM | 28] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 8:03:31 PM | 28] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:03:31 PM | 28] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:03:31 PM | 28] Periodic game DB update check: no update available
+[Info | 8:03:52 PM | 18] Queue processing running. Events processed: 1
+[Info | 8:18:31 PM | 20] 2 logs of- Queue processing running. Events processed: 1
+[Info | 8:18:31 PM | 20] Starting periodic game DB update check
+[Info | 8:18:31 PM | 20] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 8:18:31 PM | 20] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:18:31 PM | 20] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:18:31 PM | 20] Periodic game DB update check: no update available
+[Info | 8:18:53 PM | 5] Queue processing running. Events processed: 1
+[Info | 8:33:31 PM | 10] 2 logs of- Queue processing running. Events processed: 1
+[Info | 8:33:31 PM | 10] Starting periodic game DB update check
+[Info | 8:33:31 PM | 10] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 8:33:31 PM | 10] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:33:31 PM | 10] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:33:31 PM | 10] Periodic game DB update check: no update available
+[Info | 8:33:53 PM | 27] Queue processing running. Events processed: 1
+[Info | 8:48:31 PM | 5] 2 logs of- Queue processing running. Events processed: 1
+[Info | 8:48:31 PM | 5] Starting periodic game DB update check
+[Info | 8:48:31 PM | 5] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 8:48:31 PM | 5] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:48:31 PM | 5] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 8:48:31 PM | 5] Periodic game DB update check: no update available
+[Info | 8:48:53 PM | 7] Queue processing running. Events processed: 1
+[Info | 9:03:30 PM | 11] 2 logs of- Queue processing running. Events processed: 1
+[Info | 9:03:30 PM | 11] [DynamicConfig] Not modified — using cached config.
+[Info | 9:03:31 PM | 23] Starting periodic game DB update check
+[Info | 9:03:31 PM | 23] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 9:03:31 PM | 23] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:03:31 PM | 23] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:03:31 PM | 23] Periodic game DB update check: no update available
+[Info | 9:03:54 PM | 24] Queue processing running. Events processed: 1
+[Info | 9:18:31 PM | 24] 2 logs of- Queue processing running. Events processed: 1
+[Info | 9:18:31 PM | 24] Starting periodic game DB update check
+[Info | 9:18:31 PM | 24] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 9:18:31 PM | 24] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:18:31 PM | 24] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:18:31 PM | 24] Periodic game DB update check: no update available
+[Info | 9:18:54 PM | 27] Queue processing running. Events processed: 1
+[Info | 9:33:31 PM | 25] 2 logs of- Queue processing running. Events processed: 1
+[Info | 9:33:31 PM | 25] Starting periodic game DB update check
+[Info | 9:33:31 PM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 9:33:31 PM | 25] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:33:31 PM | 25] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:33:31 PM | 25] Periodic game DB update check: no update available
+[Info | 9:33:54 PM | 18] Queue processing running. Events processed: 1
+[Info | 9:48:31 PM | 25] 2 logs of- Queue processing running. Events processed: 1
+[Info | 9:48:31 PM | 25] Starting periodic game DB update check
+[Info | 9:48:31 PM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 9:48:31 PM | 25] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:48:31 PM | 25] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 9:48:31 PM | 25] Periodic game DB update check: no update available
+[Info | 9:48:54 PM | 5] Queue processing running. Events processed: 1
+[Info | 10:03:30 PM | 31] 2 logs of- Queue processing running. Events processed: 1
+[Info | 10:03:30 PM | 31] [DynamicConfig] Not modified — using cached config.
+[Info | 10:03:31 PM | 5] Starting periodic game DB update check
+[Info | 10:03:31 PM | 5] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 10:03:31 PM | 5] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:03:31 PM | 5] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:03:31 PM | 5] Periodic game DB update check: no update available
+[Info | 10:03:55 PM | 18] Queue processing running. Events processed: 1
+[Info | 10:18:31 PM | 20] 2 logs of- Queue processing running. Events processed: 1
+[Info | 10:18:31 PM | 20] Starting periodic game DB update check
+[Info | 10:18:31 PM | 20] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 10:18:31 PM | 20] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:18:31 PM | 20] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:18:31 PM | 20] Periodic game DB update check: no update available
+[Info | 10:18:55 PM | 4] Queue processing running. Events processed: 1
+[Info | 10:33:31 PM | 25] 2 logs of- Queue processing running. Events processed: 1
+[Info | 10:33:31 PM | 25] Starting periodic game DB update check
+[Info | 10:33:31 PM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 10:33:31 PM | 25] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:33:31 PM | 25] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:33:31 PM | 25] Periodic game DB update check: no update available
+[Info | 10:33:55 PM | 8] Queue processing running. Events processed: 1
+[Info | 10:48:31 PM | 4] 2 logs of- Queue processing running. Events processed: 1
+[Info | 10:48:31 PM | 4] Starting periodic game DB update check
+[Info | 10:48:31 PM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 10:48:31 PM | 4] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:48:31 PM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 10:48:31 PM | 4] Periodic game DB update check: no update available
+[Info | 10:48:56 PM | 5] Queue processing running. Events processed: 1
+[Info | 11:03:30 PM | 30] 2 logs of- Queue processing running. Events processed: 1
+[Info | 11:03:30 PM | 30] [DynamicConfig] Not modified — using cached config.
+[Info | 11:03:31 PM | 24] Starting periodic game DB update check
+[Info | 11:03:31 PM | 24] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:03:31 PM | 24] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:03:31 PM | 24] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:03:31 PM | 24] Periodic game DB update check: no update available
+[Info | 11:03:56 PM | 10] Queue processing running. Events processed: 1
+[Info | 11:18:31 PM | 10] 2 logs of- Queue processing running. Events processed: 1
+[Info | 11:18:31 PM | 10] Starting periodic game DB update check
+[Info | 11:18:31 PM | 10] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:18:31 PM | 10] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:18:31 PM | 10] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:18:31 PM | 10] Periodic game DB update check: no update available
+[Info | 11:18:56 PM | 27] Queue processing running. Events processed: 1
+[Info | 11:33:31 PM | 10] 2 logs of- Queue processing running. Events processed: 1
+[Info | 11:33:31 PM | 10] Starting periodic game DB update check
+[Info | 11:33:31 PM | 10] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:33:31 PM | 10] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:33:31 PM | 10] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:33:31 PM | 10] Periodic game DB update check: no update available
+[Info | 11:33:56 PM | 27] Queue processing running. Events processed: 1
+[Info | 11:48:31 PM | 27] 2 logs of- Queue processing running. Events processed: 1
+[Info | 11:48:31 PM | 27] Starting periodic game DB update check
+[Info | 11:48:31 PM | 27] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:48:31 PM | 27] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:48:31 PM | 27] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 11:48:31 PM | 27] Periodic game DB update check: no update available
+[Info | 11:48:57 PM | 5] Queue processing running. Events processed: 1
+[Info | 12:03:30 AM | 34] 2 logs of- Queue processing running. Events processed: 1
+[Info | 12:03:30 AM | 34] [DynamicConfig] Not modified — using cached config.
+[Info | 12:03:31 AM | 7] Starting periodic game DB update check
+[Info | 12:03:31 AM | 7] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:03:31 AM | 7] Remote Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:03:31 AM | 7] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:03:31 AM | 7] Periodic game DB update check: no update available
+[Info | 12:03:57 AM | 10] Queue processing running. Events processed: 1
+[Info | 12:18:31 AM | 4] 2 logs of- Queue processing running. Events processed: 1
+[Info | 12:18:31 AM | 4] Starting periodic game DB update check
+[Info | 12:18:31 AM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:18:31 AM | 4] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 12:18:31 AM | 4] Local Info: {"Version":"2.2257","Command":"none","Environment":"production"}
+[Info | 12:18:31 AM | 4] Downloading new game database from https://cdn.medal.tv/asset/games-db/production/MedalGameInfo-2.2258.db
+[Debug | 12:18:31 AM | 4] Going to switch to new game info DB from C:\Users\Alberto\AppData\Local\Medal\recorder-2650.4361.1\MedalGameInfo.db
+[Debug | 12:18:31 AM | 4] Acquired game info DB write lock
+[Debug | 12:18:31 AM | 4] Successfully switched to new game info DB
+[Debug | 12:18:31 AM | 4] Released game info DB write lock
+[Info | 12:18:31 AM | 4] Game database updated. Version: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 12:18:31 AM | 4] GameDB: C:\Users\Alberto\AppData\Local\Medal\recorder-2650.4361.1\MedalGameInfo.db
+[Info | 12:18:31 AM | 4] Periodic game DB update check: update attempted and succeeded
+[Debug | 12:18:31 AM | 7] [AutoClipCatalog] Read auto clip configuration for 52 games from games DB 2.2258
+[Debug | 12:18:31 AM | 23] Settings [scope:various]: ICYMI Event Settings changed (23F-rzvT_Wq + 31sDPVvnKB + 1yiAFx4tcmo + 1giLEcuGln2 + fXsm6JtON7 + 1MC_BVn3W7R + 1AcDGLTcrTa + f-7RbbhET + fah-qzqo6No + 3C6RvNAImg + dt7WA3OzKNM + 1HkRV7MERT + 10cJzcPADb + 1zecpLn85O7 + r-K7qepLC + 1GiXcAXZ7Ty + bQnfO2HXP + 1ypWQtSKBOL + hAXdelx2t + 17TfcRrk82u + 1DoGZXjSERT + F6MuXa5mt + HAuR_DD5N + 1JsGrcAjjoZ + 1HfH5qHqa1y + 1e2Ad6EOaE + adufon9HW + 1JWwOyWC_fi + 45IvaQ6UIQc + 2aTbIjiixLV + 2KcRYLvxuMX + doKANxF1102 + yhmatYtVhB + fW3AZxHf_c + 1FBXjDOK9a + eCOc-Rgh4GH + 21OKfsPNf8h + 1T4SFvd94FA + 1KyRdCKVT35 + 1IJGmlRF3HI + 26D5hV0gTqu + 5FsRVgww4b + RB-1hJHjsI + 2H1yPNnaVS + fLk_vTAVwP2 + gnmBjz_euQE + eAab0vVm_d4 + 1PwhuhJlTFq + ilQu88KHf-J + BgNo7im9Fcf + UEqc2b6NTQ + hMpO160xhTi + BSV64G-qdDk + Bogjbvcdbtr + CekKAg-HAig + qBG7rncLPB + xJSkOPqjopP + DbS5FREj7WA + DdmempY9d2Q + pC6whykfIMT + t9mrPpDlqIH + CYvmJabcT_g)
+[Info | 12:18:31 AM | 23] [ESM Event] - ConfigChanged
+[Debug | 12:18:31 AM | 23] Config change: MaxClipDuration (CYvmJabcT_g), ICYMIEventSettings (CYvmJabcT_g)
+[Debug | 12:18:31 AM | 22] [EventProcessor] [->] ConfigChanged
+[Debug | 12:18:31 AM | 22] Handling config change while waiting to select target: MaxClipDuration (CYvmJabcT_g), ICYMIEventSettings (CYvmJabcT_g)
+[Debug | 12:18:31 AM | 22] [EventProcessor] [<-] ConfigChanged ElapsedTime: 0ms
+[Info | 12:18:33 AM | 24] [GameState] Contexts updated to [STEAM_APP:431960], resending game state to backend.
+[Info | 12:18:33 AM | 24] [GameScanner] Sent Steam process info for 'wallpaper64' with app id: 431960
+[Debug | 12:18:33 AM | 24] Checking window: WPELiveWallpaper (196802, WPEDesktopDX11Window)
+[Debug | 12:18:33 AM | 24] Checking window under process wallpaper64 against 0 games with LTs 
+[Info | 12:18:33 AM | 24] [GameScanner] Found Steam app 431960 for process wallpaper64. Attempting to grab from steam games DB...
+[Debug | 12:18:33 AM | 24] Checking window against 0 Steam apps
+[Info | 12:18:33 AM | 24] [GameState] Contexts updated to [STEAM_APP:431960], resending game state to backend.
+[Info | 12:18:33 AM | 24] [GameScanner] Sent Steam process info for 'wallpaper64' with app id: 431960
+[Debug | 12:18:33 AM | 24] Checking window: WPELiveWallpaper (131554, WPEDesktopDX11Window)
+[Debug | 12:18:33 AM | 24] Checking window under process wallpaper64 against 0 games with LTs 
+[Info | 12:18:33 AM | 24] [GameScanner] Found Steam app 431960 for process wallpaper64. Attempting to grab from steam games DB...
+[Debug | 12:18:33 AM | 24] Checking window against 0 Steam apps
+[Info | 12:18:57 AM | 5] Queue processing running. Events processed: 2
+[Info | 12:33:31 AM | 18] 2 logs of- Queue processing running. Events processed: 2
+[Info | 12:33:31 AM | 18] Starting periodic game DB update check
+[Info | 12:33:31 AM | 18] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:33:31 AM | 18] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 12:33:31 AM | 18] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 12:33:31 AM | 18] Periodic game DB update check: no update available
+[Info | 12:33:57 AM | 25] Queue processing running. Events processed: 2
+[Info | 12:48:31 AM | 25] 2 logs of- Queue processing running. Events processed: 2
+[Info | 12:48:31 AM | 25] Starting periodic game DB update check
+[Info | 12:48:31 AM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:48:31 AM | 25] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 12:48:31 AM | 25] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 12:48:31 AM | 25] Periodic game DB update check: no update available
+[Info | 12:48:58 AM | 5] Queue processing running. Events processed: 2
+[Info | 1:03:31 AM | 30] 2 logs of- Queue processing running. Events processed: 2
+[Info | 1:03:31 AM | 30] [DynamicConfig] Not modified — using cached config.
+[Info | 1:03:31 AM | 7] Starting periodic game DB update check
+[Info | 1:03:31 AM | 7] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:03:31 AM | 7] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 1:03:31 AM | 7] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 1:03:31 AM | 7] Periodic game DB update check: no update available
+[Info | 1:03:58 AM | 28] Queue processing running. Events processed: 2
+[Info | 1:18:31 AM | 10] 2 logs of- Queue processing running. Events processed: 2
+[Info | 1:18:31 AM | 10] Starting periodic game DB update check
+[Info | 1:18:31 AM | 10] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:18:31 AM | 10] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 1:18:31 AM | 10] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 1:18:31 AM | 10] Periodic game DB update check: no update available
+[Info | 1:18:58 AM | 8] Queue processing running. Events processed: 2
+[Info | 1:33:31 AM | 28] 2 logs of- Queue processing running. Events processed: 2
+[Info | 1:33:31 AM | 28] Starting periodic game DB update check
+[Info | 1:33:31 AM | 28] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:33:31 AM | 28] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 1:33:31 AM | 28] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 1:33:31 AM | 28] Periodic game DB update check: no update available
+[Info | 1:33:59 AM | 10] Queue processing running. Events processed: 2
+[Info | 1:48:31 AM | 24] 2 logs of- Queue processing running. Events processed: 2
+[Info | 1:48:31 AM | 24] Starting periodic game DB update check
+[Info | 1:48:31 AM | 24] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:48:31 AM | 24] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 1:48:31 AM | 24] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 1:48:31 AM | 24] Periodic game DB update check: no update available
+[Info | 1:48:59 AM | 27] Queue processing running. Events processed: 2
+[Info | 2:03:31 AM | 30] 2 logs of- Queue processing running. Events processed: 2
+[Info | 2:03:31 AM | 30] [DynamicConfig] Not modified — using cached config.
+[Info | 2:03:31 AM | 23] Starting periodic game DB update check
+[Info | 2:03:31 AM | 23] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:03:31 AM | 23] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 2:03:31 AM | 23] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 2:03:31 AM | 23] Periodic game DB update check: no update available
+[Info | 2:03:59 AM | 7] Queue processing running. Events processed: 2
+[Info | 2:18:31 AM | 7] 2 logs of- Queue processing running. Events processed: 2
+[Info | 2:18:31 AM | 7] Starting periodic game DB update check
+[Info | 2:18:31 AM | 7] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:18:31 AM | 7] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 2:18:31 AM | 7] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 2:18:31 AM | 7] Periodic game DB update check: no update available
+[Info | 2:18:59 AM | 27] Queue processing running. Events processed: 2
+[Info | 2:33:31 AM | 18] 2 logs of- Queue processing running. Events processed: 2
+[Info | 2:33:31 AM | 18] Starting periodic game DB update check
+[Info | 2:33:31 AM | 18] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:33:31 AM | 18] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 2:33:31 AM | 18] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 2:33:31 AM | 18] Periodic game DB update check: no update available
+[Info | 2:34:00 AM | 25] Queue processing running. Events processed: 2
+[Info | 2:48:31 AM | 23] 2 logs of- Queue processing running. Events processed: 2
+[Info | 2:48:31 AM | 23] Starting periodic game DB update check
+[Info | 2:48:31 AM | 23] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:48:31 AM | 23] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 2:48:31 AM | 23] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 2:48:31 AM | 23] Periodic game DB update check: no update available
+[Info | 2:49:00 AM | 10] Queue processing running. Events processed: 2
+[Info | 3:03:31 AM | 17] 2 logs of- Queue processing running. Events processed: 2
+[Info | 3:03:31 AM | 17] [DynamicConfig] Not modified — using cached config.
+[Info | 3:03:31 AM | 27] Starting periodic game DB update check
+[Info | 3:03:31 AM | 27] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:03:31 AM | 27] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 3:03:31 AM | 27] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 3:03:31 AM | 27] Periodic game DB update check: no update available
+[Info | 3:04:00 AM | 8] Queue processing running. Events processed: 2
+[Info | 3:18:31 AM | 8] 2 logs of- Queue processing running. Events processed: 2
+[Info | 3:18:31 AM | 8] Starting periodic game DB update check
+[Info | 3:18:31 AM | 8] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:18:31 AM | 8] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 3:18:31 AM | 8] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 3:18:31 AM | 8] Periodic game DB update check: no update available
+[Info | 3:19:01 AM | 5] Queue processing running. Events processed: 2
+[Info | 3:33:31 AM | 7] 2 logs of- Queue processing running. Events processed: 2
+[Info | 3:33:31 AM | 7] Starting periodic game DB update check
+[Info | 3:33:31 AM | 7] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:33:31 AM | 7] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 3:33:31 AM | 7] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 3:33:31 AM | 7] Periodic game DB update check: no update available
+[Info | 3:34:01 AM | 20] Queue processing running. Events processed: 2
+[Info | 3:48:31 AM | 8] 2 logs of- Queue processing running. Events processed: 2
+[Info | 3:48:31 AM | 8] Starting periodic game DB update check
+[Info | 3:48:31 AM | 8] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:48:31 AM | 8] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 3:48:31 AM | 8] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 3:48:31 AM | 8] Periodic game DB update check: no update available
+[Info | 3:49:01 AM | 18] Queue processing running. Events processed: 2
+[Info | 4:03:31 AM | 30] 2 logs of- Queue processing running. Events processed: 2
+[Info | 4:03:31 AM | 30] [DynamicConfig] Not modified — using cached config.
+[Info | 4:03:31 AM | 4] Starting periodic game DB update check
+[Info | 4:03:31 AM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 4:03:31 AM | 4] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 4:03:31 AM | 4] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 4:03:31 AM | 4] Periodic game DB update check: no update available
+[Info | 4:04:01 AM | 29] Queue processing running. Events processed: 2
+[Info | 4:18:31 AM | 25] 2 logs of- Queue processing running. Events processed: 2
+[Info | 4:18:31 AM | 25] Starting periodic game DB update check
+[Info | 4:18:31 AM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 4:18:31 AM | 25] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 4:18:31 AM | 25] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 4:18:31 AM | 25] Periodic game DB update check: no update available
+[Info | 4:19:02 AM | 7] Queue processing running. Events processed: 2
+[Info | 4:33:31 AM | 8] 2 logs of- Queue processing running. Events processed: 2
+[Info | 4:33:31 AM | 8] Starting periodic game DB update check
+[Info | 4:33:31 AM | 8] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 4:33:31 AM | 8] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 4:33:31 AM | 8] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 4:33:31 AM | 8] Periodic game DB update check: no update available
+[Info | 4:34:02 AM | 28] Queue processing running. Events processed: 2
+[Info | 4:48:31 AM | 33] 2 logs of- Queue processing running. Events processed: 2
+[Info | 4:48:31 AM | 33] Starting periodic game DB update check
+[Info | 4:48:31 AM | 33] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 4:48:31 AM | 33] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 4:48:31 AM | 33] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 4:48:31 AM | 33] Periodic game DB update check: no update available
+[Info | 4:49:02 AM | 30] Queue processing running. Events processed: 2
+[Info | 5:03:31 AM | 27] 2 logs of- Queue processing running. Events processed: 2
+[Info | 5:03:31 AM | 27] Starting periodic game DB update check
+[Info | 5:03:31 AM | 27] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 5:03:31 AM | 11] [DynamicConfig] Not modified — using cached config.
+[Info | 5:03:31 AM | 27] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 5:03:31 AM | 27] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 5:03:31 AM | 27] Periodic game DB update check: no update available
+[Info | 5:04:03 AM | 29] Queue processing running. Events processed: 2
+[Info | 5:18:31 AM | 32] 2 logs of- Queue processing running. Events processed: 2
+[Info | 5:18:31 AM | 32] Starting periodic game DB update check
+[Info | 5:18:31 AM | 32] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 5:18:31 AM | 32] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 5:18:31 AM | 32] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 5:18:31 AM | 32] Periodic game DB update check: no update available
+[Info | 5:19:03 AM | 4] Queue processing running. Events processed: 2
+[Info | 5:33:31 AM | 33] 2 logs of- Queue processing running. Events processed: 2
+[Info | 5:33:31 AM | 33] Starting periodic game DB update check
+[Info | 5:33:31 AM | 33] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 5:33:31 AM | 33] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 5:33:31 AM | 33] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 5:33:31 AM | 33] Periodic game DB update check: no update available
+[Info | 5:34:03 AM | 32] Queue processing running. Events processed: 2
+[Info | 5:48:31 AM | 30] 2 logs of- Queue processing running. Events processed: 2
+[Info | 5:48:31 AM | 30] Starting periodic game DB update check
+[Info | 5:48:31 AM | 30] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 5:48:31 AM | 30] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 5:48:31 AM | 30] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 5:48:31 AM | 30] Periodic game DB update check: no update available
+[Info | 5:49:03 AM | 32] Queue processing running. Events processed: 2
+[Info | 6:03:31 AM | 32] 2 logs of- Queue processing running. Events processed: 2
+[Info | 6:03:31 AM | 32] Starting periodic game DB update check
+[Info | 6:03:31 AM | 32] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 6:03:31 AM | 35] [DynamicConfig] Not modified — using cached config.
+[Info | 6:03:31 AM | 32] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 6:03:31 AM | 32] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 6:03:31 AM | 32] Periodic game DB update check: no update available
+[Info | 6:04:04 AM | 7] Queue processing running. Events processed: 2
+[Info | 6:18:31 AM | 20] 2 logs of- Queue processing running. Events processed: 2
+[Info | 6:18:31 AM | 20] Starting periodic game DB update check
+[Info | 6:18:31 AM | 20] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 6:18:31 AM | 20] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 6:18:31 AM | 20] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 6:18:31 AM | 20] Periodic game DB update check: no update available
+[Info | 6:19:04 AM | 5] Queue processing running. Events processed: 2
+[Info | 6:33:31 AM | 25] 2 logs of- Queue processing running. Events processed: 2
+[Info | 6:33:31 AM | 25] Starting periodic game DB update check
+[Info | 6:33:31 AM | 25] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 6:33:31 AM | 25] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 6:33:31 AM | 25] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 6:33:31 AM | 25] Periodic game DB update check: no update available
+[Info | 6:34:04 AM | 4] Queue processing running. Events processed: 2
+[Info | 6:48:31 AM | 32] 2 logs of- Queue processing running. Events processed: 2
+[Info | 6:48:31 AM | 32] Starting periodic game DB update check
+[Info | 6:48:31 AM | 32] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 6:48:31 AM | 32] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 6:48:31 AM | 32] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 6:48:31 AM | 32] Periodic game DB update check: no update available
+[Info | 6:49:05 AM | 4] Queue processing running. Events processed: 2
+[Info | 7:03:31 AM | 18] 2 logs of- Queue processing running. Events processed: 2
+[Info | 7:03:31 AM | 18] Starting periodic game DB update check
+[Info | 7:03:31 AM | 18] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 7:03:31 AM | 31] [DynamicConfig] Not modified — using cached config.
+[Info | 7:03:31 AM | 18] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 7:03:31 AM | 18] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 7:03:31 AM | 18] Periodic game DB update check: no update available
+[Info | 7:04:05 AM | 30] Queue processing running. Events processed: 2
+[Info | 7:18:31 AM | 24] 2 logs of- Queue processing running. Events processed: 2
+[Info | 7:18:31 AM | 24] Starting periodic game DB update check
+[Info | 7:18:31 AM | 24] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 7:18:31 AM | 24] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 7:18:31 AM | 24] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 7:18:31 AM | 24] Periodic game DB update check: no update available
+[Info | 7:19:05 AM | 8] Queue processing running. Events processed: 2
+[Info | 7:33:31 AM | 8] 2 logs of- Queue processing running. Events processed: 2
+[Info | 7:33:31 AM | 8] Starting periodic game DB update check
+[Info | 7:33:31 AM | 8] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 7:33:31 AM | 8] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 7:33:31 AM | 8] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 7:33:31 AM | 8] Periodic game DB update check: no update available
+[Info | 7:34:05 AM | 17] Queue processing running. Events processed: 2
+[Info | 7:48:31 AM | 24] 2 logs of- Queue processing running. Events processed: 2
+[Info | 7:48:31 AM | 24] Starting periodic game DB update check
+[Info | 7:48:31 AM | 24] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 7:48:31 AM | 24] Remote Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 7:48:31 AM | 24] Local Info: {"Version":"2.2258","Command":"none","Environment":"production"}
+[Info | 7:48:31 AM | 24] Periodic game DB update check: no update available
+[Info | 7:49:06 AM | 32] Queue processing running. Events processed: 2
