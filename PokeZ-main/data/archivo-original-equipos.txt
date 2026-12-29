@@ -1,0 +1,863 @@
+Regieleki @ Vidasfera
+Ability: Transistor
+EVs: No indicado
+Modest Nature
+- Voltiocambio
+- Rayo
+- Electrotela
+- Protección
+
+Garchomp @ Pañuelo Elección
+Ability: Rough Skin
+EVs: 32 Atk / 2 SpD / 32 Spe
+Jolly Nature
+- Pataleta
+- Avalancha
+- Garra Dragón
+- Puya Nociva
+
+Froslass @ Froslassite
+Ability: Cursed Body
+EVs: 25 HP / 26 SpD / 15 Spe
+Timid Nature
+- Ventisca
+- Bola Sombra
+- Velo Aurora
+- Protección
+
+Sneasler @ Semilla Hierba
+Ability: Unburden
+EVs: 32 Atk / 2 SpD / 32 Spe
+Adamant Nature
+- Tumba Rocas
+- Garra Nociva
+- A Bocajarro
+- Sorpresa
+
+Rillaboom @ Chaleco Asalto
+Ability: Grassy Surge
+EVs: 32 HP / 15 Atk / 19 SpD
+Adamant Nature
+- Sorpresa
+- Fitoimpulso
+- Mazazo
+- Fuerza Equina
+
+Heatran @ Restos
+Ability: Flash Fire
+EVs: No indicado
+Modest Nature
+- Onda Ígnea
+- Protección
+- Sustituto
+- Tierra Viva
+
+Salamence @ Salamencita
+Ability: Intimidate
+EVs: 32 HP / 2 Def / 32 Spe
+Timid Nature
+- Vozarrón
+- Cometa Draco
+- Viento Afín
+- Protección
+
+Heatran @ Baya Acardo
+Ability: Flash Fire
+EVs: No indicado
+Modest Nature
+- Onda Ígnea
+- Cañón Resplandor
+- Tierra Viva
+- Protección
+
+Sneasler @ Semilla Hierba
+Ability: Unburden
+EVs: 32 Atk / 2 SpD / 32 Spe
+Adamant Nature
+- A Bocajarro
+- Garra Nociva
+- Acróbata
+- Protección
+
+Rillaboom @ Chaleco Asalto
+Ability: Grassy Surge
+EVs: 32 HP / 15 Atk / 19 SpD
+Adamant Nature
+- Fitoimpulso
+- Mazazo
+- Fuerza Equina
+- Sorpresa
+
+Raichu @ Raichunite Y
+Ability: Lightning Rod
+EVs: 32 HP / 11 Def / 23 Spe
+Timid Nature
+- Electrocañón
+- Onda Certera
+- Sorpresa
+- Protección
+
+Basculegion @ Cinta Elección
+Ability: Adaptability
+EVs: 32 Atk / 2 SpD / 32 Spe
+Jolly Nature
+- Envite Acuático
+- Acua Jet
+- Viraje
+- Homenaje Póstumo
+
+Raichu @ Raichunite Y
+Ability: Lightning Rod
+EVs: 32 HP / 11 Def / 23 Spe
+Timid Nature
+- Electrocañón
+- Onda Certera
+- Sorpresa
+- Protección
+
+Rillaboom @ Chaleco Asalto
+Ability: Grassy Surge
+EVs: 32 HP / 15 Atk / 19 SpD
+Adamant Nature
+- Sorpresa
+- Mazazo
+- Fitoimpulso
+- Fuerza Equina
+
+Heatran @ Baya Acardo
+Ability: Flash Fire
+EVs: No indicado
+Modest Nature
+- Protección
+- Sustituto
+- Tierra Viva
+- Lluvia Ígnea
+
+Gholdengo @ Vidasfera
+Ability: Good as Gold
+EVs: 17 HP / 17 SpA / 32 Spe
+Modest Nature
+- Protección
+- Maquinación
+- Fiebre Dorada
+- Bola Sombra
+
+Staraptor @ Staraptite
+Ability: Intimidate
+EVs: 29 HP / 1 Atk / 4 SpD / 32 Spe
+Jolly Nature
+- Protección
+- Viento Afín
+- Pájaro Osado
+- A Bocajarro
+
+Primarina @ Restos
+Ability: Liquid Voice
+EVs: 28 HP / 1 Def / 14 SpA / 23 Spe
+Modest Nature
+- Protección
+- Paz Mental
+- Vozarrón
+- Fuerza Lunar
+
+Cobalion @ Semilla Hierba
+Ability: Justified
+EVs: No indicado
+Impish Nature
+- Defensa Férrea
+- Plancha Corporal
+- Cuerpo Pesado
+- Protección
+
+Rillaboom @ Chaleco Asalto
+Ability: Grassy Surge
+EVs: 32 HP / 15 Atk / 19 SpD
+Adamant Nature
+- Mazazo
+- Fuerza Equina
+- Fitoimpulso
+- Sorpresa
+
+Excadrill @ Banda Aguante
+Ability: Sand Rush
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Cabeza de Hierro
+- Fuerza Equina
+- Avalancha
+- Protección
+
+Tyranitar @ Tyranitarita
+Ability: Sand Stream
+EVs: 16 HP / 18 Atk / 32 Spe
+Jolly Nature
+- Avalancha
+- Desarme
+- Danza Dragón
+- Protección
+
+Milotic @ Restos
+Ability: Competitive
+EVs: 32 HP / 10 Def / 17 SpA / 5 SpD / 2 Spe
+Calm Nature
+- Protección
+- Viento Hielo
+- Rayo Hielo
+- Escaldar
+
+Salamence @ Salamencita
+Ability: Intimidate
+EVs: 32 HP / 2 Def / 32 Spe
+Jolly Nature
+- Cometa Draco
+- Vozarrón
+- Viento Afín
+- Protección
+
+Incineroar @ Baya Zidra
+Ability: Intimidate
+EVs: 32 HP / 32 Atk / 2 Def
+Adamant Nature
+- Envite Ígneo
+- Lariat Oscuro
+- Última Palabra
+- Sorpresa
+
+Charizard @ Charizardita Y
+Ability: Blaze
+EVs: 15 HP / 18 Def / 1 SpA / 32 Spe
+Modest Nature
+- Onda Ígnea
+- Meteorobola
+- Rayo Solar
+- Protección
+
+Whimsicott @ Banda Aguante
+Ability: Prankster
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Fuerza Lunar
+- Viento Afín
+- Otra Vez
+- Protección
+
+Basculegion @ Cinta Elección
+Ability: Adaptability
+EVs: 13 HP / 32 Atk / 4 Def / 3 SpD / 14 Spe
+Adamant Nature
+- Envite Acuático
+- Homenaje Póstumo
+- Acua Jet
+- Viraje
+
+Sneasler @ Hierba Blanca
+Ability: Unburden
+EVs: 32 Atk / 2 SpD / 32 Spe
+Adamant Nature
+- A Bocajarro
+- Garra Nociva
+- Tumba Rocas
+- Protección
+
+Regidrago @ Vidasfera
+Ability: Dragon’s Maw
+EVs: No indicado
+Timid Nature
+- Dracoenergía
+- Cometa Draco
+- Tierra Viva
+- Protección
+
+Raichu @ Raichunite Y
+Ability: Lightning Rod
+EVs: 32 HP / 11 Def / 23 Spe
+Timid Nature
+- Electrocañón
+- Sorpresa
+- Onda Certera
+- Protección
+
+Rillaboom @ Chaleco Asalto
+Ability: Grassy Surge
+EVs: 32 HP / 15 Atk / 19 SpD
+Adamant Nature
+- Mazazo
+- Sorpresa
+- Fuerza Equina
+- Fitoimpulso
+
+Kingambit @ Vidasfera
+Ability: Defiant
+EVs: 32 HP / 32 Atk / 2 SpD
+Adamant Nature
+- Genufendiente
+- Danza Espada
+- Golpe Bajo
+- Protección
+
+Heatran @ Baya Acardo
+Ability: Flash Fire
+EVs: No indicado
+Bold Nature
+- Lluvia Ígnea
+- Tierra Viva
+- Sustituto
+- Protección
+
+Basculegion @ Pañuelo Elección
+Ability: Adaptability
+EVs: 32 Atk / 2 SpD / 32 Spe
+Jolly Nature
+- Viraje
+- Envite Acuático
+- Homenaje Póstumo
+- Acua Jet
+
+Ninetales-Alola @ Refleluz
+Ability: Snow Warning
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Ventisca
+- Velo Aurora
+- Otra Vez
+- Protección
+
+Metagross @ Metagrossita
+Ability: Clear Body
+EVs: 32 Atk / 12 Def / 22 Spe
+Jolly Nature
+- Cabeza de Hierro
+- Psicocolmillo
+- Protección
+- Pataleta
+
+Charizard @ Charizardita Y
+Ability: Blaze
+EVs: 15 HP / 18 Def / 1 SpA / 32 Spe
+Modest Nature
+- Onda Ígnea
+- Meteorobola
+- Protección
+- Rayo Solar
+
+Regidrago @ Vidasfera
+Ability: Dragon’s Maw
+EVs: No indicado
+Timid Nature
+- Protección
+- Dracoenergía
+- Cometa Draco
+- Tierra Viva
+
+Sneasler @ Semilla Psique
+Ability: Unburden
+EVs: 32 Atk / 2 SpD / 32 Spe
+Adamant Nature
+- Garra Nociva
+- A Bocajarro
+- Tumba Rocas
+- Protección
+
+Indeedee-F @ Casco Dentado
+Ability: Psychic Surge
+EVs: No indicado
+Bold Nature
+- Psíquico
+- Señuelo
+- Protección
+- Refuerzo
+
+Whimsicott @ Banda Aguante
+Ability: Prankster
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Fuerza Lunar
+- Viento Afín
+- Otra Vez
+- Protección
+
+Froslass @ Froslassite
+Ability: Cursed Body
+EVs: 24 HP / 10 SpA / 32 Spe
+Modest Nature
+- Ventisca
+- Bola Sombra
+- Velo Aurora
+- Protección
+
+Heatran @ Baya Acardo
+Ability: Flash Fire
+EVs: No indicado
+Modest Nature
+- Onda Ígnea
+- Tierra Viva
+- Sustituto
+- Protección
+
+Rillaboom @ Chaleco Asalto
+Ability: Grassy Surge
+EVs: 32 HP / 15 Atk / 19 SpD
+Adamant Nature
+- Mazazo
+- Fitoimpulso
+- Sorpresa
+- Fuerza Equina
+
+Basculegion @ Pañuelo Elección
+Ability: Adaptability
+EVs: 32 Atk / 2 SpD / 32 Spe
+Jolly Nature
+- Envite Acuático
+- Homenaje Póstumo
+- Acua Jet
+- Viraje
+
+Sneasler @ Hierba Blanca
+Ability: Unburden
+EVs: 32 Atk / 2 SpD / 32 Spe
+Adamant Nature
+- A Bocajarro
+- Lanzamugre
+- Sorpresa
+- Protección
+
+Sylveon @ Pluma Feérica
+Ability: Pixilate
+EVs: 9 HP / 22 Def / 20 SpA / 15 Spe
+Modest Nature
+- Hiperrayo
+- Vozarrón
+- Bostezo
+- Detección
+
+Camerupt @ Cameruptita
+Ability: Solid Rock
+EVs: 32 HP / 32 SpA / 2 SpD
+Quiet Nature
+- Protección
+- Tierra Viva
+- Onda Ígnea
+- Poder Pasado
+
+Rillaboom @ Chaleco Asalto
+Ability: Grassy Surge
+EVs: 32 HP / 15 Atk / 19 SpD
+Adamant Nature
+- Mazazo
+- Fitoimpulso
+- Fuerza Equina
+- Sorpresa
+
+Primarina @ Restos
+Ability: Liquid Voice
+EVs: 28 HP / 1 Def / 14 SpA / 23 Spe
+Modest Nature
+- Protección
+- Vozarrón
+- Fuerza Lunar
+- Paz Mental
+
+Farigiraf @ Baya Zidra
+Ability: Armor Tail
+EVs: 29 HP / 12 Def / 25 SpD
+Sassy Nature
+- Protección
+- Psíquico
+- Refuerzo
+- Espacio Raro
+
+Staraptor @ Staraptite
+Ability: Intimidate
+EVs: 29 HP / 1 Atk / 4 SpD / 32 Spe
+Jolly Nature
+- Pájaro Osado
+- A Bocajarro
+- Viento Afín
+- Protección
+
+Regieleki @ Gafas Elección
+Ability: Transistor
+EVs: No indicado
+Modest Nature
+- Rayo
+- Bola Voltio
+- Hiperrayo
+- Voltiocambio
+
+Gengar @ Gengarita
+Ability: Cursed Body
+EVs: 20 HP / 4 Def / 10 SpA / 32 Spe
+Modest Nature
+- Bomba Lodo
+- Bola Sombra
+- Canto Mortal
+- Protección
+
+Rillaboom @ Baya Caoca
+Ability: Grassy Surge
+EVs: 32 HP / 2 Def / 32 SpD
+Sassy Nature
+- Sorpresa
+- Fitoimpulso
+- Ida y Vuelta
+- Protección
+
+Primarina @ Baya Zidra
+Ability: Liquid Voice
+EVs: 32 HP / 2 Def / 32 SpA
+Quiet Nature
+- Vozarrón
+- Fuerza Lunar
+- Canto Mortal
+- Protección
+
+Incineroar @ Baya Pomaro
+Ability: Intimidate
+EVs: 32 HP / 13 Def / 21 SpD
+Sassy Nature
+- Sorpresa
+- Envite Ígneo
+- Última Palabra
+- Protección
+
+Regidrago @ Pañuelo Elección
+Ability: Dragon’s Maw
+EVs: No indicado
+Timid Nature
+- Dracoenergía
+- Cometa Draco
+- Tierra Viva
+- Poder Pasado
+
+Floette-Eternal @ Floettite
+Ability: Flower Veil
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Fuerza Lunar
+- Brillo Mágico
+- Paz Mental
+- Protección
+
+Whimsicott @ Banda Aguante
+Ability: Prankster
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Protección
+- Fuerza Lunar
+- Otra Vez
+- Viento Afín
+
+Charizard @ Charizardita Y
+Ability: Blaze
+EVs: 15 HP / 18 Def / 1 SpA / 32 Spe
+Modest Nature
+- Protección
+- Meteorobola
+- Onda Ígnea
+- Rayo Solar
+
+Glimmora @ Glimmoranite
+Ability: Toxic Debris
+EVs: 2 HP / 16 Def / 21 SpA / 3 SpD / 24 Spe
+Modest Nature
+- Barrera Espinosa
+- Bomba Lodo
+- Joya de Luz
+- Tierra Viva
+
+Regidrago @ Vidasfera
+Ability: Dragon’s Maw
+EVs: No indicado
+Timid Nature
+- Protección
+- Dracoenergía
+- Cometa Draco
+- Tierra Viva
+
+Basculegion @ Agua Mística
+Ability: Adaptability
+EVs: 13 HP / 32 Atk / 4 Def / 3 SpD / 14 Spe
+Adamant Nature
+- Protección
+- Envite Acuático
+- Acua Jet
+- Homenaje Póstumo
+
+Kingambit @ Baya Pomaro
+Ability: Defiant
+EVs: 32 HP / 32 Atk / 2 SpD
+Adamant Nature
+- Genufendiente
+- Golpe Bajo
+- Cabeza de Hierro
+- Patada Baja
+
+Tatsugiri @ Tatsugirinite
+Ability: Commander
+EVs: No indicado
+Modest Nature
+- Cometa Draco
+- Pulso Dragón
+- Agua Lodosa
+- Protección
+
+Dondozo @ Restos
+Ability: Unaware
+EVs: 32 HP / 32 Atk / 2 SpD
+Adamant Nature
+- Envite Acuático
+- Terremoto
+- Oído Cocina
+- Protección
+
+Pelipper @ Banda Aguante
+Ability: Drizzle
+EVs: 31 HP / 1 Def / 5 SpA / 18 SpD / 11 Spe
+Modest Nature
+- Meteorobola
+- Vendaval
+- Viento Afín
+- Protección
+
+Archaludon @ Chaleco Asalto
+Ability: Stalwart
+EVs: 27 HP / 5 Def / 5 SpA / 10 SpD / 19 Spe
+Modest Nature
+- Cometa Draco
+- Cañón Resplandor
+- Electrorrayo
+- Alarido
+
+Kingambit @ Vidasfera
+Ability: Supreme Overlord
+EVs: 32 HP / 32 Atk / 2 SpD
+Adamant Nature
+- Golpe Bajo
+- Genufendiente
+- Protección
+- Patada Baja
+
+Rillaboom @ Baya Zidra
+Ability: Grassy Surge
+EVs: 32 HP / 15 Atk / 19 SpD
+Adamant Nature
+- Fitoimpulso
+- Mazazo
+- Fuerza Equina
+- Sorpresa
+
+Venusaur @ Venusaurita
+Ability: Chlorophyll
+EVs: 32 HP / 21 Def / 13 SpD
+Bold Nature
+- Tierra Viva
+- Drenadoras
+- Tóxico
+- Protección
+
+Dondozo @ Restos
+Ability: Unaware
+EVs: No indicado
+Careful Nature
+- Oído Cocina
+- Envite Acuático
+- Sustituto
+- Protección
+
+Tatsugiri-Droopy @ Banda Aguante
+Ability: Commander
+EVs: No indicado
+Timid Nature
+- Cometa Draco
+- Agua Lodosa
+- Viento Hielo
+- Protección
+
+Glimmora @ Chaleco Asalto
+Ability: Toxic Debris
+EVs: 1 HP / 1 Def / 32 SpA / 32 Spe
+Timid Nature
+- Giro Mortífero
+- Bomba Lodo
+- Tierra Viva
+- Joya de Luz
+
+Incineroar @ Baya Zidra
+Ability: Intimidate
+EVs: 32 HP / 2 Def / 32 SpD
+Careful Nature
+- Sorpresa
+- Envite Ígneo
+- Lariat Oscuro
+- Última Palabra
+
+Sableye @ Refleluz
+Ability: Prankster
+EVs: 32 HP / 9 Def / 25 SpD
+Sassy Nature
+- Juego Sucio
+- Reflejo
+- Pantalla de Luz
+- Sorpresa
+
+Sneasler @ Hierba Blanca
+Ability: Unburden
+EVs: 32 Atk / 2 SpD / 32 Spe
+Adamant Nature
+- A Bocajarro
+- Protección
+- Lanzamugre
+- Tumba Rocas
+
+Charizard @ Charizardita Y
+Ability: Blaze
+EVs: 15 HP / 18 Def / 1 SpA / 32 Spe
+Modest Nature
+- Onda Ígnea
+- Meteorobola
+- Rayo Solar
+- Protección
+
+Kingambit @ Baya Pomaro
+Ability: Defiant
+EVs: 32 HP / 32 Atk / 2 SpD
+Adamant Nature
+- Genufendiente
+- Golpe Bajo
+- Cabeza de Hierro
+- Protección
+
+Whimsicott @ Banda Aguante
+Ability: Prankster
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Fuerza Lunar
+- Viento Afín
+- Otra Vez
+- Protección
+
+Rillaboom @ Chaleco Asalto
+Ability: Grassy Surge
+EVs: 32 HP / 15 Atk / 19 SpD
+Adamant Nature
+- Mazazo
+- Fuerza Equina
+- Fitoimpulso
+- Sorpresa
+
+Regidrago @ Vidasfera
+Ability: Dragon’s Maw
+EVs: No indicado
+Timid Nature
+- Cometa Draco
+- Tierra Viva
+- Dracoenergía
+- Protección
+
+Floette-Eternal @ Floettite
+Ability: Flower Veil
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Fuerza Lunar
+- Brillo Mágico
+- Paz Mental
+- Protección
+
+Sinistcha @ Baya Zidra
+Ability: Hospitality
+EVs: 32 HP / 2 Def / 32 SpD
+Calm Nature
+- Cañón Batidor
+- Gota Vital
+- Polvo Ira
+- Espacio Raro
+
+Sneasler @ Hierba Blanca
+Ability: Unburden
+EVs: 32 Atk / 2 SpD / 32 Spe
+Adamant Nature
+- A Bocajarro
+- Garra Nociva
+- Avalancha
+- Sorpresa
+
+Heatran @ Baya Acardo
+Ability: Flash Fire
+EVs: No indicado
+Modest Nature
+- Onda Ígnea
+- Tierra Viva
+- Sustituto
+- Protección
+
+Kingambit @ Banda Aguante
+Ability: Defiant
+EVs: 32 HP / 32 Atk / 2 SpD
+Adamant Nature
+- Genufendiente
+- Golpe Bajo
+- Cabeza de Hierro
+- Patada Baja
+
+Glimmora @ Glimmoranite
+Ability: Toxic Debris
+EVs: 1 HP / 32 SpA / 1 SpD / 32 Spe
+Timid Nature
+- Bomba Lodo
+- Tierra Viva
+- Joya de Luz
+- Barrera Espinosa
+
+Heatran @ Restos
+Ability: Flash Fire
+EVs: No indicado
+Modest Nature
+- Lluvia Ígnea
+- Tierra Viva
+- Sustituto
+- Protección
+
+Primarina @ Baya Zidra
+Ability: Liquid Voice
+EVs: 28 HP / 1 Def / 14 SpA / 23 Spe
+Modest Nature
+- Vozarrón
+- Fuerza Lunar
+- Niebla
+- Protección
+
+Rillaboom @ Chaleco Asalto
+Ability: Grassy Surge
+EVs: 32 HP / 15 Atk / 19 SpD
+Adamant Nature
+- Mazazo
+- Fitoimpulso
+- Fuerza Equina
+- Sorpresa
+
+Dragapult @ Vidasfera
+Ability: Clear Body
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Cometa Draco
+- Bola Sombra
+- Fuego Fatuo
+- Pantalla de Luz
+
+Glimmora @ Glimmoranite
+Ability: Toxic Debris
+EVs: 2 HP / 16 Def / 21 SpA / 3 SpD / 24 Spe
+Modest Nature
+- Bomba Lodo
+- Joya de Luz
+- Tierra Viva
+- Barrera Espinosa
+
+Staraptor @ Staraptite
+Ability: Intimidate
+EVs: 29 HP / 1 Atk / 4 SpD / 32 Spe
+Jolly Nature
+- Pájaro Osado
+- A Bocajarro
+- Viento Afín
+- Protección

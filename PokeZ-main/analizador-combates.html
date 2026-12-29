@@ -1,0 +1,1248 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pikatom · Preparación competitiva</title>
+<style>
+:root{--bg:#0f1113;--panel:#191b1f;--panel2:#23252a;--line:#32343a;--text:#f9f7f3;--muted:#b3ada4;--green:#bbff32;--red:#ff8294;--yellow:#ffd27c;--blue:#70e7ff}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#292c33 0,transparent 38%),var(--bg);color:var(--text);font:15.5px/1.5 Inter,system-ui,sans-serif}.app{max-width:1180px;margin:auto;padding:26px 18px 55px}.top{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,#bdff3a,#6ce6ff);display:grid;place-items:center;color:#111215;font-size:23px;font-weight:900}.eyebrow{color:var(--green);font-size:12px;font-weight:900;letter-spacing:.16em}.title{font-size:clamp(23px,4vw,32px);font-weight:900;letter-spacing:-.04em;margin:2px 0}.muted{color:var(--muted);font-size:14px}a,button,select{font:inherit}a{color:var(--green);text-decoration:none}.nav{display:flex;gap:8px;flex-wrap:wrap}.nav a{border:1px solid var(--line);border-radius:11px;padding:8px 11px;background:#181a1d;font-size:14px}.panel{background:linear-gradient(180deg,rgba(30,32,36,.97),rgba(23,24,28,.98));border:1px solid var(--line);border-radius:18px;padding:17px;margin:14px 0;box-shadow:0 16px 40px #0002}.head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.head h2{font-size:17.5px;margin:0}.tag{font-size:12px;color:var(--green);font-weight:850;letter-spacing:.1em}.field{display:grid;gap:6px}.field label{font-size:12px;color:var(--muted);font-weight:850;text-transform:uppercase;letter-spacing:.08em}select{width:100%;min-width:0;background:#141518;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px;outline:none}select:focus{border-color:var(--blue)}.teams{display:grid;grid-template-columns:1fr 1fr;gap:16px}.slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.slot{background:#15161a;border:1px solid #31343a;border-radius:12px;padding:9px}.slot small{display:block;color:var(--muted);font-size:12px;margin-bottom:5px}.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px}button{border:1px solid var(--line);border-radius:11px;padding:10px 14px;background:var(--panel2);color:var(--text);font-weight:750;cursor:pointer}button.primary{background:var(--green);color:#151b09;border-color:transparent}.notice{font-size:13px;color:#c0bbb3;background:#17181c;border:1px solid #31343a;border-radius:12px;padding:11px;margin-top:12px}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#17181c;border:1px solid #31343a;border-radius:13px;padding:13px}.stat b{font-size:24px;display:block}.stat span{font-size:12px;color:var(--muted)}.danger b{color:var(--red)}.good b{color:var(--green)}.results{display:grid;gap:11px}.threat{border:1px solid #34373d;background:#15161a;border-radius:14px;padding:13px}.threat-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.threat h3{margin:0;font-size:15.5px}.pill{font-size:12px;padding:4px 8px;border-radius:999px;font-weight:850}.pill.high{background:#492331;color:#ff9eaa}.pill.mid{background:#45371e;color:#ffda8b}.pill.low{background:#293216;color:#c5ff51}.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:10px}.answer{background:#1d1f24;border:1px solid #33363c;border-radius:10px;padding:9px;font-size:13px}.answer strong{display:block;font-size:14px}.answer small{color:var(--muted)}.empty{color:var(--muted);font-size:14px;padding:15px;text-align:center;border:1px dashed #3a3d42;border-radius:12px}.meta-controls{display:grid;grid-template-columns:180px 1fr;gap:10px;align-items:end}.meta-list{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.meta-chip{font-size:13px;background:#212329;border:1px solid #41444b;border-radius:999px;padding:6px 10px;cursor:pointer}.set-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:9px}.set-card{background:#17181c;border:1px solid #31343a;border-radius:12px;padding:11px;font-size:14px}.set-card b{color:var(--green)}.warning-list{display:grid;gap:7px}.warning{padding:9px 11px;border-radius:10px;background:#3a202a;border:1px solid #693344;color:#ffc0c9;font-size:14px}.success{background:#272e16;border-color:#465229;color:#c9ff5c}@media(max-width:720px){.meta-controls{grid-template-columns:1fr}.teams{grid-template-columns:1fr}.slots{grid-template-columns:repeat(2,minmax(0,1fr))}.summary{grid-template-columns:1fr 1fr}.answers{grid-template-columns:1fr}}
+
+.catalog-toolbar{display:grid;grid-template-columns:1.6fr .7fr;gap:12px;margin:12px 0}.catalog-toolbar input{width:100%;background:#141518;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px;outline:none}.catalog-toolbar input:focus{border-color:var(--blue)}.catalog-import{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:11px 12px;border:1px solid #3d4047;border-radius:12px;background:#17181c;margin:12px 0}.catalog-import button{background:var(--green);color:#151b09;border-color:transparent}.catalog-import button:disabled{opacity:.55;cursor:wait}.catalog-import-status{font-size:13px;color:var(--muted);flex:1;min-width:220px}.catalog-count{font-size:13px;color:var(--muted);margin:7px 0 10px}.catalog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}.local-team{border:1px solid #34373d;background:#15161a;border-radius:14px;padding:13px;display:flex;flex-direction:column;gap:10px}.local-team.selected{border-color:var(--green);box-shadow:0 0 0 1px #bbff3244}.local-team-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}.local-team h3{margin:0;font-size:15.5px}.local-team .team-meta{font-size:13px;color:var(--muted)}.team-mon-chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.mon-chip{font-size:12px;text-align:center;padding:7px 4px;background:#212329;border:1px solid #41444b;border-radius:9px;color:#f8f6f1}.team-buttons{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.team-buttons button{font-size:13px;padding:8px 10px}.team-detail{margin-top:14px;border:1px solid #4d543d;background:linear-gradient(180deg,#132b2c,#17181c);border-radius:16px;padding:15px}.team-detail-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}.team-detail h3{margin:0 0 3px}.team-mons-detail{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:9px;margin-top:12px}.team-mon-detail{background:#131417;border:1px solid #34373d;border-radius:12px;padding:11px;font-size:13px}.team-mon-detail h4{margin:0 0 7px;font-size:14.5px;color:var(--green)}.team-mon-detail p{margin:4px 0}.move-list{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}.move-pill{font-size:12px;padding:4px 7px;border-radius:7px;background:#22252a;border:1px solid #383b41}.local-team button.primary{background:var(--green);color:#151b09;border-color:transparent}.detail-note{color:var(--yellow);font-size:12px;margin-top:7px}.source-mark{font-size:11px;color:var(--muted);letter-spacing:.04em}
+@media(max-width:720px){.catalog-toolbar{grid-template-columns:1fr}.team-detail{padding:11px}.team-mons-detail{grid-template-columns:1fr}}
+
+.panel-soft{background:#15161a;border:1px solid #31343a;border-radius:14px;padding:13px;margin:12px 0}.bulk-import-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:9px}.bulk-import-head h3{margin:0 0 4px;font-size:15.5px}.bulk-import textarea{width:100%;resize:vertical;min-height:145px;background:#111215;color:var(--text);border:1px solid #3a3d42;border-radius:10px;padding:11px;font:14px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;outline:none}.bulk-import textarea:focus{border-color:var(--blue)}.bulk-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:9px}.bulk-actions button{font-size:13px;padding:8px 11px}.bulk-actions button.primary{background:var(--green);color:#151b09}.catalog-pager{display:flex;justify-content:center;align-items:center;gap:8px;margin:14px 0 3px}.catalog-pager button{padding:7px 12px;font-size:13px}.catalog-pager button:disabled{opacity:.35;cursor:not-allowed}.catalog-pager span{font-size:13px;color:var(--muted);padding:0 7px}.team-mon-chips{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.mon-chip{display:flex;align-items:center;justify-content:center;min-height:42px;padding:6px 5px;line-height:1.2}.local-team{min-height:255px}.local-team-head h3{font-size:15.5px}.team-detail{scroll-margin-top:14px}.team-mons-detail{grid-template-columns:repeat(3,minmax(0,1fr))}.team-mon-detail{min-width:0;position:relative;overflow:hidden}.team-mon-detail h4{font-size:15.5px}.team-mon-detail .mon-image{width:82px;height:82px;object-fit:contain;float:left;margin:0 9px 5px 0;image-rendering:auto}.team-mon-detail .mon-types{font-size:12px;color:#c2bdb6;margin-bottom:6px}.team-mon-detail .move-list{clear:both}.team-mon-detail .move-pill{background:#2c2e33;border-color:#42454c;display:inline-flex}.team-mon-detail .mon-data{font-size:13px;color:#ebe5d9}.team-mon-detail p{line-height:1.35}.source-mark{line-height:1.4}
+@media(max-width:850px){.team-mons-detail{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.bulk-import-head{display:block}.team-mons-detail{grid-template-columns:1fr}.team-mon-detail .mon-image{width:70px;height:70px}}
+.mon-chip{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:66px}.mon-chip img{width:43px;height:43px;object-fit:contain}.mon-chip span{font-size:12px;line-height:1.15}.similar-teams{border-top:1px solid var(--line);margin-top:16px;padding-top:12px}.similar-teams h4{margin:0 0 9px;font-size:14.5px}.similar-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}.similar-card{background:#121417;border:1px solid #31343a;border-radius:10px;padding:9px;cursor:pointer;text-align:left}.similar-card strong{display:block;color:var(--text);font-size:13px}.similar-card small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.similar-roster{display:flex;gap:3px;flex-wrap:wrap;margin-top:7px}.similar-roster span{font-size:11px;color:#e6dfd0;background:#212329;border-radius:5px;padding:3px 4px}
+
+.bulk-import>summary{cursor:pointer;color:var(--blue);font-weight:700;font-size:14px;list-style:none}.bulk-import>summary::-webkit-details-marker{display:none}.bulk-import>summary:after{content:'＋';float:right}.bulk-import[open]>summary:after{content:'−'}.duplicate-mark{display:inline-block;margin-top:5px;font-size:12px;color:#ffd27a}
+
+/* Sprites de equipos: reserva visual si una forma no existe en el primer endpoint */
+.mon-chip img.sprite-unavailable,.team-mon-detail img.sprite-unavailable{object-fit:contain;background:linear-gradient(145deg,#1e2025,#2e3037);border:1px dashed #62656c;border-radius:10px;padding:8px}
+
+/* Team and individual detail navigation; visual language inherits the existing PokeZ theme */
+.team-detail-fullscreen[hidden]{display:none!important}
+.team-detail-fullscreen{position:fixed!important;inset:0!important;z-index:100000!important;overflow:auto!important;margin:0!important;padding:clamp(14px,2.4vw,32px)!important;border:0!important;border-radius:0!important;background:var(--bg,#101116)!important;scrollbar-gutter:stable}
+body.team-detail-open{overflow:hidden!important}
+.team-full-shell{max-width:1450px;margin:0 auto}
+.team-full-top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:16px}
+.team-full-heading{flex:1;min-width:190px}.team-full-heading h2{margin:0;font-size:clamp(22px,3vw,34px)}.team-full-heading span{font-size:12px;color:var(--muted)}
+.team-back{background:var(--panel2,#20242b);border:1px solid var(--line);border-radius:9px;padding:10px 14px;color:var(--text);font-weight:700;cursor:pointer}
+.team-detail-tabs{display:flex;gap:8px;margin:18px 0 14px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.team-detail-tab{padding:10px 18px;border:1px solid var(--line);border-radius:9px;background:var(--panel2,#20242b);color:var(--text);font-weight:750;cursor:pointer}
+.team-detail-tab.active{background:var(--green,#9be36a);color:#111;border-color:transparent}
+.team-detail-intro{font-size:13px;color:var(--muted);margin:5px 0 14px}
+.team-detail-fullscreen .team-mons-detail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0}
+.team-detail-fullscreen .team-mon-open{display:grid;grid-template-columns:24px 82px minmax(0,1fr);grid-template-rows:auto auto;align-items:center;gap:8px 12px;text-align:left;width:100%;min-height:145px;padding:12px;background:var(--panel,#17191f);border:1px solid var(--line);border-radius:12px;color:var(--text);cursor:pointer}
+.team-detail-fullscreen .team-mon-open:hover{border-color:var(--green);transform:translateY(-1px)}
+.team-mon-number{grid-row:1/3;color:var(--muted);font-size:12px}.team-detail-fullscreen .team-mon-open .mon-image{width:82px;height:82px;object-fit:contain;grid-row:1/3}
+.team-mon-main{display:grid;gap:4px}.team-mon-main strong{font-size:16px}.team-mon-main small,.team-mon-item{font-size:11px;color:var(--muted)}
+.team-mon-moves{grid-column:3;display:flex;flex-wrap:wrap;gap:4px}.team-mon-moves i{font-style:normal;font-size:10px;padding:4px 6px;border-radius:5px;background:var(--panel2);border:1px solid var(--line)}
+.team-mon-open-label{grid-column:3;font-size:11px;color:var(--green);font-weight:800}
+.paste-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.paste-head h3{margin:0}.paste-head p{margin:5px 0;color:var(--muted);font-size:12px}
+.team-paste-text{width:100%;min-height:430px;margin-top:12px;padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--panel,#17191f);color:var(--text);font:13px/1.6 ui-monospace,Consolas,monospace;resize:vertical;white-space:pre}
+.paste-feedback{font-size:12px;color:var(--muted);margin-top:8px}
+.team-detail-footer{margin-top:20px;padding-top:12px;border-top:1px solid var(--line)}
+.individual-mon-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;color:var(--muted);font-size:11px;font-weight:800;letter-spacing:.08em}
+.individual-mon-card{display:grid;grid-template-columns:minmax(220px,.7fr) minmax(0,1.3fr);gap:20px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(14px,2vw,26px)}
+.individual-mon-visual{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:20px}
+.individual-mon-visual img{width:min(100%,260px);height:250px;object-fit:contain}.individual-mon-visual h2{margin:8px 0 4px;font-size:26px}.individual-types{color:var(--muted);font-size:13px}
+.individual-mon-data h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:20px 0 9px}
+.individual-data-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.individual-data-grid>div{display:grid;gap:5px;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:10px}.individual-data-grid .wide{grid-column:1/-1}
+.individual-data-grid small{font-size:9px;color:var(--muted);font-weight:800;letter-spacing:.08em}.individual-data-grid strong{font-size:13px;overflow-wrap:anywhere}
+.individual-moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.individual-moves>div{padding:10px;border:1px solid var(--line);border-radius:7px;background:var(--panel2);font-size:13px}.individual-moves b{color:var(--green);margin-right:8px}
+.individual-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.mon-stat{display:flex;justify-content:space-between;padding:8px;background:var(--panel2);border:1px solid var(--line);border-radius:7px;font-size:12px}.individual-note{font-size:11px;color:var(--muted)}
+@media(max-width:850px){.team-detail-fullscreen .team-mons-detail{grid-template-columns:repeat(2,minmax(0,1fr))}.individual-mon-card{grid-template-columns:1fr}.individual-mon-visual{min-height:220px}.individual-mon-visual img{height:180px}}
+@media(max-width:560px){.team-detail-fullscreen .team-mons-detail{grid-template-columns:1fr}.team-detail-fullscreen .team-mon-open{grid-template-columns:20px 68px minmax(0,1fr)}.team-detail-fullscreen .team-mon-open .mon-image{width:68px;height:68px}.individual-moves{grid-template-columns:1fr}.individual-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Rich visual Pokémon profile cards */
+.visual-mon-card{display:grid;grid-template-columns:minmax(260px,.78fr) minmax(0,1.35fr);gap:16px;max-width:1250px;margin:0 auto}
+.visual-mon-hero{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:470px;padding:24px 18px;background:radial-gradient(circle at 50% 34%,#83c8ff20,transparent 42%),linear-gradient(155deg,var(--panel2,#20242b),var(--panel,#15171c));border:1px solid var(--line);border-radius:18px}
+.visual-mon-art-wrap{position:relative;width:min(100%,310px);height:300px;display:grid;place-items:center}
+.visual-mon-glow{position:absolute;width:76%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#9ce8ff27,transparent 70%);filter:blur(8px)}
+.visual-mon-art-wrap>img{position:relative;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 14px 18px #0008);z-index:1}
+.visual-mon-art-wrap>img.mega-art{filter:drop-shadow(0 12px 24px #dca4ff66) drop-shadow(0 0 15px #8c62d955)}
+.visual-mon-hero h2{margin:8px 0 10px;font-size:clamp(25px,3vw,34px);font-weight:950;letter-spacing:.02em}
+.visual-type-row{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.visual-type-badge{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:7px;background:#1c2633;border:1px solid #3c5269;color:#f4f7fb;font-size:12px;font-weight:850;box-shadow:0 4px 12px #0003}
+.visual-type-badge img{width:26px;height:17px;object-fit:contain}
+.visual-item-pill{display:flex;align-items:center;gap:12px;margin-top:22px;min-width:190px;padding:10px 15px;border:1px solid var(--line);border-radius:12px;background:#0d1118}
+.visual-item-pill img{width:42px;height:42px;object-fit:contain;image-rendering:auto;filter:drop-shadow(0 3px 6px #0007)}
+.visual-item-pill span{display:grid;gap:4px}.visual-item-pill small,.visual-info-tile small{font-size:9px;letter-spacing:.09em;color:var(--muted);font-weight:900}.visual-item-pill strong{font-size:14px}
+.mega-ribbon{position:absolute;z-index:2;top:12px;right:4px;padding:7px 10px;border-radius:6px;background:linear-gradient(100deg,#7446a7,#b46de0);color:white;font-size:10px;font-weight:950;letter-spacing:.08em;box-shadow:0 4px 14px #0006}
+.visual-mon-data{display:flex;flex-direction:column;gap:15px;min-width:0}
+.visual-data-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.visual-info-tile{display:grid;gap:7px;padding:14px;background:var(--panel,#17191f);border:1px solid var(--line);border-radius:11px;min-height:72px}
+.visual-info-tile strong{font-size:14px;overflow-wrap:anywhere}
+.visual-ev-tile{grid-column:1/-1}
+.visual-info-section{padding:15px;background:var(--panel,#17191f);border:1px solid var(--line);border-radius:11px}
+.visual-info-section h3{margin:0 0 12px;font-size:12px;letter-spacing:.09em;font-weight:950}.visual-info-section h3 span{color:var(--green);margin-right:7px}
+.visual-move-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.visual-move-card{display:flex;align-items:center;gap:10px;padding:12px;border-radius:8px;background:var(--panel2,#20242b);border:1px solid var(--line);min-height:48px}
+.visual-move-card strong{font-size:13px}.move-index{display:grid;place-items:center;flex:0 0 24px;height:24px;border-radius:6px;background:#293b2b;color:var(--green);font-size:11px;font-weight:900}
+.visual-info-section .individual-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:850px){.visual-mon-card{grid-template-columns:1fr}.visual-mon-hero{min-height:360px}.visual-mon-art-wrap{height:240px}.visual-info-section .individual-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.visual-move-grid{grid-template-columns:1fr}.visual-data-grid{grid-template-columns:1fr}.visual-ev-tile{grid-column:auto}.visual-mon-hero{min-height:320px}.visual-mon-art-wrap{height:210px}}
+
+/* Meta-style Pokémon ficha based on supplied screenshot */
+.meta-pokemon-card{max-width:1050px;margin:12px auto 28px;background:#151515;border:1px solid #343434;border-radius:12px;overflow:hidden;box-shadow:0 12px 32px #0006}
+.meta-card-main{display:grid;grid-template-columns:minmax(200px,.62fr) minmax(290px,1fr);gap:12px;padding:12px;align-items:stretch}
+.meta-art-column{display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:0}
+.meta-hex-art{width:min(100%,245px);aspect-ratio:1;position:relative;display:grid;place-items:center;clip-path:polygon(50% 0%,96% 25%,96% 75%,50% 100%,4% 75%,4% 25%);background:#262626}
+.meta-hex-art:before{content:"";position:absolute;inset:3px;clip-path:inherit;background:#0d0e10}
+.meta-hex-glow{position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle,#9deaff30,transparent 70%)}
+.meta-hex-art img{position:relative;z-index:1;width:90%;height:90%;object-fit:contain;filter:drop-shadow(0 8px 10px #0009)}
+.meta-hex-art img.mega-art{filter:drop-shadow(0 0 15px #f4c34d88) drop-shadow(0 8px 10px #0009)}
+.meta-type-icons{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:-3px;z-index:2}
+.meta-type-icon{width:48px;height:48px;display:grid;place-items:center;clip-path:polygon(50% 0,95% 25%,95% 75%,50% 100%,5% 75%,5% 25%);background:#252525}
+.meta-type-icon img{width:30px;height:30px;object-fit:contain}
+.meta-data-column{display:flex;flex-direction:column;gap:7px;min-width:0}
+.meta-moves{display:grid;grid-template-columns:1fr;gap:5px}
+.meta-move-chip{min-height:34px;border-radius:6px;display:flex;align-items:center;justify-content:center;padding:6px 10px;font-size:13px;font-weight:950;text-transform:uppercase;text-shadow:0 1px 2px #0005;box-shadow:inset 0 1px #ffffff22}
+.meta-ability-nature{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.meta-small-chip{min-height:40px;padding:5px 8px;background:#242424;border:1px solid #3c3c3c;border-radius:6px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;text-align:center}
+.meta-small-chip small,.meta-ev-strip small,.meta-item-strip small{font-size:9px;color:#a8a8a8;font-weight:850;letter-spacing:.05em}
+.meta-small-chip b{font-size:12px;text-transform:uppercase}
+.meta-ev-strip{display:flex;align-items:center;justify-content:center;gap:12px;min-height:34px;padding:5px 8px;background:#242424;border:1px solid #3c3c3c;border-radius:6px}
+.meta-ev-strip b{font-size:12px;font-weight:800;color:#d5d5d5}
+.meta-item-strip{display:flex;align-items:center;justify-content:center;gap:9px;padding:3px 8px;background:#202020;border:1px solid #393939;border-radius:6px}
+.meta-item-strip img{width:30px;height:30px;object-fit:contain;image-rendering:pixelated}
+.meta-item-strip span{display:flex;align-items:center;gap:8px}.meta-item-strip b{font-size:12px}
+.meta-base-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.meta-base-stats .mon-stat{padding:5px 7px;background:#202020;border:1px solid #383838;border-radius:5px;color:#ddd;font-size:10px}
+.meta-mega-band{display:flex;align-items:center;justify-content:center;min-height:40px;padding:8px 12px;background:#f2b900;color:#573300;font-size:17px;font-weight:1000;letter-spacing:.04em;text-transform:uppercase}
+.meta-mega-band[hidden]{display:none}
+@media(max-width:620px){.meta-card-main{grid-template-columns:minmax(110px,.72fr) minmax(0,1fr);gap:8px;padding:8px}.meta-hex-art{width:100%;max-width:170px}.meta-type-icon{width:37px;height:37px}.meta-type-icon img{width:24px;height:24px}.meta-move-chip{font-size:11px;min-height:31px}.meta-small-chip b,.meta-ev-strip b,.meta-item-strip b{font-size:10px}.meta-base-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:390px){.meta-card-main{grid-template-columns:1fr}.meta-hex-art{max-width:210px}.meta-type-icons{margin-bottom:5px}}
+
+/* Six complete Pokémon at once: native PokeZ theme with type-coloured move chips */
+.team-detail-fullscreen .team-overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}
+.team-detail-fullscreen .team-overview-card{min-width:0;overflow:hidden;border:1px solid var(--line,#34363d);border-radius:12px;background:var(--panel,#17191f);box-shadow:0 6px 20px #0004}
+.team-overview-main{display:grid;grid-template-columns:minmax(105px,.82fr) minmax(0,1.18fr);gap:10px;padding:10px;align-items:center}
+.team-overview-art{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.team-overview-art>img{width:100%;height:150px;object-fit:contain;filter:drop-shadow(0 7px 8px #0008)}
+.team-overview-types{display:flex;gap:5px;align-items:center;justify-content:center;flex-wrap:wrap}
+.team-overview-types span{width:34px;height:34px;display:grid;place-items:center;clip-path:polygon(50% 0,95% 25%,95% 75%,50% 100%,5% 75%,5% 25%);background:#262a30}
+.team-overview-types img{width:22px;height:22px;object-fit:contain}
+.team-overview-info{min-width:0;display:flex;flex-direction:column;gap:6px}
+.team-overview-moves{display:grid;grid-template-columns:1fr;gap:5px}
+.team-overview-move{display:flex;align-items:center;justify-content:center;min-height:32px;padding:5px 7px;border-radius:6px;background:var(--move-color);color:#fff;font-size:clamp(10px,.8vw,13px);font-weight:950;text-align:center;text-transform:uppercase;text-shadow:0 1px 2px #0006;box-shadow:inset 0 1px #ffffff30}
+.team-overview-meta{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.team-overview-meta span,.team-overview-ev{display:flex;align-items:center;justify-content:center;min-height:30px;padding:5px 6px;background:#24262b;border:1px solid #3a3d44;border-radius:5px;color:#c5c8ce;font-size:10px;font-weight:800;text-align:center;text-transform:uppercase;overflow-wrap:anywhere}
+.team-overview-ev{font-size:10px}
+.team-overview-item{display:flex;align-items:center;justify-content:center;gap:7px;min-height:32px;padding:3px 6px;background:#202226;border:1px solid #393c43;border-radius:5px;color:#ddd;font-size:11px;font-weight:750;text-align:center}
+.team-overview-item img{width:28px;height:28px;object-fit:contain;image-rendering:pixelated}
+.team-overview-name{display:flex;align-items:center;justify-content:center;gap:9px;min-height:38px;padding:7px 10px;background:var(--panel2,#20242b);border-top:1px solid var(--line);font-size:14px;font-weight:950;letter-spacing:.04em;text-transform:uppercase;text-align:center}
+.team-overview-card.has-mega .team-overview-name{background:#efb500;color:#553500;border-color:#efb500}
+.team-overview-name b{padding:3px 7px;border-radius:4px;background:#63459a;color:white;font-size:9px}
+@media(max-width:1050px){.team-detail-fullscreen .team-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.team-detail-fullscreen .team-overview-grid{grid-template-columns:1fr}.team-overview-main{grid-template-columns:minmax(110px,.75fr) minmax(0,1.25fr)}.team-overview-art>img{height:145px}}
+
+/* PIKATOM Battle Analyzer · visual matchup layer */
+#panelAnalyzer .app,#panelAnalyzer .panel{max-width:none}
+#panelAnalyzer .matchup-sides{align-items:stretch}
+#panelAnalyzer .matchup-side{min-width:0}
+#panelAnalyzer .slot{position:relative;min-width:0;display:flex;flex-direction:column;gap:7px;padding:8px;min-height:112px}
+#panelAnalyzer .slot small{font-size:9px;letter-spacing:.1em}
+#panelAnalyzer .slot select{width:100%;min-width:0}
+#panelAnalyzer .slot-visual{display:flex;align-items:center;justify-content:center;min-height:54px}
+#panelAnalyzer .slot-visual img{width:72px;height:68px;object-fit:contain;image-rendering:auto;filter:drop-shadow(0 5px 5px #0009)}
+#panelAnalyzer .slot-visual .sprite-placeholder{font-size:26px;opacity:.35}
+#panelAnalyzer .side-heading{margin-bottom:10px}
+#panelAnalyzer .side-heading strong{font-size:17px;letter-spacing:.02em}
+#panelAnalyzer .own-side .slot{background:linear-gradient(155deg,#13271a,#101a14);border-color:#4c8b32}
+#panelAnalyzer .rival-side .slot{background:linear-gradient(155deg,#21182b,#17131e);border-color:#694b82}
+#panelAnalyzer .own-side .slot:focus-within{outline:1px solid #baff36}
+#panelAnalyzer .rival-side .slot:focus-within{outline:1px solid #c78cff}
+#panelAnalyzer #report{overflow:hidden}
+#panelAnalyzer .battle-rosters{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);align-items:center;gap:12px;padding:14px;border:1px solid #3b493b;border-radius:16px;background:linear-gradient(110deg,#102317,#101214 48%,#21172b);margin:0 0 16px}
+#panelAnalyzer .roster-side{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;min-width:0}
+#panelAnalyzer .roster-pokemon{min-width:0;text-align:center;padding:8px 4px;border-radius:11px;background:#101914;border:1px solid #477b32}
+#panelAnalyzer .roster-pokemon.rival{background:#1b1522;border-color:#694b82}
+#panelAnalyzer .roster-pokemon img{width:min(100%,76px);height:68px;object-fit:contain;filter:drop-shadow(0 4px 4px #0009)}
+#panelAnalyzer .roster-pokemon b{display:block;font-size:11px;overflow-wrap:anywhere}
+#panelAnalyzer .roster-pokemon small{display:block;color:#aeb8ac;font-size:9px;line-height:1.3}
+#panelAnalyzer .versus-mark{font-size:26px;font-weight:1000;text-align:center;color:#baff36;text-shadow:0 0 18px #9dff2d88}
+#panelAnalyzer .threat{padding:15px;background:linear-gradient(145deg,#17221a,#14191a)}
+#panelAnalyzer .threat-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#panelAnalyzer .threat-identity{display:flex;align-items:center;gap:12px;min-width:0}
+#panelAnalyzer .threat-identity img{width:78px;height:72px;object-fit:contain;filter:drop-shadow(0 4px 5px #0009);flex:none}
+#panelAnalyzer .threat-identity h3{font-size:17px}
+#panelAnalyzer .type-badges{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px}
+#panelAnalyzer .type-badge{font-size:9px;padding:3px 7px;border-radius:20px;background:#29352b;border:1px solid #53634f;color:#e3efdc}
+#panelAnalyzer .rival-matrix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:12px}
+#panelAnalyzer .matrix-cell{min-width:0;padding:8px;border:1px solid #38483a;border-radius:9px;background:#202a22;display:grid;grid-template-columns:32px minmax(0,1fr) auto;align-items:center;gap:6px}
+#panelAnalyzer .matrix-cell img{width:32px;height:32px;object-fit:contain}
+#panelAnalyzer .matrix-cell b{font-size:10px;overflow-wrap:anywhere}
+#panelAnalyzer .matrix-cell small{display:block;color:#aeb9ad;font-size:9px}
+#panelAnalyzer .effect{font-weight:900;font-size:12px;white-space:nowrap;padding:4px 6px;border-radius:7px;background:#27352a;color:#c5ff77}
+#panelAnalyzer .effect.bad{background:#43232b;color:#ff9baa}
+#panelAnalyzer .effect.immune{background:#263044;color:#9ac8ff}
+#panelAnalyzer .warning{font-size:12px}
+#panelAnalyzer .set-card{min-width:0}
+@media(max-width:1050px){
+ #panelAnalyzer .battle-rosters{grid-template-columns:1fr}
+ #panelAnalyzer .versus-mark{font-size:20px}
+ #panelAnalyzer .roster-side{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:700px){
+ #panelAnalyzer .slots{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #panelAnalyzer .rival-matrix{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #panelAnalyzer .roster-pokemon img{height:56px}
+ #panelAnalyzer .threat-top{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:420px){
+ #panelAnalyzer .rival-matrix{grid-template-columns:1fr}
+}
+
+
+/* v53 — Meta Teams limpio + selección de equipos propios y paneles visuales */
+.own-team-loader{display:grid;grid-template-columns:minmax(180px,1fr);gap:6px;margin:12px 0 0;padding:11px 12px;border:1px solid rgba(183,255,52,.28);border-radius:12px;background:linear-gradient(120deg,rgba(183,255,52,.075),rgba(183,255,52,.018))}
+.own-team-loader label{font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#baff36}
+.own-team-loader select{width:100%;min-height:42px;border:1px solid rgba(183,255,52,.35);border-radius:8px;background:#101512;color:#f5f7f3;padding:8px 12px;font-weight:700}
+.own-team-loader span{font-size:11px;color:var(--muted,#a9b0aa)}
+#panelAnalyzer .warning-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#panelAnalyzer .warning.visual-warning{display:flex;align-items:center;gap:12px;min-height:78px;padding:12px 15px;border-radius:13px;border:1px solid rgba(255,190,75,.28);background:linear-gradient(110deg,rgba(255,184,55,.10),rgba(22,27,24,.92));color:#f3e7c7}
+#panelAnalyzer .warning.visual-warning.success{border-color:rgba(183,255,52,.28);background:linear-gradient(110deg,rgba(183,255,52,.09),rgba(22,27,24,.92))}
+.visual-warning .warning-icon{display:grid;place-items:center;flex:0 0 30px;height:30px;border-radius:9px;background:rgba(255,190,75,.16);font-size:18px;font-weight:1000;color:#ffd36b}
+.visual-warning.success .warning-icon{background:rgba(183,255,52,.16);color:#baff36}
+.visual-warning img{width:54px;height:54px;object-fit:contain;filter:drop-shadow(0 3px 6px #0008)}
+.visual-warning>div{display:grid;gap:4px;min-width:0}
+.visual-warning>div b{font-size:12px;color:#fff}
+.visual-warning>div span{font-size:12px;line-height:1.45;color:#d0d5ce}
+#panelAnalyzer .set-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:12px}
+#panelAnalyzer .visual-set-card{padding:0;overflow:hidden;border:1px solid rgba(190,198,193,.18);border-radius:13px;background:linear-gradient(145deg,#1a1e1c,#111412);box-shadow:0 8px 22px #0003}
+.visual-set-head{display:flex;align-items:center;gap:12px;padding:12px 13px;background:linear-gradient(100deg,rgba(183,255,52,.10),transparent);border-bottom:1px solid rgba(255,255,255,.07)}
+.visual-set-head img{width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 4px 7px #0008)}
+.visual-set-head>div{display:grid;gap:5px;min-width:0;flex:1}
+.visual-set-head strong{font-size:14px;color:#fff}
+.visual-set-head small{font-size:10px;color:#aab2ab}
+.visual-set-head .set-index{font-size:12px;font-weight:900;color:#baff36;letter-spacing:.1em}
+.visual-set-details{display:grid;gap:0;padding:4px 13px 10px}
+.visual-set-details .set-stat,.visual-set-details .set-moves{display:grid;grid-template-columns: minmax(82px,.42fr) minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.055);font-size:11px;line-height:1.45}
+.visual-set-details b{color:#baff36;font-size:10px;text-transform:uppercase;letter-spacing:.04em}
+.visual-set-details span{color:#e0e5df;overflow-wrap:anywhere}
+.visual-set-details .set-empty{padding:12px 0;color:#aab2ab;font-size:12px}
+#panelMeta .prepare-matchup,#panelMeta [data-prepare-matchup],#panelMeta .prepare-match-card{display:none!important}
+@media(max-width:760px){#panelAnalyzer .warning-list{grid-template-columns:1fr}.visual-set-head img{width:54px;height:54px}}
+
+
+/* v54: visual polish for opponent loading, alerts and standard sets */
+#panelMeta .prepare-matchup,#panelMeta [data-prepare-matchup],#panelMeta .prepare-match-card,
+#panelMeta .analyzer-cta,#panelMeta .matchup-launcher{display:none!important}
+#panelAnalyzer .slot-visual{min-height:82px;padding:4px 0}
+#panelAnalyzer .slot-visual img{width:76px;height:76px;object-fit:contain;image-rendering:auto;filter:drop-shadow(0 5px 8px rgba(0,0,0,.42))}
+#panelAnalyzer .slot{min-height:145px;border-radius:13px;background:linear-gradient(155deg,rgba(31,48,36,.94),rgba(17,24,20,.98))}
+#panelAnalyzer .rival-side .slot{background:linear-gradient(155deg,rgba(47,31,55,.94),rgba(22,18,29,.98))}
+#panelAnalyzer .slot select{font-size:12px;padding:9px 26px 9px 9px}
+#panelAnalyzer .battle-rosters{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);align-items:center;gap:12px;margin:0 0 20px;padding:14px;border:1px solid #414a3d;border-radius:18px;background:linear-gradient(110deg,rgba(40,255,90,.075),rgba(170,90,255,.075))}
+#panelAnalyzer .roster-side{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#panelAnalyzer .roster-pokemon{min-width:0;min-height:138px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:10px 6px;border:1px solid rgba(187,255,50,.48);border-radius:13px;background:rgba(9,24,14,.78);text-align:center}
+#panelAnalyzer .roster-pokemon.rival{border-color:rgba(199,133,255,.55);background:rgba(29,17,36,.82)}
+#panelAnalyzer .roster-pokemon img{width:88px;height:88px;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(0,0,0,.45))}
+#panelAnalyzer .roster-pokemon b{font-size:13px;line-height:1.2}
+#panelAnalyzer .roster-pokemon small{color:#b9c0b7;font-size:10px}
+#panelAnalyzer .versus-mark{display:grid;place-items:center;width:58px;height:58px;margin:auto;border:2px solid var(--green);border-radius:18px;transform:rotate(45deg);color:var(--green);font-weight:1000;font-size:19px;text-shadow:0 0 12px rgba(187,255,50,.5)}
+#panelAnalyzer .versus-mark::first-letter{transform:rotate(-45deg)}
+#panelAnalyzer .threat{padding:16px;border-radius:16px;background:linear-gradient(150deg,#17221a,#111713);border:1px solid #3b4a3c}
+#panelAnalyzer .threat-top{align-items:center}
+#panelAnalyzer .threat-identity img{width:78px;height:78px;object-fit:contain}
+#panelAnalyzer .rival-matrix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+#panelAnalyzer .matrix-cell{min-width:0;display:grid;grid-template-columns:48px minmax(0,1fr) auto;align-items:center;gap:7px;padding:8px;border-radius:11px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08)}
+#panelAnalyzer .matrix-cell img{width:46px;height:46px;object-fit:contain}
+#panelAnalyzer .matrix-cell b{font-size:12px}
+#panelAnalyzer .matrix-cell small{display:block;color:#aeb8ac;font-size:10px}
+#panelAnalyzer .effect{font-size:10px;font-weight:900}
+#panelAnalyzer .warning-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#panelAnalyzer .visual-warning{display:grid;grid-template-columns:68px minmax(0,1fr) auto;align-items:center;gap:12px;min-height:94px;padding:12px 14px;border-radius:14px;background:linear-gradient(110deg,rgba(255,190,50,.12),rgba(24,28,24,.96));border:1px solid rgba(255,190,70,.36)}
+#panelAnalyzer .visual-warning.success{background:linear-gradient(110deg,rgba(90,255,120,.1),rgba(24,28,24,.96));border-color:rgba(120,255,140,.3)}
+#panelAnalyzer .warning-art{display:grid;place-items:center;width:64px;height:64px;border-radius:12px;background:rgba(0,0,0,.22)}
+#panelAnalyzer .warning-art img{width:62px;height:62px;object-fit:contain}
+#panelAnalyzer .warning-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+#panelAnalyzer .warning-copy b{font-size:13px;color:#f4f4ed}
+#panelAnalyzer .warning-copy span{font-size:11px;color:#c5c9bf;line-height:1.35}
+#panelAnalyzer .warning-copy small{font-size:10px;color:#b9c8b3}
+#panelAnalyzer .warning-copy em{font-style:normal;margin-right:4px}
+#panelAnalyzer .warning-state{font-size:9px;font-weight:950;letter-spacing:.08em;color:#ffe08b;border:1px solid rgba(255,220,120,.35);padding:5px 7px;border-radius:20px;white-space:nowrap}
+#panelAnalyzer .set-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#panelAnalyzer .set-card.visual-set-card{overflow:hidden;padding:0;border-radius:15px;background:linear-gradient(155deg,#1d2220,#141719);border:1px solid #3a443b;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+#panelAnalyzer .visual-set-head{display:grid;grid-template-columns:90px minmax(0,1fr) 30px;align-items:center;gap:10px;padding:12px;background:linear-gradient(100deg,rgba(187,255,50,.1),rgba(255,255,255,.015));border-bottom:1px solid #354137}
+#panelAnalyzer .visual-set-head img{width:86px;height:86px;object-fit:contain;filter:drop-shadow(0 5px 8px rgba(0,0,0,.4))}
+#panelAnalyzer .visual-set-head strong{font-size:15px}
+#panelAnalyzer .visual-set-head small{display:block;color:#aeb8ad;font-size:10px;margin-top:3px}
+#panelAnalyzer .set-index{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#baff32;color:#10140e;font-size:10px;font-weight:950}
+#panelAnalyzer .visual-set-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:12px}
+#panelAnalyzer .set-stat{display:flex;flex-direction:column;gap:3px;padding:8px;border-radius:9px;background:rgba(255,255,255,.045);min-width:0}
+#panelAnalyzer .set-stat b,.set-moves b{color:#baff32;font-size:10px;text-transform:uppercase;letter-spacing:.05em}
+#panelAnalyzer .set-stat span,.set-moves span{font-size:11px;line-height:1.35;overflow-wrap:anywhere}
+#panelAnalyzer .set-moves{grid-column:1/-1;display:flex;flex-direction:column;gap:4px;padding:9px;border-radius:9px;background:rgba(255,255,255,.045)}
+#panelAnalyzer .set-empty{grid-column:1/-1;padding:12px;color:#aeb8ad}
+@media(max-width:900px){#panelAnalyzer .set-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){#panelAnalyzer .battle-rosters{grid-template-columns:1fr;gap:8px}#panelAnalyzer .versus-mark{width:44px;height:44px;font-size:15px}#panelAnalyzer .roster-side{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}#panelAnalyzer .roster-pokemon{min-height:110px;padding:6px 3px}#panelAnalyzer .roster-pokemon img{width:66px;height:66px}#panelAnalyzer .warning-list,#panelAnalyzer .set-grid{grid-template-columns:1fr}#panelAnalyzer .rival-matrix{grid-template-columns:1fr}}
+
+
+/* v56: tab isolation is explicit; matchup preparation belongs ONLY to Battle Analyzer */
+#panelMeta[hidden],#panelAnalyzer[hidden]{display:none!important}
+#panelMeta:not([hidden]){display:block!important}
+#panelAnalyzer:not([hidden]){display:block!important}
+#panelMeta .matchup-sides,#panelMeta .own-team-loader,#panelMeta #ownSlots,#panelMeta #opponentSlots,
+#panelMeta #analyzeBtn,#panelMeta #clearBtn,#panelMeta #report,#panelMeta .meta-controls{display:none!important}
+#panelAnalyzer .slot-visual{display:flex;align-items:center;justify-content:center;min-height:84px;overflow:hidden}
+#panelAnalyzer .slot-visual img{display:block!important;width:76px;height:76px;max-width:100%;object-fit:contain;opacity:1;visibility:visible}
+#panelAnalyzer .slot-visual img.sprite-missing{display:none!important}
+
+</style><style>.app-language-control{display:flex;align-items:center;gap:7px;color:var(--muted,#b3ada4);font:700 13px/1.2 Inter,system-ui,sans-serif}.app-language-control label{white-space:nowrap}.app-language-control select{width:auto;min-width:104px;background:#141518;color:var(--text,#f9f7f3);border:1px solid var(--line,#32343a);border-radius:9px;padding:7px 9px;font:inherit}.menu-language-control{padding:9px 10px;border-top:1px solid #3b3d44;margin-top:4px}.home-language-control{padding:7px 9px;border:1px solid var(--line,#32343a);border-radius:10px;background:#17181c}.menu-drawer .app-language-control{display:flex!important}.floating-language-control{position:fixed;right:14px;top:14px;z-index:5000;padding:8px 10px;border-radius:10px;background:#17181c;border:1px solid #3b3d44}</style><style id="app-mobile-responsive">
+/* Responsive móvil/tablet: navegación táctil, columnas fluidas y sin desbordamiento horizontal. */
+*,*::before,*::after{box-sizing:border-box}
+html{width:100%;max-width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{width:100%;max-width:100%;overflow-x:hidden}
+img,svg,canvas,video{max-width:100%;height:auto}
+input,select,textarea,button{max-width:100%;font-size:17.5px}
+button,a,[role="button"]{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+@media(max-width:900px){
+  body{overflow-y:auto!important}
+  .app{width:100%!important;max-width:100%!important;height:auto!important;min-height:100vh!important;min-height:100dvh!important;overflow:visible!important;padding-left:clamp(10px,3vw,18px)!important;padding-right:clamp(10px,3vw,18px)!important}
+  .layout,.builder-layout,.builder-workspace,.dashboard-grid,.tool-grid,.content-grid{grid-template-columns:minmax(0,1fr)!important;min-width:0!important;height:auto!important;min-height:0!important;overflow:visible!important}
+  .panel,.card,.section,.config-panel,.stats-panel,.roster-panel{min-width:0!important;max-width:100%!important;height:auto!important;max-height:none!important;overflow:visible!important}
+  .top{min-width:0!important;flex-wrap:wrap!important;gap:10px!important}
+  .top-actions{flex-wrap:wrap!important;max-width:100%}
+  .top-actions button{flex:1 1 auto}
+  .builder-workspace{display:grid!important;grid-template-columns:minmax(0,1fr)!important}
+  .roster-panel{display:block!important}
+  #roster{overflow:visible!important}
+  #roster .cards,.cards{grid-template-columns:repeat(3,minmax(0,1fr))!important;height:auto!important}
+  #roster .mon-card,.mon-card{height:auto!important;min-height:110px!important}
+  .team-meta-row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .team-meta-actions{grid-column:1/-1!important;flex-wrap:wrap!important}
+  .config-panel .moves{grid-template-columns:minmax(0,1fr)!important}
+  .stat-preview-layout,.detail-grid,.analysis-grid,.two-column{grid-template-columns:minmax(0,1fr)!important}
+  .stat-radar{max-width:340px!important;margin:auto!important}
+  .table-wrap,.table-scroll,.results-table,.data-table-wrap{max-width:100%;overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+  table{min-width:560px}
+  .menu-drawer{position:absolute!important;max-width:calc(100vw - 24px)!important}
+  .nav,.champions-app-nav,.tabs{max-width:100%;overflow-x:auto!important;flex-wrap:nowrap!important;-webkit-overflow-scrolling:touch}
+  .nav a,.champions-app-nav a,.tabs button{flex:0 0 auto}
+}
+@media(max-width:600px){
+  .app{padding:10px 10px 24px!important;gap:10px!important}
+  .top{display:flex!important;align-items:center!important;justify-content:space-between!important}
+  .brand{min-width:0!important;flex:1 1 190px}
+  .brand .title,.top .title{font-size:clamp(20px,6vw,27px)!important;overflow-wrap:anywhere}
+  .top .sub{font-size:12px!important}
+  .logo{width:40px!important;height:40px!important;flex-basis:40px!important}
+  .top-actions{width:100%!important;display:flex!important;gap:7px!important}
+  .top-actions button{min-height:42px!important;padding:9px 10px!important}
+  .panel{padding:12px!important;border-radius:15px!important}
+  .panel-head{flex-wrap:wrap!important;align-items:flex-start!important}
+  .panel h2{font-size:17.5px!important}
+  input,select,textarea{min-height:42px!important;padding:9px 10px!important}
+  button{min-height:42px!important;padding:9px 12px!important}
+  .cards,#roster .cards{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  .mon-card,#roster .mon-card{min-height:104px!important;padding:8px!important}
+  .mon-card img,#roster .mon-card img{height:74px!important;max-height:74px!important}
+  .team-meta-row{grid-template-columns:minmax(0,1fr)!important}
+  .team-meta-actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .team-meta-actions button{width:100%!important;white-space:normal!important}
+  .config-panel .move-field{grid-template-columns:22px 50px minmax(0,1fr) 46px 24px!important;gap:4px!important}
+  .config-panel .move-field input{min-width:0!important;font-size:17.5px!important}
+  .move-results,.ability-results,.results{max-width:calc(100vw - 48px)!important;max-height:40vh!important;overflow-y:auto!important}
+  .stat-preview-row{grid-template-columns:65px minmax(40px,1fr) 38px!important}
+  .analysis-summary{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .analysis-table,.data-table{font-size:13px!important}
+  .footer-actions{flex-wrap:wrap!important}
+  .footer-actions button{flex:1 1 130px}
+}
+@media(max-width:380px){
+  .app{padding-left:8px!important;padding-right:8px!important}
+  .panel{padding:10px!important}
+  .cards,#roster .cards{gap:6px!important}
+  .mon-card .mon-name{font-size:12px!important}
+  .config-panel .move-field{grid-template-columns:20px minmax(0,1fr) 42px 22px!important}
+  .config-panel .move-number{display:none!important}
+  .config-panel .move-category{font-size:10px!important}
+  .analysis-summary{grid-template-columns:1fr 1fr!important}
+}
+</style><script>try{if(sessionStorage.getItem('pkt-fx')==='1'){document.documentElement.classList.add('pkt-enter');setTimeout(()=>document.documentElement.classList.remove('pkt-enter'),1500)}}catch(e){}</script><link rel="icon" type="image/svg+xml" href="img/icon.svg"><link rel="alternate icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/cx-theme.css">
+
+<style id="pikatom-battle-analyzer-v50">
+/* v50 — refinamiento visual del Battle Analyzer; no altera la lógica */
+#panelAnalyzer{gap:20px;max-width:1180px;margin:0 auto}
+#panelAnalyzer>.panel{
+  padding:clamp(16px,2.4vw,26px);
+  border:1px solid #303a32;border-radius:20px;
+  background:linear-gradient(155deg,rgba(27,33,28,.98),rgba(15,19,17,.98));
+  box-shadow:0 18px 46px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.025)
+}
+#panelAnalyzer .head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 16px}
+#panelAnalyzer .head h2{margin:0;font-size:clamp(17px,2vw,21px);line-height:1.25;letter-spacing:-.025em}
+#panelAnalyzer .tag{display:inline-flex;align-items:center;min-height:26px;padding:5px 10px;border:1px solid #465044;border-radius:999px;background:#202820;color:#c5d5c1;font-size:10px;font-weight:850;letter-spacing:.09em}
+#panelAnalyzer .matchup-sides{gap:16px}
+#panelAnalyzer .matchup-side{padding:16px;border-radius:16px;background:linear-gradient(160deg,#151d17,#111612);border:1px solid #354337;box-shadow:inset 0 1px rgba(255,255,255,.025)}
+#panelAnalyzer .own-side{border-top:3px solid #b7f34b;box-shadow:inset 0 1px rgba(255,255,255,.025),0 8px 24px #a8ed3609}
+#panelAnalyzer .rival-side{background:linear-gradient(160deg,#1c1725,#14121a);border:1px solid #443751;border-top:3px solid #a987dc;box-shadow:inset 0 1px rgba(255,255,255,.025),0 8px 24px #9870cf0b}
+#panelAnalyzer .side-heading{align-items:center;margin-bottom:14px}
+#panelAnalyzer .side-heading strong{font-size:14px;letter-spacing:.075em}
+#panelAnalyzer .side-heading span{font-size:11px;line-height:1.4;text-align:right}
+#panelAnalyzer .own-side .side-heading span{color:#a7bc9d}
+#panelAnalyzer .rival-side .side-heading span{color:#b9a7ce}
+#panelAnalyzer .slots{gap:9px}
+#panelAnalyzer .slot{padding:9px;border-radius:11px;background:#1a241c;border-color:#354538;transition:border-color .18s,background .18s}
+#panelAnalyzer .rival-side .slot{background:#211b2b;border-color:#473955}
+#panelAnalyzer .slot:focus-within{border-color:#b7f34b;box-shadow:0 0 0 2px #b7f34b20}
+#panelAnalyzer .rival-side .slot:focus-within{border-color:#b596e5;box-shadow:0 0 0 2px #b596e520}
+#panelAnalyzer .slot small{font-size:9px;letter-spacing:.11em;margin-bottom:7px}
+#panelAnalyzer .slot select{min-height:39px;padding:8px 25px 8px 9px;border-radius:8px;background:#0e140f;border-color:#405142;font-size:12px;font-weight:650}
+#panelAnalyzer .rival-side .slot select{background:#15101d;border-color:#57466a}
+#panelAnalyzer .meta-controls{display:grid;grid-template-columns:minmax(180px,.8fr) minmax(0,1.8fr);align-items:stretch;gap:12px;margin-top:18px!important}
+#panelAnalyzer .meta-controls .field{min-width:0;padding:12px 14px;border:1px solid #343d35;border-radius:12px;background:#151b16}
+#panelAnalyzer .meta-controls .field>label{display:block;margin-bottom:7px;color:#c6d0c3;font-size:10px;font-weight:900;letter-spacing:.09em;text-transform:uppercase}
+#panelAnalyzer .meta-controls select{width:100%;min-height:39px;border:1px solid #465345;border-radius:8px;background:#0e130f;color:#f2f5ef;padding:8px 10px}
+#panelAnalyzer #metaStatus{font-size:12px;line-height:1.55}
+#panelAnalyzer .actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:15px}
+#panelAnalyzer .actions button{min-height:42px;padding:10px 16px;border:1px solid #465044;border-radius:10px;background:#202720;color:#e8eee5;font-weight:800;transition:transform .16s,border-color .16s,filter .16s}
+#panelAnalyzer .actions button:hover{transform:translateY(-1px);border-color:#82917e;filter:brightness(1.08)}
+#panelAnalyzer #analyzeBtn{min-width:205px;min-height:46px;background:linear-gradient(120deg,#c5ff57,#a8e936);color:#11170b;border:0;box-shadow:0 7px 20px #a9ef3522;font-size:13px}
+#panelAnalyzer #clearBtn{background:#211d27;border-color:#51445f;color:#d9c9e9}
+#panelAnalyzer #status{flex:1 1 240px;font-size:11px;line-height:1.45}
+#panelAnalyzer .notice{margin-top:14px;padding:11px 13px;border:1px solid #39483a;border-radius:10px;background:#172019;color:#b8c5b5;font-size:11px;line-height:1.55}
+#panelAnalyzer #report{border-top:3px solid #b7f34b}
+#panelAnalyzer #report>.head:not(:first-child){margin-top:24px!important;padding-top:18px;border-top:1px solid #303a32}
+#panelAnalyzer #summary{gap:12px}
+#panelAnalyzer .summary .stat{min-height:112px;justify-content:center;padding:16px;border:1px solid #39463a;border-radius:14px;background:linear-gradient(145deg,#202a21,#171e18)}
+#panelAnalyzer .summary .stat b{font-size:clamp(24px,3vw,32px);line-height:1.1}
+#panelAnalyzer .summary .stat span{font-size:11px;line-height:1.45}
+#panelAnalyzer .summary .stat.verdict{border-color:#637b3e;background:linear-gradient(145deg,#26331d,#1b2418)}
+#panelAnalyzer .results{gap:12px}
+#panelAnalyzer .threat{padding:15px;border:1px solid #3b473d;border-radius:14px;background:linear-gradient(150deg,#1b241d,#151b17)}
+#panelAnalyzer .threat h3{font-size:15px;line-height:1.35}
+#panelAnalyzer .answers{gap:8px}
+#panelAnalyzer .answer{padding:10px 12px;border:1px solid #303d32;border-radius:10px;background:#202a22;font-size:12px;line-height:1.5}
+#panelAnalyzer .answer small{font-size:11px;line-height:1.5}
+#panelAnalyzer .warning{padding:12px 14px;border-radius:11px;font-size:12px;line-height:1.55}
+#panelAnalyzer .set-grid{gap:12px}
+@media(max-width:760px){
+ #panelAnalyzer{gap:14px}
+ #panelAnalyzer>.panel{padding:15px;border-radius:15px}
+ #panelAnalyzer .matchup-sides{grid-template-columns:1fr;gap:12px}
+ #panelAnalyzer .matchup-side{padding:13px}
+ #panelAnalyzer .slots{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ #panelAnalyzer .meta-controls{grid-template-columns:1fr}
+ #panelAnalyzer #summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #panelAnalyzer .results{grid-template-columns:1fr}
+ #panelAnalyzer #analyzeBtn{flex:1 1 100%;width:100%}
+ #panelAnalyzer #status{flex-basis:100%}
+}
+@media(max-width:390px){
+ #panelAnalyzer .slots{grid-template-columns:1fr 1fr}
+ #panelAnalyzer .side-heading{align-items:flex-start;flex-direction:column;gap:4px}
+ #panelAnalyzer .side-heading span{text-align:left}
+ #panelAnalyzer #summary{grid-template-columns:1fr}
+}
+</style>
+
+
+<style id="pikatom-full-width-layout">
+/* Battle Analyzer: use the available desktop viewport instead of a narrow centered column */
+html,body{width:100%;max-width:none;margin:0}
+main.app,.app{
+  width:100%!important;
+  max-width:none!important;
+  margin-left:0!important;
+  margin-right:0!important;
+  padding-left:clamp(14px,2.4vw,36px)!important;
+  padding-right:clamp(14px,2.4vw,36px)!important;
+}
+.app > *{min-width:0}
+.panel,.section,.analyzer-section{max-width:none}
+@media(min-width:901px){
+  .teams{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .summary{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .threat-grid,.threats-grid,.opponent-threats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:900px){
+  main.app,.app{padding-left:12px!important;padding-right:12px!important}
+}
+@media(max-width:560px){
+  main.app,.app{padding-left:8px!important;padding-right:8px!important}
+}
+</style>
+</head><body><main class="app"><header class="top"><div class="brand"><div class="logo">⚔</div><div><div class="eyebrow">PIKATOM · PREPARACIÓN</div><h1 class="title">Preparación competitiva</h1><div class="muted">Consulta equipos del meta y prepara enfrentamientos.</div></div></div><nav class="nav"><a href="index.html">Team Builder</a><a href="calculadora.html">Calculadora</a></nav></header>
+
+<style>
+.tabs{display:flex;gap:8px;margin:16px 0 12px;flex-wrap:wrap}.tab-btn{flex:1;min-width:180px;padding:13px;border-radius:12px;background:#181a1d;border:1px solid var(--line);color:var(--muted);font-weight:850}.tab-btn[aria-selected="true"]{background:linear-gradient(120deg,#bbff32,#70e7ff);color:#111215;border-color:transparent}.tab-panel[hidden]{display:none}.catalog-frame{width:100%;height:1000px;border:0;background:#fff;display:block}.catalog-fallback{margin-top:12px}
+
+/* v33 — Ficha completa del Analizador: insignias de tipo y mega discretas */
+.team-detail-fullscreen .team-overview-types{display:flex;gap:7px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:3px}
+.team-detail-fullscreen .team-overview-types .type-chip{
+ display:inline-flex;align-items:center;justify-content:center;gap:6px;
+ min-height:27px;padding:5px 10px;border-radius:8px;
+ color:#fff;font-size:10px;font-weight:900;letter-spacing:.035em;
+ text-transform:uppercase;white-space:nowrap;
+ border:1px solid color-mix(in srgb,var(--type-color) 75%,white 8%);
+ background:linear-gradient(135deg,color-mix(in srgb,var(--type-color) 92%,white 8%),color-mix(in srgb,var(--type-color) 78%,#111 22%));
+ box-shadow:inset 0 1px 0 #ffffff25,0 2px 6px #0003;text-shadow:0 1px 2px #0007
+}
+.team-detail-fullscreen .team-overview-types .type-chip .type-symbol{font-size:13px;line-height:1}
+.team-detail-fullscreen .team-overview-card.has-mega .team-overview-name{
+ background:#20242b!important;color:#e8eaf0!important;border-color:#444957!important
+}
+.team-detail-fullscreen .team-overview-name b{
+ padding:4px 8px!important;border-radius:6px!important;
+ background:#39304f!important;color:#d9c6ff!important;
+ border:1px solid #66558b!important;font-size:9px!important;letter-spacing:.08em!important
+}
+.team-detail-fullscreen .team-overview-card.has-mega{
+ border-color:#4b4260!important;
+ box-shadow:0 6px 20px #0004, inset 0 0 0 1px #8b70b51c!important
+}
+
+
+/* v34 — Fichas de equipo estilo competitivo: hexágonos, tipos y movimientos */
+.team-detail-fullscreen .team-overview-grid{
+ display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ gap:14px!important;margin:14px 0!important
+}
+.team-detail-fullscreen .team-overview-card{
+ position:relative!important;overflow:hidden!important;min-width:0!important;
+ border:1px solid #34383f!important;border-radius:13px!important;
+ background:#17191d!important;box-shadow:0 7px 22px #0005!important;
+}
+.team-detail-fullscreen .team-overview-main{
+ display:grid!important;grid-template-columns:minmax(145px,.9fr) minmax(0,1.1fr)!important;
+ gap:12px!important;padding:12px!important;align-items:center!important
+}
+.team-detail-fullscreen .team-overview-art{
+ position:relative!important;min-width:0!important;min-height:220px!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ padding:8px 6px 22px!important
+}
+.team-detail-fullscreen .team-overview-art:before{
+ content:""!important;position:absolute!important;inset:2px 3px 23px!important;
+ background:linear-gradient(145deg,#22262d,#0d0f12)!important;
+ border:2px solid #343a43!important;
+ clip-path:polygon(50% 0,96% 25%,96% 75%,50% 100%,4% 75%,4% 25%)!important;
+ filter:drop-shadow(0 5px 10px #0008)!important
+}
+.team-detail-fullscreen .team-overview-art>img{
+ position:relative!important;z-index:1!important;width:100%!important;height:185px!important;
+ object-fit:contain!important;filter:drop-shadow(0 8px 8px #000a)!important
+}
+.team-detail-fullscreen .team-overview-types{
+ position:absolute!important;z-index:3!important;bottom:0!important;left:0!important;right:0!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ gap:7px!important;flex-wrap:wrap!important
+}
+.team-detail-fullscreen .team-overview-types .type-chip{
+ width:43px!important;height:43px!important;min-height:43px!important;padding:0!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ border:2px solid #15171a!important;border-radius:0!important;
+ clip-path:polygon(50% 0,95% 25%,95% 75%,50% 100%,5% 75%,5% 25%)!important;
+ background:linear-gradient(145deg,color-mix(in srgb,var(--type-color) 92%,white 8%),color-mix(in srgb,var(--type-color) 78%,#090a0c 22%))!important;
+ color:white!important;box-shadow:0 3px 7px #0009!important;text-shadow:0 1px 3px #0009!important
+}
+.team-detail-fullscreen .team-overview-types .type-chip .type-symbol{
+ display:block!important;font-size:19px!important;line-height:1!important
+}
+.team-detail-fullscreen .team-overview-types .type-chip>span:last-child{display:none!important}
+.team-detail-fullscreen .team-overview-info{
+ display:flex!important;flex-direction:column!important;gap:6px!important;min-width:0!important
+}
+.team-detail-fullscreen .team-overview-moves{
+ display:grid!important;grid-template-columns:1fr!important;gap:5px!important
+}
+.team-detail-fullscreen .team-overview-move{
+ min-height:34px!important;padding:6px 8px!important;border-radius:7px!important;
+ font-size:clamp(10px,.82vw,13px)!important;font-weight:950!important;
+ border:1px solid #ffffff20!important;box-shadow:inset 0 1px #ffffff30,0 2px 4px #0003!important
+}
+.team-detail-fullscreen .team-overview-meta{
+ display:grid!important;grid-template-columns:1fr 1fr!important;gap:5px!important
+}
+.team-detail-fullscreen .team-overview-meta span{
+ min-width:0!important;min-height:31px!important;padding:5px 6px!important;
+ border-radius:7px!important;background:#22262c!important;border:1px solid #3b4149!important;
+ color:#d5d9de!important;font-size:10px!important;font-weight:800!important
+}
+.team-detail-fullscreen .team-overview-ev,
+.team-detail-fullscreen .team-overview-item{
+ min-height:32px!important;border-radius:7px!important;background:#22262c!important;
+ border:1px solid #3b4149!important;color:#d5d9de!important
+}
+.team-detail-fullscreen .team-overview-name{
+ min-height:40px!important;padding:8px 12px!important;gap:9px!important;
+ background:#24272d!important;color:#f0f1f3!important;
+ border-top:1px solid #3c4149!important;border-bottom:3px solid #b1ff14!important;
+ font-size:14px!important;font-weight:950!important;letter-spacing:.045em!important
+}
+.team-detail-fullscreen .team-overview-card.has-mega .team-overview-name{
+ background:#24272d!important;color:#f0f1f3!important;border-color:#3c4149!important;
+ border-bottom:3px solid #9273c8!important
+}
+.team-detail-fullscreen .team-overview-name b{
+ padding:4px 8px!important;border-radius:6px!important;background:#403454!important;
+ color:#e4d7ff!important;border:1px solid #725a9d!important;font-size:9px!important
+}
+@media(max-width:1050px){
+ .team-detail-fullscreen .team-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:650px){
+ .team-detail-fullscreen .team-overview-grid{grid-template-columns:1fr!important}
+ .team-detail-fullscreen .team-overview-main{grid-template-columns:minmax(120px,.85fr) minmax(0,1.15fr)!important}
+ .team-detail-fullscreen .team-overview-art{min-height:190px!important}
+ .team-detail-fullscreen .team-overview-art>img{height:160px!important}
+}
+
+
+/* v36 — Símbolos reconocibles dentro de las insignias de tipo */
+.team-detail-fullscreen .team-overview-types .type-chip{
+ width:46px!important;height:46px!important;min-height:46px!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ border:2px solid color-mix(in srgb,var(--type-color) 85%,white 15%)!important;
+ border-radius:0!important;
+ clip-path:polygon(50% 0,95% 25%,95% 75%,50% 100%,5% 75%,5% 25%)!important;
+ background:linear-gradient(145deg,color-mix(in srgb,var(--type-color) 95%,white 5%),color-mix(in srgb,var(--type-color) 78%,#090a0c 22%))!important;
+ color:#fff!important;box-shadow:0 3px 9px #000b,inset 0 1px #ffffff45!important;
+ text-shadow:0 2px 3px #0009!important
+}
+.team-detail-fullscreen .team-overview-types .type-chip .type-symbol{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ width:100%!important;height:100%!important;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif!important;
+ font-size:21px!important;font-weight:900!important;line-height:1!important
+}
+.team-detail-fullscreen .team-overview-types .type-chip>span:last-child{display:none!important}
+
+
+/* v37 — Insignias sólidas de tipo con pictograma monocromo blanco */
+.team-detail-fullscreen .team-overview-types .type-chip{
+ width:46px!important;height:46px!important;min-height:46px!important;
+ padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;
+ background:var(--type-color)!important;
+ border:2px solid color-mix(in srgb,var(--type-color) 72%,white 28%)!important;
+ box-shadow:0 3px 8px #0009,inset 0 1px #ffffff38!important;
+}
+.team-detail-fullscreen .team-overview-types .type-chip .type-symbol{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ width:100%!important;height:100%!important;
+ color:#fff!important;-webkit-text-fill-color:#fff!important;
+ font-family:"Arial Unicode MS","Segoe UI Symbol",Arial,sans-serif!important;
+ font-size:27px!important;font-weight:900!important;line-height:1!important;
+ text-shadow:0 1px 2px #0005!important;
+ filter:none!important;
+}
+.team-detail-fullscreen .team-overview-types .type-chip[title="Eléctrico"]{background:#e8b900!important;border-color:#ffe36a!important}
+.team-detail-fullscreen .team-overview-types .type-chip[title="Eléctrico"] .type-symbol{font-size:30px!important;font-weight:1000!important}
+.team-detail-fullscreen .team-overview-types .type-chip>span:last-child{display:none!important}
+
+
+/* v38 — iconografía SVG blanca de tipo, no caracteres ni emojis */
+.team-detail-fullscreen .team-overview-types .type-chip{
+ width:46px!important;height:46px!important;min-height:46px!important;padding:0!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ background:var(--type-color)!important;
+ border:2px solid color-mix(in srgb,var(--type-color) 70%,white 30%)!important;
+ box-shadow:0 3px 8px #0009,inset 0 1px #ffffff38!important;
+}
+.team-detail-fullscreen .team-overview-types .type-chip .type-symbol{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ width:25px!important;height:25px!important;color:white!important;
+}
+.team-detail-fullscreen .team-overview-types .type-chip .type-symbol svg{
+ display:block!important;width:100%!important;height:100%!important;overflow:visible!important;
+}
+.team-detail-fullscreen .team-overview-types .type-chip>span:last-child{display:none!important}
+
+
+/* v39 — insignias sólidas como la referencia: fondo de tipo + pictograma blanco */
+.team-detail-fullscreen .team-overview-types .type-chip{
+  width:46px!important;height:46px!important;min-width:46px!important;min-height:46px!important;
+  padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;
+  background:var(--type-color)!important;background-image:none!important;
+  border:0!important;border-radius:0!important;
+  clip-path:polygon(50% 0,95% 25%,95% 75%,50% 100%,5% 75%,5% 25%)!important;
+  box-shadow:0 2px 6px #0008!important;
+}
+.team-detail-fullscreen .team-overview-types .type-chip .type-symbol{
+  display:flex!important;width:25px!important;height:25px!important;
+  align-items:center!important;justify-content:center!important;
+  color:#fff!important;background:transparent!important;
+}
+.team-detail-fullscreen .team-overview-types .type-chip .type-symbol svg{
+  display:block!important;width:25px!important;height:25px!important;
+  overflow:visible!important;
+}
+.team-detail-fullscreen .team-overview-types .type-chip>span:last-child{display:none!important}
+
+
+/* v40 — iconos oficiales de tipo WikiDex dentro del hexágono PIKATOM */
+.team-detail-fullscreen .team-overview-types .type-chip{
+ width:46px!important;height:46px!important;min-width:46px!important;min-height:46px!important;
+ padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;
+ background:var(--type-color)!important;background-image:none!important;
+ border:0!important;border-radius:0!important;
+ clip-path:polygon(50% 0,95% 25%,95% 75%,50% 100%,5% 75%,5% 25%)!important;
+ box-shadow:0 2px 6px #0008!important;overflow:hidden!important
+}
+.team-detail-fullscreen .team-overview-types .type-chip .type-symbol{
+ display:flex!important;width:27px!important;height:27px!important;
+ align-items:center!important;justify-content:center!important;background:transparent!important
+}
+.team-detail-fullscreen .team-overview-types .type-chip .type-symbol img{
+ display:block!important;width:27px!important;height:27px!important;max-width:none!important;
+ object-fit:contain!important;background:transparent!important;border:0!important;
+ filter:brightness(0) invert(1)!important
+}
+.team-detail-fullscreen .team-overview-types .type-chip>span:last-child{display:none!important}
+
+
+/* v41 — pictogramas exactos extraídos de la referencia aportada */
+.team-detail-fullscreen .team-overview-types .type-chip{
+ width:46px!important;height:46px!important;min-width:46px!important;min-height:46px!important;
+ padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;
+ background:var(--type-color)!important;background-image:none!important;
+ border:0!important;border-radius:0!important;
+ clip-path:polygon(50% 0,95% 25%,95% 75%,50% 100%,5% 75%,5% 25%)!important;
+ box-shadow:0 2px 6px #0008!important;overflow:hidden!important
+}
+.team-detail-fullscreen .team-overview-types .type-chip .type-symbol{
+ display:flex!important;width:27px!important;height:27px!important;
+ align-items:center!important;justify-content:center!important;background:transparent!important
+}
+.team-detail-fullscreen .team-overview-types .type-chip .type-symbol img{
+ display:block!important;width:27px!important;height:27px!important;max-width:none!important;
+ object-fit:contain!important;background:transparent!important;border:0!important;filter:none!important
+}
+.team-detail-fullscreen .team-overview-types .type-chip>span:last-child{display:none!important}
+
+
+/* v42 — mega con el mismo acento verde y búsqueda robusta de tipos */
+.team-detail-fullscreen .team-overview-card.has-mega .team-overview-name{
+ background:var(--panel2,#20242b)!important;color:#f0f1f3!important;
+ border-top:1px solid var(--line,#3c4149)!important;
+ border-bottom:3px solid #b1ff14!important
+}
+.team-detail-fullscreen .team-overview-card.has-mega .team-overview-name b{
+ background:rgba(177,255,20,.13)!important;color:#c9ff63!important;
+ border:1px solid rgba(177,255,20,.42)!important;
+ padding:3px 7px!important;border-radius:5px!important
+}
+
+
+/* v43 — asegura que las insignias de tipo se muestren también en formas regionales y variantes */
+.team-detail-fullscreen .team-overview-types{min-height:42px!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:6px!important}
+.team-detail-fullscreen .team-overview-types:empty{display:none!important}
+.team-detail-fullscreen .team-overview-types .type-chip{flex:0 0 46px!important}
+
+
+/* v44 — icono de objeto consistente en todas las fichas */
+.team-detail-fullscreen .team-overview-item{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ gap:8px!important;min-height:36px!important;padding:4px 9px!important
+}
+.team-detail-fullscreen .team-overview-item img{
+ display:block!important;flex:0 0 28px!important;width:28px!important;height:28px!important;
+ object-fit:contain!important;image-rendering:pixelated!important
+}
+.team-detail-fullscreen .team-overview-item span{
+ display:inline-block!important;min-width:0!important;line-height:1.2!important
+}
+.team-detail-fullscreen .team-overview-item .item-fallback-icon{
+ display:none;flex:0 0 24px;width:24px;height:24px;align-items:center;justify-content:center;
+ border-radius:6px;background:#30343b;color:#d9e0e8;font-size:15px
+}
+
+
+/* v45 — quitar rombo de reserva y alinear iconos de objetos */
+.team-detail-fullscreen .team-overview-item .item-fallback-icon{display:none!important}
+.team-detail-fullscreen .team-overview-item img{display:block!important;flex:0 0 28px!important;width:28px!important;height:28px!important;object-fit:contain!important}
+.team-detail-fullscreen .team-overview-item{gap:8px!important}
+
+
+/* v46 — eliminar etiqueta MEGA y su tratamiento visual especial */
+.team-detail-fullscreen .team-overview-card.has-mega{
+ border-color:var(--line,#3c4149)!important;
+ box-shadow:0 6px 20px #0004!important
+}
+.team-detail-fullscreen .team-overview-card.has-mega .team-overview-name{
+ background:#24272d!important;color:#f0f1f3!important;
+ border-top:1px solid #3c4149!important;border-bottom:3px solid #b1ff14!important
+}
+.team-detail-fullscreen .team-overview-card.has-mega .team-overview-name b{display:none!important}
+
+
+/* v49 — Matchup Analyzer: dos equipos independientes y lectura competitiva clara */
+#panelAnalyzer{display:flex;flex-direction:column;gap:16px}
+#panelAnalyzer>.panel{border:1px solid #343b35;border-radius:16px;background:linear-gradient(145deg,#171b18,#111412);box-shadow:0 12px 30px #0005;padding:clamp(14px,2vw,22px)}
+#panelAnalyzer .matchup-sides{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#panelAnalyzer .matchup-side{min-width:0;border:1px solid #343d35;border-radius:13px;padding:13px;background:#111713}
+#panelAnalyzer .own-side{border-top:3px solid #a8ed36}
+#panelAnalyzer .rival-side{border-top:3px solid #9870cf}
+#panelAnalyzer .side-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:10px}
+#panelAnalyzer .side-heading strong{font-size:15px;letter-spacing:.04em;text-transform:uppercase}
+#panelAnalyzer .own-side .side-heading strong{color:#b4f35b}
+#panelAnalyzer .rival-side .side-heading strong{color:#c3a2f1}
+#panelAnalyzer .side-heading span{font-size:11px;color:#929b92}
+#panelAnalyzer .slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#panelAnalyzer .slot{min-width:0;padding:7px;border:1px solid #343d36;border-radius:9px;background:#1a211c}
+#panelAnalyzer .rival-side .slot{background:#201b29;border-color:#443752}
+#panelAnalyzer .slot small{display:block;font-size:9px;font-weight:900;letter-spacing:.08em;color:#9da99c;margin-bottom:5px}
+#panelAnalyzer .slot select{width:100%;min-width:0;padding:8px 7px;border-radius:7px;background:#0e120f;color:#f1f5ee;border:1px solid #3c493d;font-size:12px}
+#panelAnalyzer .rival-side .slot select{border-color:#514164}
+#panelAnalyzer .meta-controls{display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+#panelAnalyzer .meta-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+#panelAnalyzer .meta-chip{border-radius:8px;border:1px solid #59466f;background:#251d31;color:#e5d7fa;padding:7px 10px;font-size:11px}
+#panelAnalyzer #analyzeBtn{background:#a9ef35;color:#11180a;border:0;font-weight:950;border-radius:9px;padding:12px 18px}
+#panelAnalyzer #clearBtn{border-radius:9px}
+#panelAnalyzer #report{border-top:3px solid #a9ef35}
+#panelAnalyzer #summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#panelAnalyzer .summary .stat{border:1px solid #39433a;border-radius:12px;background:#1b221c;padding:14px;display:flex;flex-direction:column;gap:5px}
+#panelAnalyzer .summary .stat b{font-size:27px;color:#b5f45b}#panelAnalyzer .summary .stat.verdict b{font-size:23px}#panelAnalyzer .summary .stat.verdict.danger b{color:#ff8585}#panelAnalyzer .summary .stat.verdict.neutral b{color:#e5c46e}
+#panelAnalyzer .summary .stat span{font-size:11px;color:#aab3a8}
+#panelAnalyzer .results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#panelAnalyzer .threat{border:1px solid #39433a;border-radius:12px;background:#171e19;padding:13px}
+#panelAnalyzer .threat h3{margin:0 0 4px;font-size:15px}
+#panelAnalyzer .answers{display:grid;gap:6px;margin-top:9px}
+#panelAnalyzer .answer{border-radius:8px;background:#202820;padding:8px 10px}
+#panelAnalyzer .answer small{display:block;color:#aab5a8;margin-top:3px;line-height:1.45}
+#panelAnalyzer .warning{border-radius:9px;margin:6px 0;padding:10px 12px;background:#2b2417;border:1px solid #68532d;color:#f1d89b}
+#panelAnalyzer .warning.success{background:#17251a;border-color:#3e6941;color:#c5edb2}
+@media(max-width:760px){#panelAnalyzer .matchup-sides{grid-template-columns:1fr}#panelAnalyzer .slots{grid-template-columns:repeat(2,minmax(0,1fr))}#panelAnalyzer #summary{grid-template-columns:1fr}#panelAnalyzer .results{grid-template-columns:1fr}}
+
+
+/* FIX6: ampliar únicamente Battle Analyzer; Meta Team conserva su diseño original */
+main.app:has(#panelAnalyzer:not([hidden])){width:100%;max-width:none;margin:0;padding-left:clamp(16px,2.4vw,36px);padding-right:clamp(16px,2.4vw,36px)}
+#panelAnalyzer{width:100%;max-width:none}
+
+</style>
+<div class="tabs" role="tablist" aria-label="Preparación competitiva">
+<button class="tab-btn" id="tabMeta" role="tab" aria-selected="true" aria-controls="panelMeta">① Equipos del meta</button>
+<button class="tab-btn" id="tabAnalyzer" role="tab" aria-selected="false" aria-controls="panelAnalyzer">② Analizador de combates</button>
+</div>
+<section class="panel tab-panel" id="panelMeta" role="tabpanel" aria-labelledby="tabMeta">
+<div class="head"><h2>Equipos del meta · Reglamento M-D</h2><span class="tag">CATÁLOGO LOCAL</span></div>
+<p class="muted">101 equipos completos del archivo que has enviado. Cada ficha conserva los seis Pokémon, objeto, habilidad, naturaleza, reparto y movimientos tal como aparecen en el texto. No necesitas abrir MetaVGC ni conectarte a Internet para consultar el catálogo.</p>
+<div class="catalog-import-status" id="import100Status">Catálogo local: 101 registros · 99 composiciones distintas · 2 duplicados exactos conservados.</div>
+<details class="bulk-import panel-soft"><summary>Importar más equipos desde texto Showdown</summary>
+  <div class="bulk-import-head"><div><h3>Importar equipos en bloque</h3><div class="muted">Pega varios equipos seguidos en formato Showdown. Cada equipo debe contener seis Pokémon; no hace falta separarlos ni importarlos uno por uno.</div></div><span class="tag">IMPORTACIÓN MÚLTIPLE</span></div>
+  <textarea id="bulkTeamPaste" rows="9" spellcheck="false" placeholder="Heatran @ Shuca Berry
+Ability: Flash Fire
+Level: 50
+EVs: 26 HP / 4 Def / 20 SpA / 7 SpD / 9 Spe
+Modest Nature
+- Heat Wave
+- Substitute
+- Earth Power
+- Protect
+
+Staraptor @ Staraptite
+...
+
+(Pega aquí los siguientes Pokémon; cada seis forman un equipo)"></textarea>
+  <div class="bulk-actions"><button type="button" class="primary" id="importPasteBtn">Añadir todos los equipos pegados</button><button type="button" id="exportTeamsBtn">Guardar catálogo en JSON</button><span id="bulkImportStatus" class="catalog-import-status">Los equipos importados quedan guardados en este navegador.</span></div>
+</details>
+<div class="catalog-toolbar">
+  <div class="field"><label for="catalogSearch">Buscar equipo o Pokémon</label><input id="catalogSearch" type="search" placeholder="Ej. Pomelo, Heatran, Sneasler…"></div>
+  <div class="field"><label for="catalogSort">Ordenar estos equipos</label><select id="catalogSort"><option value="order">Orden en el archivo recibido</option><option value="team">Nombre del equipo</option><option value="pokemon">Primer Pokémon (A–Z)</option></select></div>
+</div>
+<div class="catalog-count" id="catalogCount"></div>
+<div class="catalog-grid" id="localTeamList"></div>
+<div class="catalog-pager" id="catalogPager"></div>
+<div class="notice">Los 101 registros proceden del archivo de texto que has enviado. No se ha añadido jugador, torneo ni clasificación porque esos datos no venían en el archivo. Los dos registros que repetían exactamente una composición se conservan y se identifican como duplicados.</div>
+<div class="team-detail" id="localTeamDetail" hidden></div>
+
+</section>
+<div class="tab-panel" id="panelAnalyzer" role="tabpanel" aria-labelledby="tabAnalyzer" hidden>
+
+<section class="panel"><div class="head"><h2>1. Prepara el enfrentamiento</h2><span class="tag">TUS EQUIPOS GUARDADOS</span></div><div class="matchup-sides"><div class="matchup-side own-side"><div class="side-heading"><strong>Tu equipo</strong><span>Selecciona hasta 6 Pokémon</span></div><div class="slots own-slots" id="ownSlots"></div><div class="own-team-loader"><label for="teamSelect">Cargar uno de tus equipos guardados</label><select id="teamSelect"><option value="">Selecciona un equipo guardado…</option></select><span>Al elegirlo, se rellenarán los seis espacios con sus sprites.</span></div></div><div class="matchup-side rival-side"><div class="side-heading"><strong>Equipo rival</strong><span>Desde Meta Teams o selección manual</span></div><div class="slots" id="opponentSlots"></div></div></div><div class="meta-controls" style="margin-top:14px"><div class="field"><label for="metaFormat">Formato de Showdown</label><select id="metaFormat"><option value="Doubles">Dobles · VGC</option><option value="Singles">Individuales</option></select></div><div class="field"><label>Datos competitivos</label><div class="muted" id="metaStatus">Puedes cargar un equipo completo desde la pestaña «Equipos del meta».</div></div></div><div class="actions"><button id="loadMetaBtn">Cargar estadísticas de Pokémon</button></div><div class="meta-list" id="metaList"></div><div class="actions"><button class="primary" id="analyzeBtn">Analizar enfrentamiento</button><button id="clearBtn">Limpiar rival</button><span class="muted" id="status">Los cambios se analizan en esta página; no modifican tus equipos guardados.</span></div><div class="notice">Cuando cargas un equipo del catálogo local, esta sección muestra los datos de su ficha publicada. El análisis actual sigue evaluando principalmente tipos y estadísticas base; no sustituye un cálculo exacto de daño con los movimientos y SP.</div></section>
+<section class="panel" id="report" hidden><div class="battle-rosters" id="battleRosters"></div><div class="head"><h2>2. Resumen del enfrentamiento</h2><span class="tag">LECTURA RÁPIDA</span></div><div class="summary" id="summary"></div><div class="head" style="margin-top:18px"><h2>3. Amenazas del rival y tus respuestas</h2></div><div class="results" id="matchups"></div><div class="head" style="margin-top:18px"><h2>4. Puntos de atención</h2></div><div class="warning-list" id="warnings"></div><div class="head" style="margin-top:18px"><h2>5. Sets habituales del rival</h2></div><div class="set-grid" id="rivalSets"><div class="empty">Selecciona Pokémon rivales y carga sus datos competitivos.</div></div></section>
+</div>
+</main><script src="js/metavgc-md-teams.js"></script><script src="calc/champions-pokedex.js"></script><script>
+const tournamentTeams=[];
+(()=>{
+const tabs=[['tabMeta','panelMeta'],['tabAnalyzer','panelAnalyzer']];document.getElementById('panelMeta').style.display='block';document.getElementById('panelAnalyzer').style.display='none';
+tabs.forEach(([btn,panel])=>document.getElementById(btn).addEventListener('click',()=>{tabs.forEach(([b,p])=>{const active=b===btn;document.getElementById(b).setAttribute('aria-selected',String(active));const panel=document.getElementById(p);panel.hidden=!active;panel.style.display=active?'block':'none';});}));
+const KEY='champions-team-builder-v2', $=id=>document.getElementById(id), dex=window.CHAMPIONS_POKEDEX||{};let selectedLocalTeam=null,loadingLocalTeam=false;let localMetaTeams=(window.METAVGC_MD_TEAMS||[]).slice();const PASTED_META_KEY='pokemon-champions-user-pasted-teams-md-v2';let catalogPage=1;const catalogPageSize=12;function mergeMetaTeamLists(base,extra){const map=new Map();for(const t of [...(base||[]),...(extra||[])]){if(!t||!Array.isArray(t.mons)||t.mons.length!==6)continue;const key=(t.source==='Pegado por usuario'?'paste:'+String(t.id||''):(String(t.player||'').trim().toLowerCase()+'|'+String(t.event||'').trim().toLowerCase()));const old=map.get(key);const quality=x=>(x.mons||[]).reduce((n,m)=>n+(m.moves?.length?1:0)+(m.item&&m.item!=='No publicado'?1:0)+(m.ability&&m.ability!=='No publicado'?1:0)+(m.nature&&m.nature!=='No publicado'?1:0)+(m.spread&&m.spread!=='No publicado'?1:0),0);if(!old||quality(t)>quality(old))map.set(key,t)}return [...map.values()]}try{localMetaTeams=mergeMetaTeamLists(localMetaTeams,JSON.parse(localStorage.getItem(PASTED_META_KEY)||'[]'))}catch(e){}
+const PIKATOM_SHARED_CATALOG_KEY='PIKATOM_BATTLE_ANALYST_SHARED_CATALOG_V1';function publishBattleAnalystCatalog(){try{localStorage.setItem(PIKATOM_SHARED_CATALOG_KEY,JSON.stringify(localMetaTeams))}catch(e){console.warn('No se pudo sincronizar el catálogo compartido de Battle Analyst',e)}}publishBattleAnalystCatalog();const chart={Normal:{r:['Roca','Acero'],i:['Fantasma']},Fuego:{s:['Planta','Hielo','Bicho','Acero'],r:['Fuego','Agua','Roca','Dragón']},Agua:{s:['Fuego','Tierra','Roca'],r:['Agua','Planta','Dragón']},Eléctrico:{s:['Agua','Volador'],r:['Eléctrico','Planta','Dragón'],i:['Tierra']},Planta:{s:['Agua','Tierra','Roca'],r:['Fuego','Planta','Veneno','Volador','Bicho','Dragón','Acero']},Hielo:{s:['Planta','Tierra','Volador','Dragón'],r:['Fuego','Agua','Hielo','Acero']},Lucha:{s:['Normal','Hielo','Roca','Siniestro','Acero'],r:['Veneno','Volador','Psíquico','Bicho','Hada'],i:['Fantasma']},Veneno:{s:['Planta','Hada'],r:['Veneno','Tierra','Roca','Fantasma'],i:['Acero']},Tierra:{s:['Fuego','Eléctrico','Veneno','Roca','Acero'],r:['Planta','Bicho'],i:['Volador']},Volador:{s:['Planta','Lucha','Bicho'],r:['Eléctrico','Roca','Acero']},Psíquico:{s:['Lucha','Veneno'],r:['Psíquico','Acero'],i:['Siniestro']},Bicho:{s:['Planta','Psíquico','Siniestro'],r:['Fuego','Lucha','Veneno','Volador','Fantasma','Acero','Hada']},Roca:{s:['Fuego','Hielo','Volador','Bicho'],r:['Lucha','Tierra','Acero']},Fantasma:{s:['Psíquico','Fantasma'],r:['Siniestro'],i:['Normal']},Dragón:{s:['Dragón'],r:['Acero'],i:['Hada']},Siniestro:{s:['Psíquico','Fantasma'],r:['Lucha','Siniestro','Hada']},Acero:{s:['Hielo','Roca','Hada'],r:['Fuego','Agua','Eléctrico','Acero']},Hada:{s:['Lucha','Dragón','Siniestro'],r:['Fuego','Veneno','Acero']}};let teams=[];try{teams=JSON.parse(localStorage.getItem(KEY)||'{}').teams||[]}catch(e){}const names=Object.keys(dex).map(k=>dex[k].name||k).filter((v,i,a)=>a.indexOf(v)===i).sort((a,b)=>a.localeCompare(b,'es'));function normDexKey(v){return String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+
+const dexSpeciesAliases={
+ 'basculegion':'Basculegion-Macho',
+ 'ninetalesalola':'Ninetales-de-Alola',
+ 'indeedeef':'Indeedee-Hembra',
+ 'indeedeefemale':'Indeedee-Hembra',
+ 'indeedeem':'Indeedee-Macho',
+ 'indeedeemale':'Indeedee-Macho',
+ 'floetteeternal':'Floette Flor Eterna',
+ 'tatsugiri':'Tatsugiri-Forma-Curvada',
+ 'tatsugiridroopy':'Tatsugiri-Forma-Languida',
+ 'tatsugiricurly':'Tatsugiri-Forma-Curvada',
+ 'tatsugiristretchy':'Tatsugiri-Forma-Recta'
+};
+
+function info(name){
+ const raw=String(name||'').trim();
+ if(!raw)return null;
+ if(dex[raw])return dex[raw];
+ const target=normDexKey(raw);
+ const alias=dexSpeciesAliases[target];
+ if(alias&&dex[alias])return dex[alias];
+ const aliasEntry=Object.entries(dex).find(([k,p])=>normDexKey(k)===normDexKey(alias)||normDexKey(p?.name)===normDexKey(alias));
+ if(aliasEntry)return aliasEntry[1];
+ let found=Object.entries(dex).find(([k,p])=>normDexKey(k)===target||normDexKey(p?.name)===target);
+ if(found)return found[1];
+ // Compatibilidad con nombres de Mega escritos en distinto orden o con guiones.
+ const base=target.replace(/^mega/,'').replace(/mega$/,'').replace(/megax$/,'').replace(/megay$/,'');
+ if(base){
+  found=Object.entries(dex).find(([k,p])=>{
+   const nk=normDexKey(k), np=normDexKey(p?.name);
+   return nk===base||np===base||nk.replace(/^mega/,'')===base||np.replace(/^mega/,'')===base;
+  });
+  if(found)return found[1];
+ }
+ return null
+}function mult(atk,defTypes){let m=1;for(const t of defTypes||[]){const c=chart[atk]||{};if(c.i?.includes(t))return 0;if(c.s?.includes(t))m*=2;if(c.r?.includes(t))m*=.5}return m}function typeText(p){return p?.types?.join(' / ')||'Tipo desconocido'}const API='https://championsbattledata.com/api';let ranking=[];const setCache={};async function loadMeta(){const format=$('metaFormat').value;$('metaStatus').textContent='Consultando estadísticas de Pokémon Showdown…';$('loadMetaBtn').disabled=true;try{const res=await fetch(`${API}/rankings?format=${format}`);if(!res.ok)throw Error('HTTP '+res.status);const data=await res.json();ranking=data.rankings||[];$('metaList').innerHTML='';ranking.slice(0,24).forEach((p,i)=>{const b=document.createElement('button');b.className='meta-chip';b.textContent=`#${p.position||i+1} ${p.name}`;b.type='button';b.onclick=()=>{const empty=[...document.querySelectorAll('[data-slot]')].find(x=>!x.value);if(empty){empty.value=names.find(n=>n.toLowerCase()===p.name.toLowerCase())||p.name;empty.dispatchEvent(new Event('change'));}else $('metaStatus').textContent='Ya has seleccionado seis Pokémon rivales.'};$('metaList').append(b)});$('metaStatus').textContent=`${ranking.length} Pokémon ordenados por uso en ${format==='Doubles'?'dobles':'individuales'}. Pulsa uno para añadirlo al rival.`;document.querySelectorAll('[data-slot]').forEach(x=>{const val=x.value;if(val){const r=ranking.find(p=>p.name.toLowerCase()===val.toLowerCase());if(r)fetchSet(r.showdownId||r.slug)}})}catch(e){$('metaStatus').textContent='No se pudieron cargar las estadísticas. Comprueba tu conexión e inténtalo de nuevo.'}finally{$('loadMetaBtn').disabled=false}}async function fetchSet(id){if(!id||setCache[id])return setCache[id];const format=$('metaFormat').value;try{const r=await fetch(`${API}/battle/${format}/${encodeURIComponent(id)}`);if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();setCache[id]=d.rows||[];renderSets();return setCache[id]}catch(e){return []}}function renderSets(){
+ const selected=[...document.querySelectorAll('[data-slot]')].map(x=>x.value).filter(Boolean);
+ const host=$('rivalSets');
+ if(!selected.length){host.innerHTML='<div class="empty">Selecciona un equipo rival desde «Equipos del meta» o elige Pokémon manualmente.</div>';return}
+ host.innerHTML='';
+ selected.forEach((name,index)=>{
+   const imported=selectedLocalTeam?.mons?.find(m=>m.appName===name||m.name===name);
+   const rank=ranking.find(p=>p.name.toLowerCase()===name.toLowerCase());
+   let details='';
+   if(imported){
+     const parts=[['Objeto',imported.item],['Habilidad',imported.ability],['Naturaleza',imported.nature],['Reparto publicado (SP)',imported.spread]];
+     details=parts.map(([k,v])=>`<div class="set-stat"><b>${k}</b><span>${esc(v||'No publicado')}</span></div>`).join('')+
+       `<div class="set-moves"><b>Movimientos</b><span>${imported.moves.map(esc).join(' · ')||'No publicados'}</span></div>`;
+   }else{
+     const id=rank?.showdownId||rank?.slug||name.toLowerCase().replace(/[^a-z0-9]/g,'');
+     const rows=setCache[id]||[];
+     const groups=['move','ability','item','nature','spread'];
+     details=groups.map(cat=>{
+       const vals=rows.filter(x=>x.category===cat).slice(0,4);
+       return vals.length?`<div class="set-stat"><b>${({move:'Movimientos',ability:'Habilidades',item:'Objetos',nature:'Naturalezas',spread:'Reparto publicado'})[cat]}</b><span>${vals.map(x=>`${esc(x.name)}${x.percentage?` (${esc(x.percentage)})`:''}`).join(' · ')}</span></div>`:'';
+     }).filter(Boolean).join('');
+     if(!details)details='<div class="set-empty">Sin set disponible para este Pokémon.</div>';
+     if(!setCache[id]&&rank)fetchSet(id);
+   }
+   const card=document.createElement('article');card.className='set-card visual-set-card';
+   card.innerHTML=`<div class="visual-set-head">${spriteHTML(name)}<div><strong>${esc(name)}</strong><small>${imported?`Equipo de ${esc(selectedLocalTeam.player)}`:rank?`Puesto #${rank.position} · ${esc($('metaFormat').value)}`:'Set competitivo'}</small></div><span class="set-index">${String(index+1).padStart(2,'0')}</span></div><div class="visual-set-details">${details}</div>`;
+   host.append(card);
+ });
+}
+
+
+function pikatomSpriteSlug(name){
+ const aliases={'Nidoran♀':'nidoran-f','Nidoran♂':'nidoran-m','Flabébé':'flabebe','Type: Null':'typenull','Mr. Mime':'mr-mime','Mime Jr.':'mime-jr','Farfetch’d':'farfetchd','Ho-Oh':'ho-oh','Porygon-Z':'porygon-z','Jangmo-o':'jangmo-o','Hakamo-o':'hakamo-o','Kommo-o':'kommo-o','Tapu Koko':'tapu-koko','Tapu Lele':'tapu-lele','Tapu Bulu':'tapu-bulu','Tapu Fini':'tapu-fini','Iron Hands':'iron-hands','Flutter Mane':'flutter-mane','Great Tusk':'great-tusk','Raging Bolt':'raging-bolt','Iron Crown':'iron-crown','Iron Boulder':'iron-boulder','Walking Wake':'walking-wake'};
+ if(aliases[name])return aliases[name];
+ return String(name||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/♀/g,'-f').replace(/♂/g,'-m').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+}
+function spriteSlugCandidates(name){
+ const base=pikatomSpriteSlug(name), out=[base];
+ // Showdown ordena las formas Mega y regionales después del nombre base.
+ const mega=base.match(/^mega-(.+?)(-x|-y)?$/);
+ if(mega)out.push(`${mega[1]}${mega[2]||''}-mega`);
+ const regional=base.match(/^(alola|galar|hisui|paldea)-(.+)$/);
+ if(regional)out.push(`${regional[2]}-${regional[1]}`);
+ const gender=base.replace(/-macho$/,'-m').replace(/-hembra$/,'-f');
+ if(gender!==base)out.push(gender);
+ return [...new Set(out.filter(Boolean))];
+}
+
+function pikatomFormSpriteSlugs(value){
+ const raw=String(value||'').trim();
+ const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+ const slug=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/['’]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+ const n=norm(raw), s=slug(raw), out=[];
+ const add=x=>{if(x&&!out.includes(x))out.push(x)};
+ const exact={
+  // Diferencias sexuales
+  basculegionhembra:['basculegion-f','basculegion'],basculegionfemale:['basculegion-f','basculegion'],
+  basculegionmacho:['basculegion-m','basculegion'],basculegionmale:['basculegion-m','basculegion'],
+  indeedeehembra:['indeedee-f','indeedee'],indeedeefemale:['indeedee-f','indeedee'],
+  indeedeemacho:['indeedee-m','indeedee'],indeedeemale:['indeedee-m','indeedee'],
+  hippowdonhembra:['hippowdon-f','hippowdon'],hippowdonfemale:['hippowdon-f','hippowdon'],
+  hippowdonmacho:['hippowdon-m','hippowdon'],hippowdonmale:['hippowdon-m','hippowdon'],
+  meowstichembra:['meowstic-f','meowstic'],meowsticfemale:['meowstic-f','meowstic'],
+  meowsticmacho:['meowstic-m','meowstic'],meowsticmale:['meowstic-m','meowstic'],
+  pyroarhembra:['pyroar-f','pyroar'],pyroarfemale:['pyroar-f','pyroar'],
+  pyroarmacho:['pyroar-m','pyroar'],pyroarmale:['pyroar-m','pyroar'],
+  pachirisuhembra:['pachirisu'],pachirisufemale:['pachirisu'],pachirisumacho:['pachirisu'],pachirisumale:['pachirisu'],
+  // Formas de Tatsugiri y Basculin
+  tatsugiriformacurvada:['tatsugiri-curly','tatsugiri'],tatsugiricurly:['tatsugiri-curly','tatsugiri'],tatsugiricurved:['tatsugiri-curly','tatsugiri'],
+  tatsugiriformalanguida:['tatsugiri-droopy','tatsugiri'],tatsugiridroopy:['tatsugiri-droopy','tatsugiri'],
+  tatsugiriformarecta:['tatsugiri-stretchy','tatsugiri'],tatsugiristretchy:['tatsugiri-stretchy','tatsugiri'],
+  basculinrayaroja:['basculin-red-striped','basculin'],basculinredstriped:['basculin-red-striped','basculin'],
+  basculinrayazul:['basculin-blue-striped','basculin'],basculinbluestriped:['basculin-blue-striped','basculin'],
+  basculinrayablanca:['basculin-white-striped','basculin'],basculinwhitestriped:['basculin-white-striped','basculin'],
+  // Formas regionales con nombres localizados
+  vulpixalola:['vulpix-alola','vulpix'],ninetalesalola:['ninetales-alola','ninetales'],
+  sandshrewalola:['sandshrew-alola','sandshrew'],sandslashalola:['sandslash-alola','sandslash'],
+  diglettalola:['diglett-alola','diglett'],dugtrioalola:['dugtrio-alola','dugtrio'],
+  meowthalola:['meowth-alola','meowth'],persianalola:['persian-alola','persian'],
+  geodudealola:['geodude-alola','geodude'],graveleralola:['graveler-alola','graveler'],golemalola:['golem-alola','golem'],
+  grimeralola:['grimer-alola','grimer'],mukalola:['muk-alola','muk'],
+  exeggutoralola:['exeggutor-alola','exeggutor'],marowakalola:['marowak-alola','marowak'],
+  ponytahisui:['ponyta-hisui','ponyta'],rapidashhisui:['rapidash-hisui','rapidash'],
+  growlithehisui:['growlithe-hisui','growlithe'],arcaninehisui:['arcanine-hisui','arcanine'],
+  voltorbhisui:['voltorb-hisui','voltorb'],electrodehisui:['electrode-hisui','electrode'],
+  typhlosionhisui:['typhlosion-hisui','typhlosion'],qwilfishhisui:['qwilfish-hisui','qwilfish'],
+  sneaselhisui:['sneasel-hisui','sneasel'],samurotthisui:['samurott-hisui','samurott'],
+  zoruahisui:['zorua-hisui','zorua'],zoroarkhisui:['zoroark-hisui','zoroark'],
+  braviaryhisui:['braviary-hisui','braviary'],sliggoohisui:['sliggoo-hisui','sliggoo'],goodrahisui:['goodra-hisui','goodra'],
+  avalugghisui:['avalugg-hisui','avalugg'],decidueyehisui:['decidueye-hisui','decidueye'],
+  zigzagoongalar:['zigzagoon-galar','zigzagoon'],linoonegalar:['linoone-galar','linoone'],
+  darumakagalar:['darumaka-galar','darumaka'],darmanitangalar:['darmanitan-galar','darmanitan'],
+  yamaskgalar:['yamask-galar','yamask'],stunfiskgalar:['stunfisk-galar','stunfisk'],
+  ponytagalar:['ponyta-galar','ponyta'],rapidashgalar:['rapidash-galar','rapidash'],
+  farfetchdgalar:['farfetchd-galar','farfetchd'],weezinggalar:['weezing-galar','weezing'],
+  corsolagalar:['corsola-galar','corsola'],'mrmimegalar':['mr-mime-galar','mr-mime'],
+  articunogalar:['articuno-galar','articuno'],zapdosgalar:['zapdos-galar','zapdos'],moltresgalar:['moltres-galar','moltres'],
+  slowpokegalar:['slowpoke-galar','slowpoke'],slowbrogalar:['slowbro-galar','slowbro'],slowkinggalar:['slowking-galar','slowking'],
+  wooperpaldea:['wooper-paldea','wooper'],taurospaldea:['tauros-paldea-combat','tauros-paldea-blaze','tauros-paldea-aqua','tauros'],
+  // Formas especiales
+  floettefloreterna:['floette-flor-eterna'],floetteeternal:['floette-flor-eterna'],
+  rotomcalor:['rotom-heat','rotom'],rotomlavado:['rotom-wash','rotom'],rotomfrio:['rotom-frost','rotom'],
+  rotomventilador:['rotom-fan','rotom'],rotomcorte:['rotom-mow','rotom'],
+  deoxysataque:['deoxys-attack','deoxys'],deoxysdefensa:['deoxys-defense','deoxys'],deoxysvelocidad:['deoxys-speed','deoxys'],
+  giratinaorigen:['giratina-origin','giratina'],shaymincielo:['shaymin-sky','shaymin'],
+  tornadusformaencarnada:['tornadus-incarnate','tornadus'],tornadusformateriana:['tornadus-therian','tornadus'],
+  landorusformaencarnada:['landorus-incarnate','landorus'],landorusformateriana:['landorus-therian','landorus'],
+  thundurusformaencarnada:['thundurus-incarnate','thundurus'],thundurusformateriana:['thundurus-therian','thundurus'],
+  kyuremblanco:['kyurem-white','kyurem'],kyuremnegro:['kyurem-black','kyurem'],
+  aegislashfilo:['aegislash-blade','aegislash'],zygardecompleto:['zygarde-complete','zygarde'],
+  hoopaunbound:['hoopa-unbound','hoopa'],oricoriopompon:['oricorio-pom-pom','oricorio'],
+  oricoriopaun:['oricorio-pau','oricorio'],oricorioplacido:['oricorio-sensu','oricorio'],
+  lycanrocatarde:['lycanroc-midnight','lycanroc'],lycanroccrepuscular:['lycanroc-dusk','lycanroc'],
+  wishiwashibanco:['wishiwashi-school','wishiwashi'],miniorrojo:['minior-red','minior'],
+  mimikyudisfraz:['mimikyu-disguised','mimikyu'],necrozmadawnwings:['necrozma-dawn-wings','necrozma'],
+  necrozmaduskmane:['necrozma-dusk-mane','necrozma'],necrozmaultra:['necrozma-ultra','necrozma'],
+  cramorantgulping:['cramorant-gulping','cramorant'],cramorantgorging:['cramorant-gorging','cramorant'],
+  eiscueice:['eiscue-ice','eiscue'],eiscuenofice:['eiscue-noice','eiscue'],
+  morpekofullbelly:['morpeko','morpeko-hangry'],morpekohangry:['morpeko-hangry','morpeko'],
+  zacianhero:['zacian','zacian-crowned'],zaciancrowned:['zacian-crowned','zacian'],
+  zamazentahero:['zamazenta','zamazenta-crowned'],zamazentacrowned:['zamazenta-crowned','zamazenta'],
+  eternatuseternamax:['eternatus-eternamax','eternatus'],
+  urshifusinglestrike:['urshifu','urshifu-rapid-strike'],urshifurapidstrike:['urshifu-rapid-strike','urshifu'],
+  calyrexice:['calyrex-ice','calyrex'],calyrexshadow:['calyrex-shadow','calyrex'],
+  enamoratusherian:['enamorus-therian','enamorus'],
+  palafinhero:['palafin-hero','palafin'],ogerponwellspring:['ogerpon-wellspring','ogerpon'],
+  ogerponhearthflame:['ogerpon-hearthflame','ogerpon'],ogerponcornerstone:['ogerpon-cornerstone','ogerpon']
+ };
+ (exact[n]||[]).forEach(add);
+ // Adaptar los sufijos localizados más comunes sin perder el nombre original.
+ let adapted=s
+  .replace(/-forma-curvada$/,'-curly').replace(/-forma-languida$/,'-droopy').replace(/-forma-recta$/,'-stretchy')
+  .replace(/-raya-roja$/,'-red-striped').replace(/-raya-azul$/,'-blue-striped').replace(/-raya-blanca$/,'-white-striped')
+  .replace(/-hembra$/,'-f').replace(/-female$/,'-f').replace(/-macho$/,'-m').replace(/-male$/,'-m')
+  .replace(/-de-alola$/,'-alola').replace(/-de-hisui$/,'-hisui').replace(/-de-galar$/,'-galar').replace(/-de-paldea$/,'-paldea')
+  .replace(/-alola$/,'-alola').replace(/-hisui$/,'-hisui').replace(/-galar$/,'-galar').replace(/-paldea$/,'-paldea');
+ add(adapted);
+ add(s);
+ // Formas Mega / Primal y otros nombres que Showdown ordena con el nombre base primero.
+ if(s.startsWith('mega-'))add(s.slice(5)+'-mega');
+ if(s.startsWith('primal-'))add(s.slice(7)+'-primal');
+ if(/-mega-[xyz]$/.test(s))add(s.replace(/-mega-([xyz])$/,'-mega$1'));
+ if(/-(?:curly|droopy|stretchy)-form$/.test(s))add(s.replace(/-form$/,''));
+ // Fallback a la especie base, siempre después de la forma concreta.
+ const base=adapted.replace(/-(?:f|m|alola|hisui|galar|paldea|curly|droopy|stretchy|red-striped|blue-striped|white-striped|mega|primal|origin|therian|incarnate|sky|attack|defense|speed|blade|complete|unbound|school|hero|crowned|eternamax|rapid-strike|single-strike|ice|shadow|dawn-wings|dusk-mane|ultra|wellspring|hearthflame|cornerstone)$/,'');
+ if(base!==adapted)add(base);
+ return out;
+}
+
+function spriteHTML(name,cls=''){
+ const raw=String(name||'').trim();
+ const normalized=String(raw).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+ if(normalized==='floettefloreterna'||normalized==='floetteeternal')return `<img class="${cls}" loading="lazy" alt="${esc(raw)}" src="img/floette-flor-eterna.png">`;
+ const slugs=pikatomFormSpriteSlugs(raw);
+ const urls=slugs.flatMap(v=>[`https://play.pokemonshowdown.com/sprites/home/${v}.png`,`https://play.pokemonshowdown.com/sprites/dex/${v}.png`]);
+ return `<img class="${cls}" loading="lazy" alt="${esc(raw)}" src="${urls[0]||''}" data-sprite-fallbacks="${esc(JSON.stringify(urls.slice(1)))}" onerror="try{const a=JSON.parse(this.dataset.spriteFallbacks||'[]');if(a.length){this.dataset.spriteFallbacks=JSON.stringify(a.slice(1));this.src=a[0]}else{this.onerror=null;this.style.visibility='hidden'}}catch(e){this.onerror=null;this.style.visibility='hidden'}">`;
+}
+
+function rosterHTML(list,side){
+ return `<div class="roster-side">${list.map(p=>`<div class="roster-pokemon ${side==='rival'?'rival':''}">${spriteHTML(p.name)}<b>${esc(p.name)}</b><small>${esc(typeText(p.data))}</small></div>`).join('')}</div>`;
+}
+function effectLabel(value){
+ if(value===0)return 'INMUNE';
+ if(value>=4)return `×${value} · 4×`;
+ if(value>=2)return `×${value} · 2×`;
+ if(value<=.25)return `×${value} · ¼×`;
+ if(value<1)return `×${value} · ½×`;
+ return `×${value}`;
+}
+function fillOwnSlots(){const host=$('ownSlots');if(!host)return;host.innerHTML='';for(let i=0;i<6;i++){const wrap=document.createElement('div');wrap.className='slot';const small=document.createElement('small');small.textContent='TUYO '+(i+1);const visual=document.createElement('div');visual.className='slot-visual';visual.innerHTML='<span class="sprite-placeholder">＋</span>';const sel=document.createElement('select');sel.dataset.ownSlot=i;sel.innerHTML='<option value="">— Seleccionar Pokémon —</option>'+names.map(n=>`<option value="${n.replaceAll('&','&amp;').replaceAll('"','&quot;')}">${n}</option>`).join('');sel.addEventListener('change',()=>{visual.innerHTML=sel.value?spriteHTML(sel.value):'<span class="sprite-placeholder">＋</span>';$('report').hidden=true});wrap.append(small,visual,sel);host.append(wrap)}}function fillSlots(){const host=$('opponentSlots');host.innerHTML='';for(let i=0;i<6;i++){const wrap=document.createElement('div');wrap.className='slot';const small=document.createElement('small');small.textContent='RIVAL '+(i+1);const visual=document.createElement('div');visual.className='slot-visual';visual.innerHTML='<span class="sprite-placeholder">＋</span>';const sel=document.createElement('select');sel.dataset.slot=i;sel.innerHTML='<option value="">— Sin seleccionar —</option>'+names.map(n=>`<option value="${n.replaceAll('&','&amp;').replaceAll('"','&quot;')}">${n}</option>`).join('');sel.addEventListener('change',()=>{visual.innerHTML=sel.value?spriteHTML(sel.value):'<span class="sprite-placeholder">＋</span>';if(!loadingLocalTeam)selectedLocalTeam=null;renderSets();const r=ranking.find(p=>p.name.toLowerCase()===sel.value.toLowerCase());if(r)fetchSet(r.showdownId||r.slug)});wrap.append(small,visual,sel);host.append(wrap)}}function fillTeams(){const s=$('teamSelect');s.innerHTML='';if(!teams.length){s.innerHTML='<option value="">No hay equipos guardados</option>';return}teams.forEach((t,i)=>{const o=document.createElement('option');o.value=i;o.textContent=t.name||`Equipo ${i+1}`;s.append(o)})}function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function renderTournamentTeam(){const idx=Number($('eventTeamSelect').value)||0;const t=tournamentTeams[idx];if(!t)return;$('eventTeamMeta').textContent=`${t.player} · ${t.rank} · ${t.tier} · ${t.date}`;$('eventSourceLink').href=t.url;$('eventTeamRoster').innerHTML=t.mons.map((n,i)=>`<div class="set-card"><b>${i+1}. ${esc(n)}</b><div class="muted">Integrante publicado del equipo</div></div>`).join('')}function loadTournamentTeam(){const t=tournamentTeams[Number($('eventTeamSelect').value)||0];if(!t)return;const slots=[...document.querySelectorAll('[data-slot]')];t.mons.forEach((name,i)=>{if(!slots[i])return;const opt=[...slots[i].options].find(o=>o.value.toLowerCase()===name.toLowerCase()||o.textContent.toLowerCase()===name.toLowerCase());if(opt){slots[i].value=opt.value;slots[i].dispatchEvent(new Event('change'))}});$('status').textContent='Equipo del torneo cargado como rival. Pulsa «Analizar enfrentamiento» para estudiarlo.';renderSets()}function initTournamentBrowser(){const sel=$('eventTeamSelect');sel.innerHTML=tournamentTeams.map((t,i)=>`<option value="${i}">${esc(t.event)}</option>`).join('');sel.addEventListener('change',renderTournamentTeam);$('useTournamentTeam').addEventListener('click',loadTournamentTeam);renderTournamentTeam()}function spriteSlug(name){return String(name||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/♀/g,'-f').replace(/♂/g,'-m').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+function catalogSpriteCandidates(mon){
+ const all=[mon?.appName,mon?.name].filter(Boolean), slugs=[];
+ all.forEach(v=>pikatomFormSpriteSlugs(v).forEach(k=>{if(!slugs.includes(k))slugs.push(k)}));
+ return [...new Set(slugs.flatMap(k=>[`https://play.pokemonshowdown.com/sprites/dex/${k}.png`,`https://play.pokemonshowdown.com/sprites/home/${k}.png`]))];
+}
+function setCatalogSprite(img,mon){
+ const urls=catalogSpriteCandidates(mon);let index=0;
+ img.alt=mon?.name||'Pokémon';img.style.display='';img.style.visibility='visible';
+ img.onerror=()=>{index++;if(index<urls.length){img.src=urls[index]}else{img.onerror=null;img.classList.add('sprite-unavailable');img.removeAttribute('src');img.alt=`Sprite no disponible: ${mon?.name||'Pokémon'}`;}};
+ if(urls.length)img.src=urls[0];
+}
+
+function renderLocalCatalog(){const q=($('catalogSearch')?.value||'').trim().toLocaleLowerCase('es');const sort=$('catalogSort')?.value||'order';let list=localMetaTeams.filter(t=>[t.player,t.position,t.event,...t.mons.map(m=>m.name),...t.mons.map(m=>m.appName)].join(' ').toLocaleLowerCase('es').includes(q));list.sort((a,b)=>{if(sort==='team')return a.player.localeCompare(b.player,'es');if(sort==='pokemon')return (a.mons[0]?.name||'').localeCompare(b.mons[0]?.name||'','es');return (a.receivedOrder||parseInt((a.id||'').split('-').pop(),10)||0)-(b.receivedOrder||parseInt((b.id||'').split('-').pop(),10)||0)});const totalPages=Math.max(1,Math.ceil(list.length/catalogPageSize));catalogPage=Math.min(Math.max(1,catalogPage),totalPages);const visible=list.slice((catalogPage-1)*catalogPageSize,catalogPage*catalogPageSize);const unique=window.METAVGC_MD_IMPORT_SUMMARY?.uniqueCompositions||list.length;const dups=window.METAVGC_MD_IMPORT_SUMMARY?.duplicateRecords||0;$('catalogCount').textContent=`${list.length} equipos encontrados · ${localMetaTeams.length} guardados en esta aplicación · ${unique} composiciones distintas en el archivo · ${dups} duplicados exactos conservados · página ${catalogPage} de ${totalPages}.`;const host=$('localTeamList');host.innerHTML='';if(!visible.length){host.innerHTML='<div class="empty">No hay equipos que coincidan con esa búsqueda.</div>'}visible.forEach(t=>{const card=document.createElement('article');card.className='local-team';const badge=t.duplicateOf?'Duplicado exacto':'En tu archivo';const dup=t.duplicateOf?`<div class="duplicate-mark">Misma composición que Equipo ${String(t.duplicateOf).padStart(3,'0')}</div>`:'';card.innerHTML=`<div class="local-team-head"><div><h3>${esc(t.player)}</h3><div class="team-meta">Jugador/puesto no incluidos · Reglamento M-D</div>${dup}</div><span class="pill low">${badge}</span></div><div class="team-mon-chips">${t.mons.map(m=>`<div class="mon-chip"><img data-team-sprite="1" alt="" loading="lazy"><span>${esc(m.name)}</span></div>`).join('')}</div><div class="source-mark">6 Pokémon · 6 sets recibidos · Archivo enviado por ti</div><div class="team-buttons"><button type="button" data-detail="${esc(t.id)}">Ver ficha completa</button><button type="button" class="primary" data-use="${esc(t.id)}">Usar como rival</button></div>`;card.querySelectorAll('[data-team-sprite]').forEach((img,i)=>setCatalogSprite(img,t.mons[i]));host.append(card)});host.querySelectorAll('[data-detail]').forEach(b=>b.addEventListener('click',()=>showLocalTeamDetail(b.dataset.detail)));host.querySelectorAll('[data-use]').forEach(b=>{b.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();loadLocalTeamToAnalyzer(b.dataset.use);});});const pager=$('catalogPager');if(pager){pager.innerHTML='';const prev=document.createElement('button');prev.textContent='Anterior';prev.disabled=catalogPage<=1;prev.onclick=()=>{catalogPage--;renderLocalCatalog()};const label=document.createElement('span');label.textContent=`Página ${catalogPage} / ${totalPages}`;const next=document.createElement('button');next.textContent='Siguiente';next.disabled=catalogPage>=totalPages;next.onclick=()=>{catalogPage++;renderLocalCatalog()};pager.append(prev,label,next)}}
+function buildTeamPokepaste(t){return (t.mons||[]).map(m=>{const lines=[`${m.name||m.appName||'Pokémon'}${m.item&&m.item!=='No publicado'?' @ '+m.item:''}`];if(m.ability&&m.ability!=='No publicado')lines.push(`Ability: ${m.ability}`);if(m.level&&m.level!=='50')lines.push(`Level: ${m.level}`);if(m.spread&&m.spread!=='No indicado'&&m.spread!=='No publicado')lines.push(`EVs: ${m.spread}`);if(m.nature&&m.nature!=='No publicado')lines.push(`${m.nature} Nature`);(m.moves||[]).forEach(move=>lines.push(`- ${move}`));return lines.join('\n')}).join('\n\n')}
+
+function overviewSlug(s){return String(s||'').toLowerCase().replace(/['’]/g,'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+function overviewSpriteCandidates(mon){
+ const all=[mon?.appName,mon?.name].filter(Boolean), slugs=[];
+ all.forEach(v=>pikatomFormSpriteSlugs(v).forEach(k=>{if(!slugs.includes(k))slugs.push(k)}));
+ const normalized=all.map(v=>String(v).normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,''));
+ if(normalized.some(v=>v==='floettefloreterna'||v==='floetteeternal'))return ['img/floette-flor-eterna.png'];
+ return [...new Set(slugs.flatMap(k=>[`https://play.pokemonshowdown.com/sprites/home/${k}.png`,`https://play.pokemonshowdown.com/sprites/dex/${k}.png`]))];
+}
+function setOverviewSprite(img,mon){
+ const urls=overviewSpriteCandidates(mon);let n=0;
+ img.alt=mon?.name||'Pokémon';img.style.display='';img.style.visibility='visible';img.onerror=()=>{
+  n++;if(n<urls.length){img.src=urls[n]}else{img.onerror=null;img.style.visibility='hidden';img.removeAttribute('src')}
+ };
+ if(urls.length)img.src=urls[0];
+}
+function overviewItemCandidates(item){
+ const slug=overviewSlug(item);
+ const aliases={
+  'vidasfera':'life-orb','agua-mistica':'mystic-water','banda-aguante':'focus-sash','baya-acardo':'occa-berry',
+  'baya-caoca':'passho-berry','baya-pomaro':'kee-berry','baya-zidra':'sitrus-berry','casco-dentado':'rocky-helmet',
+  'chaleco-asalto':'assault-vest','cinta-eleccion':'choice-band','gafas-eleccion':'choice-specs','panuelo-eleccion':'choice-scarf',
+  'pañuelo-eleccion':'choice-scarf','hierba-blanca':'white-herb','refleluz':'light-clay','restos':'leftovers',
+  'semilla-hierba':'grassy-seed','semilla-psique':'psychic-seed','pluma-feerica':'pixie-plume',
+  'cameruptita':'cameruptite','charizardita-y':'charizardite-y','floettite':'floettite','froslassite':'froslassite',
+  'gengarita':'gengarite','glimmoranite':'glimmoranite','metagrossita':'metagrossite','raichunite-y':'raichunite-y',
+  'salamencita':'salamencite','staraptite':'staraptite','tatsugirinite':'tatsugirinite','tyranitarita':'tyranitarite','venusaurita':'venusaurite'
+ };
+ const key=aliases[slug]||slug, compact=key.replace(/-/g,'');
+ return [...new Set([`https://play.pokemonshowdown.com/sprites/itemicons/${key}.png`,`https://play.pokemonshowdown.com/sprites/itemicons/${compact}.png`,`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/${key}.png`,`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mega-stones/${key}.png`,`img/item-placeholder.svg`])];
+}
+function setOverviewItemSprite(img,item){
+ const urls=overviewItemCandidates(item);let n=0;img.alt='';img.onerror=()=>{n++;if(n<urls.length)img.src=urls[n];else{img.onerror=null;img.src='img/item-placeholder.svg'}};
+ img.src=urls[0];
+}
+
+function showLocalTeamDetail(id){
+ const t=localMetaTeams.find(x=>x.id===id);if(!t)return;
+ const host=$('localTeamDetail');host.hidden=false;host.classList.add('team-detail-fullscreen');document.body.classList.add('team-detail-open');
+ const typeAliases={'Eléctrico':'Electric','Hielo':'Ice','Fantasma':'Ghost','Fuego':'Fire','Agua':'Water','Planta':'Grass','Tierra':'Ground','Acero':'Steel','Lucha':'Fighting','Veneno':'Poison','Psíquico':'Psychic','Siniestro':'Dark','Hada':'Fairy','Dragón':'Dragon','Volador':'Flying','Bicho':'Bug','Roca':'Rock','Normal':'Normal'};
+ const moveTypes={'Ventisca':'Ice','Bola Sombra':'Ghost','Velo Aurora':'Ice','Protección':'Normal','Voltiocambio':'Electric','Rayo':'Electric','Electrotela':'Electric','Cometa Draco':'Dragon','Garra Dragón':'Dragon','Pataleta':'Ground','Avalancha':'Rock','Puya Nociva':'Poison','Tumba Rocas':'Rock','A Bocajarro':'Fighting','Sorpresa':'Normal','Fitoimpulso':'Grass','Mazazo':'Grass','Fuerza Equina':'Ground','Onda Ígnea':'Fire','Tierra Viva':'Ground','Cañón Resplandor':'Steel','Acróbata':'Flying','Electrocañón':'Electric','Onda Certera':'Fighting','Acua Jet':'Water','Envite Acuático':'Water','Viraje':'Bug','Homenaje Póstumo':'Ghost','Maquinación':'Dark','Fiebre Dorada':'Steel','Bola Voltio':'Electric','Hiperrayo':'Normal','Viento Afín':'Flying','Pájaro Osado':'Flying','Danza Espada':'Normal','Golpe Bajo':'Dark','Genufendiente':'Dark','Cabeza de Hierro':'Steel','Patada Baja':'Fighting','Psíquico':'Psychic','Señuelo':'Normal','Refuerzo':'Normal','Fuerza Lunar':'Fairy','Brillo Mágico':'Fairy','Paz Mental':'Psychic','Meteorobola':'Normal','Rayo Solar':'Grass','Otra Vez':'Normal','Bomba Lodo':'Poison','Joya de Luz':'Rock','Barrera Espinosa':'Grass','Gota Vital':'Water','Polvo Ira':'Bug','Lanzamugre':'Poison','Canto Mortal':'Normal','Vozarrón':'Normal','Escaldar':'Water','Viento Hielo':'Ice','Rayo Hielo':'Ice','Drenadoras':'Grass','Tóxico':'Poison','Terremoto':'Ground','Oído Cocina':'Normal','Vendaval':'Flying','Agua Lodosa':'Water','Electrorrayo':'Electric','Alarido':'Dark','Fuego Fatuo':'Fire','Pantalla de Luz':'Psychic','Reflejo':'Psychic','Juego Sucio':'Dark','Ida y Vuelta':'Bug','Sustituto':'Normal','Detección':'Fighting','Bostezo':'Normal','Poder Pasado':'Rock','Envite Ígneo':'Fire','Lariat Oscuro':'Dark','Última Palabra':'Dark','Onda Certera':'Fighting','Rayo Hielo':'Ice','Escaldar':'Water','Plancha Corporal':'Fighting','Cuerpo Pesado':'Steel','Espacio Raro':'Psychic','Cañón Batidor':'Grass'};
+ const typeIconData={'Steel':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAEp0lEQVR42tWZXYhUZRjHf2fO7Je7fqQoGEVbBIFUlJYpeVGGlRGFKelFV1lEItSFQRcFBV0EgdVFNwYRFBlJELV1s25FSGFkoBQIWhlFQlrq7k47OzNn/l34HHp6mdnOmT1LOw+8nHm//+/zPp/vRJIuAyJXYi6SrP5/U9O+MVADxoELZQdONihxdVqA1yyB5GFGiuk0cLnDRgo8HZAOmo/0C7AwrZQC4PMVdEoT6Y2XXON8B/0vmS/RfRR54OpW4M1uY3u5Q1t9C7DSbqphZqoOLDYFimzt1Lw23K1OA5cAfdY2CRzMsXecAs9Lq4BRoNcA1gxECjYJxid2gMgxq+kOMgWsA47nAdGJct4BDBrnXgV2AyccE2JXIjtgn/uWgB6rx0A/sDk3CknDklZKImP5XhfpNUlla1suqa5s1LDvGUnvSHo4x95IWiyJck6LsspKFThlsgtwpoXYNY27iX2rwFfAF8AIcKRDvUw6kfH0SvuBXcB+4DfgxRYxRg24AHwEjBnYSROzShFWJSstAB509WHgpMltw7WfBPYB3wCftVgnBT0EDABbrGyeK+ArgBvN7JVMsfparHMIeB0432ad64D7gG3A1Qa+bmb0UvtmUs4rMirnbklJBuWrtZi7VdIBSSfcuOlAYSck7cyAY0hSLuDHMlqOpqS1wdyqO3RF0llJ+ySNWlti4D8oGvhS42RWeiGYP+H6RiX1u76XXF9V0jVZgGd1QFty6sNNQf1P9/t5M42pgj7lvG0ZWF+U54yB7TliGgG3B20HnL/we/ZYVpO4ve7PYsdLGQ3+bX5ShrCzFrR9bu0J8ASw3NrPmT/odWPv9SnabKzKzozWxCvndLDGMlPKtP8nSS9LOtxifiJp1wx4BrLK+AM5g7H9wGNBW68LXSNzXk8Ca9uI7/YiHNDGGfomgZ/NnX8IfNlm3GngE2ADsDQQw7jF+PVFxeM+nh63ePxN4LC58Cnr6wOuBe4C7jQv+oz1jVmMIyfvM4F71DxwxzI+LumopD2Sbg76SmaTb5X0nMnsXy50/TYY/0PgLRsm8630ZGQmO56F44ssomtYTBEDSyyhuAfYYZyum3nzdL2laees/p7Z7di95dBCXBrAsv+y41FGEzcM7AE+Bs6aEm51gVZPmyt/xNXH7ICpmPY6Z+Tl/g3g7iIyoE0mMlXlp0OSBm2dFWYW626thq3dtNDgoSJd/kFgNfCj41hWusFEDeB34Gu7iZI5qthu67hZk7eLTJZlCcIa4K0gcchCqwM7P+1i+grwiqWE381lsoykbZKmcnjSvW7usIlLVdIfknbk3Hswj6iENGKZzGhGxd7g6qfsyfioObd3O0LQIceRFNvpnzWuJjPE7HVJV3awx6yVs13UWAH2WkR3vo3ONIzrm4p8Oyzimbliccg64FMH1sdDif0VUhzNQlTalacDxa1KerzA9RdJIpJ0ldnTXwvkxxrgfUsINpoiFkULgYnyHD3sH7EQoWha4GW82UUP+1GonBHdQ0o1vtxFHG/6/4DSuHjJPAc9EHK8YsDLFrw3g1jd/3/TbOEHkhzilsUIxMH4cM8hYCqSuumfwn/ob1kr4o9+lS56AAAAAElFTkSuQmCC','Water':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAACQ0lEQVR42tWZW2vUQBiGn0myXQ/IWmrroZRixQpV8Ebwxh/mj/NWUFTQq6qIxdJFpYItde1hTcabNzqGXex2Jof5YJgkuwnPfpn55n1njbV2jb9RqLdq064BGPV55dwnLJBWzl2GArgMvM+ARM0A7+h2LAMjgAzoAZvEEUNggDI9Jq4wJfhhZOCDWMFtCX4pMvBtnGpSR+wDX+uiz2rMzJwSEx14VuPbrC0j3wTeB3ZiAu87x0t1gdfxOs/XXVrqyPhLCaVSIPWAFzGA35ugFm/HAJ5OuHau6+CvnUwXjo7uA0+7DL46JeMAD7sK/rxSTUqDYp0hFEz3G2vtTWArwLOOKvW7quiMhk7apYzv/Gc9ME6/2SXwgUTVadzLelfAPwEXZrReP9oGfyXnncwIfrFt8A2PyZa3Bb7luSLmPpLXB3zV02j3gPk2wMcBNEjS9I3PAmn5QvqmMfDlQAYkOWuFSTyGySH/7t6eJixwUpG7J02Crwl+XZn/KK1ipwyHMXAsyG3gMXBf1+42vT1RAB90fKti3ZaAq5IBP4E3wKMJz/jSpX2VB02Yap9yeAX47HH/rt5KK0v+L43Zs6y6e21qlRXBHwBPZtDuma/zD+WAdlXajlUmVyqfvwUWNFGPgDu+EynU5Fx0fsCC4FKVyn31B9I3QSJ0VVmkoUiINJJY4WP8D+gP+F5kzNfKyZnLiVhJzKG+cMPZyDEVjWIdz5iqjRz/OSdBNQKuqwzmTjEwU/ZdJp0PnTXju9YNjLU2ysn5G2bBe8QC85kKAAAAAElFTkSuQmCC','Bug':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAADtElEQVR42tWYTW8URxCGn/lYrx07SowRwVEsAxYfsQjKhXMuOXFA/IJIOeUn5ZijrRyRIOLAKScEEQisJAckTGRIQgDbsLbX3tmtHPKO0oxmZ3pnB8tTUmt2u6ur366uqq7qwMyWgL7TYiBUAzB9A30Han2NRWp7mjMJTAAHai3xJpKdynEpzPwPJDtdJ9L/BNgFtgMzA1gEdoCeFjNHyCAjPHFAp/2x5iHgsfj2nd8mQOGIwNHmY6e/kwI/BmxmAB9VioEkBD6TZpoAOj1xQqDdINDv2Fbk2FKjgCNnaxTF70nuY2AG6CoSLB5V4CvA1zK5GYWvlnMP7CvU7gCfHBXgG8BxOXkeBbqQJoBp4C3wetxTGBf4P8CsHNyXZpwNfDiuc1ah51o4GnFeX6cwI9M5VODrstV2hbnuRj8Anh4m8FOKGOPSQVVbH8dUVoGtinM3gQ7wY9XFAzM7BzxRuKpCr+RsZNLh0EmB0wxvoHWeA2cOK6o8UyS4kOmfc37fBeYzdhzJITeAywXy7ytCnaoT+M/Ksz8CfgWWh/BdrqjAl5LdBa4DV31sPPQIaeeVs7eAs1ro/piO+RWwJluf1XcSuOSrcStJa1d06/WckmxOi62r/2zFO2DKyU4/VmrwKfAD8G2Zcy4pliYFMXuxJLFPVHPuAAsFck7q8mkNqT1T+lMbKDSVfonGZz1ObVJ8x4BHOTxr0mhbpxaUyJzwLSQi6qEB8EVO/0WdiG9KUMsF5PKUxfqkYGzKs9KqDbh7rK0S3u2CsS0PE0nNpF0HcN9Ceh+4VTB+Q2HU6ljTB3jiCXwH+K5g/HtlgwNPX/FyzqAGx3xbMr42QlLWqyOqxB4RYd8zx7jH/091RY4Y+AAPSxhvl4znLf7bEN5rykcsp6hwlXCzDhu/JmFFFU32RNpyxL90vWejy0GJyX1TV3a4KcdqDSmYf8r0nQEeymEfZMbe6IbNC3ldXz+IPcPTaT0pzA4xldWc/mFZ3pcZR+45Ctn1TdhGKd3+Jv9Vt52j8TJ67YTZtDLqqJqqveb8XMfYy8Tbezkb7AJ3lHD9oerHpV8yZrqnjZzzRmNmy2Y2bWZ4tpdmlth/1M0Zf2VmHTPrmdmeeF7k8HXMbEtyts3syggYiKW1US6g48qXTwx5onBr0N9zalT3Rp7UaSxUKZZDRn/Ynxf4Mpu8UOIz01VApxVQmnLu0SAKaSiFemoImgi830TNp8CjBmGOUuAHDVN2KwW+KxufOuKajxT3F91w2Dj6F3n3gx8bO8dwAAAAAElFTkSuQmCC','Dragon':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAADtElEQVR42tWZPY8URxCGn5nZOy+YDxkfZziJjwMEyELIh5ADQkskSET8AqcOHOHA/wECIjJEAokD82k5gcgEFpItS5YswKAzBwYDJ5/A3N3e7kyR1EC71d3TuumV2JJGszNVU11TU/32W72ZiOzmnVR6FqDUc66HbVPyfymBDCiMe5naV8a9Qv0W1vO5dV05YhoAHeBxB+jqAL/z/sseYKV+yxfAGKMhf2rG336el4yOSB14BiyPUOCFmfFihALP6sDHgIcJHD4FbgX0NxONk6OF3kmUiYkGX4eBtalKpZO49j4O6Nennpwp5HKETQn0gIspBuwAaxL4Odag/06/SAGcaDnWcsqMmyV3x6E/mhpactLLXse9dXaNpqjxtsFfsojRopKh/3QQcRCvSyk+cdbSx2dWNmrI+9BjPw58/j6Uyic2xkbI1hSBt6m5K0qLXfw8BIsA19vWeNki8OOrXKgWgS/aZjwUeIhb/OZaiiPkuTEPQs3LkyZ2WAUe3hTQHVxlsjbruQt8usqxgzX+gyLDQst55EvMv4FnHmlsN0KB++DwiJ43Al97bC60eKEflbu4ZEqh+lAo8A88uo3G7zMem9vAN/q73wC5ldFpnQZ+8bDT0kjm+lDgsVj+2jPIKZ1I/Qgg6AKzwElFltIxIfMYeG2anKasBa4Z130DHaYMPA9JD5g2/C0ZuvPAllRwGEKSee16avk1YuH5w7g+ZQU+44A9CQU+8Ohc97dZGTphtWY+9lfvis1Y/qca4DXzzZlQqSw3lNG3wA7r3peeZwpr0+l7D8z29CVX9Pqef+EX2akH1nFF3FJads9F5Jzho3Q8M6e6/SIyKyIDy8cjteuJyIKIVHqN49glImS66Xk/RGgaPuFLhdRx4BkwGSiVzNM1LTkm94oHqncBD3Id0CfzjgBmrXsbjBecDPCLjsFnbPx+5WCP90Ircd5AjiYcE3baYdeNRKWeZ9GZtCZfHzjQlo/fjQzwTkTgcwHdWU1MBlyNwfFBg80+LY9/Gux+imgA5gP6r9RmLmYLoxO5AE1H2Dxu0GcRLzceuwXXtgMy5WmEzd+p9kAyEdmu2fgr1b5eQ9bbym7gfm7sfQxTqtQO60biYSJ/ryzeXX+FfFiBp5Kf1V/XKo8q4TjVMAI/qj6XDTrwgrR/1UgNh8Oo7zVDnC+ZuQDtY3TkLR9fYrREahz/SPu/MS38wmJp0sAx0F6x0JrOjR2CgdG193j3L5/dWJQe5lgp4eob2V4EFjIRYRTlDRJPcRqYE9OqAAAAAElFTkSuQmCC','Electric':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAClklEQVR42u2Z7U/TUBjFf30ZoFOMAgqCGDAGE/H//yP8asKHuUjECATZcDDYcO31g+fG2nSjpbfQJp5kyV3vy86ePj3PeVLPGLMDBMAvYAwYINbHjgF8/kUAtIAQGGn/ha4/1V4fmGjcBgb6HmrO01le4tw49TttoK89D4Ej4DIE5oAecCbiARAlDkgflCQeiMAoNXetfZaQ0Z8aaJw+ZxpxX/Oxxn27NlSkzoChFk/Ih0ifLIwyrl3POGca4gw+HolojWkODIkcbBz8HLer1sT5T/wvjoCfwH5VxNNy5AL70vJF4DVwBXTrHvGPwJrOtpq9AGwDP+pM/L2KWpYGL0l+u3Uj/l3RHSgFJxmVch7YBA7qQvyzUsRTbgeJymwyqt+65m6F0CHxFxnXWhmkrT8pVT/CGSaqCIZyblmYplgToFM24qYE6cOC+yOtPwA+3GeqzMkzF7k755LHe3s4uwVJj+X9N1zIYZk0WZG85bWjfWDLhRKUSZVvBaxCpGZlzWXlvK1PmZfc5UEg01ULrzJXIE3Ogd26EC9S9R4DJ3Uhfgpc5qh+tqleLlNwXBLfkRQe58hvW+I3XJF3YbLWFX2ALzesXQCeA3t1sbXLKuF5NHpR+t9xQdxF67apiI9y+J8lkS9F3KUn3wYeyHgNb1jbBj7Vrct/Ke2epji2+98tQzyuiPwgoSZp0j3grYscNxUQf5cR8Qvga1lL67p1S2NPET8BHrmys1XnuC3zqKU7dknahR+fho70Onbpwe8ix1dFuge8quJ2VpUqkR7ElarysCrip65z2mUHNAtvqBh+og1rFPwK/MqdER80jHjLEg8qrqCuEVviqyrJTxpCPLJe5ZA/b33r/pL2mZpzD7jyjDE0Eb8BWFue1B/ZeJYAAAAASUVORK5CYII=','Ghost':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAADqklEQVR42tWZSWgUQRSGv57puIwGESPGCCYaUeMC4oqQkwjx5EnFi4ig4MWr4FnQmxcRBEFEFLy44IJ6EDyIiCCIC4pBkIiKESGJxiRmZp6HvMairO7pmunEmR+K7lq6+q+l3/tfdSAi7UAJKAICzGICRSAAQiDHX5j36LMmilY+JBl5K1+28l+AOcB84AfwC/gSKtGykaIXi9FRkNCxWPU46pNQTmgvQIsO/ifwNZqIUNM4MB14SX1jDTAIDETLPtwApAFeRSuS06Uq0WDIAaNAUyMSbzRIoxJPZWOrwVZgi1qAgn5QL4Db9Ur8ArDfUT5urOx1YHe97PG7uu/2x9Q3qXfMA7uAMeD8/yb+AehxuPtSgomdBhyo1W/UQnwAaLfcfRijP+K84LepJn5RhU+c3khLfi5wYiqJ7zPuPwLzgFMxbX8b9yd1Vb4bgztajR1HRJaJSIeIkDL1ygRKem016vZIPDYZ7VqsuvMe728TkaqI25ht1fc72tyz2gRaPmS08SLuu1V2OHTzBqvNYcdzR6z8Hr0WjLLWlByCaI+XPNThCrsD4IzV5prjuV4rf9zxAXf7EhePGV8dU7bNo4+DwFJH+Xpf4oHHS8sx5Q80JgTodNS36XUzcDbGVJZ9tUrgQf55Ql0/8AboctR9Aj4bAyg6dNJjXzteadZXAmv1/k6F/roS6toqiLs+va4z3hdrx0PrQ7PxTaNsjNg0a/wAmoGnwExLBy1JmvF8DPG3FmmMM5cs0azXmVZ5B/A6iXg5ZnusqINAZ1UScXGYxMuOtmOOsl9VkBnWAD0tziWJLJv4ct0qh4AhLZtuOCpxeL60aAJmGMd+rlOsQbX3LzT4+PeIT0Q6RaTd0gOnjfuCQ3uMSnYYdpSZXI5b+ZZIZLmI2+mhdljUhIhczYD0Je2rmCDI7NQqIgQi0qkBbV+FJe4D3gHbHUtbrlLbm9bskVq4rRWeWRid1qbFYkfZTuCmYZl8yNsEu31GnKvggCrhljqO0JP0feDJ/z6e2AKMeLQfs3R91cSDGmYcwyyOpIg5R9UU1jzZWZ4dFhwOaVTPUQCeOdx6zVsln1F/s4BjRj6a3R5gY5ZaIBCRJTqA9xnrjL064zcy7ncR8GkyTmsjXJlM9ZXzDZnqBbkMzeKUE881KvH5GVqVqcBYRHxENXKhAUgXVBASqmfLAwuYOPMOdEChqr/oH38Um5q/yCWFF7Z/cZdjghdbMwXaplkDi3Gd4KHIjjeiUeEP9Mwk+7T1hDkAAAAASUVORK5CYII=','Fire':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAADCUlEQVR42tWZO2/TUBTHf07cpqFBoaUDQgWqig5IjCBB6cTA4xsgMTCz8n34CEgMDF0ZkBAMsFCpBaQC5f0oFDUlaezL0HOjo6vrNHFtp/5Laezr3Jtfjo/P4zYwxswDbaADVICGvFfZ0y4Qyxhy7FOgXlpGXknng2gMaAE/hWs7MMbMAjUB+qcgcEAtVOyBs6o4813AOGG8n8bV2iHwCWiFYukQ2AT+cLg1BUT6V5gSQCPGDSz4uLrFZdAZxNoVcf6y6AslszQqyhHmaJWKPPizeXxBRR7MOON1T0i8bcjabzJcu5m3qxgBD4A5YDmjdeO8wY+p7LsFnMvQID3wPH7Ab3VcVxkwU/A8dFwdT4jfZ6EgT/C3KWqSkYMvA/NyHKnx1azDYZZ6BFxR4VXnifU8wLOI4w+AJclsXU8Iu3FYLX4J2ADuSxi0btIBvnnuzJPDAP5RfPi8QFfVtY4DuQ5cFpcaKfhnaauuyvltea9KVBkDHsrYB2DGFkqjjOMbEq8X1NgRp90ztr5QP2YCeDwqi78WCDcj1p11q8Ad4CwwKfVLE1gcFXgdWPGMv/d06BeAu8BXlZTawLuiwVfki697rj0DfjhjLeCetF12B2ASOK2ybCHgDWAt4dot8XED/FWQeqvBODXN2rAAaTugALjZ5/qOQPsqwkgZLRAjFGLx5+Lf/TQn8bvruWbjfKDOmxJWc3eVzQE+82IIa0YDGOPA4Eclfu+na5Ixv6uxdkJCCYrw8V8Mvuu1pO7QmPh+zVdfF2HxRWB6yDlTAj/T52HvFuHj8ynmnBK4JMDtIjqgnZTzXiYUWLGn9B3I4sP2hgspwS8mWLwlJfFQ4Gkb2qcHaXZ9mzxFWNx2PFloS5W9g8b8nsUjipO7pd0ccn7bxvHYabXy1Cv2drgicZmTaTugIsHXyWZHK7R/DMVs8M9ltE6ofbxFedQDr1Eu9TJntWTwbQu+K6XqdAmgmzbzBsaYGWcPJJJIs9+/ECNPJjROp4PqP5PmRc4abjYP5RlsCHQHaAXGGMqo/wkStZpqFnnwAAAAAElFTkSuQmCC','Fairy':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAADdUlEQVR42tWZy04UQRSGv+4ZEMYohAQF5RoCGOPCxBBDjAuXRh+HZ/A13LjTFzBx4cKFJppI1HhBEOINFQQRBpjbceHpSVP0tSgI8ycFXV09VX+fOtdqT0T6+Y8i4Om1F7oO+sJe1ElGIeZ+1eg3jL4fuhagHdgGTgI1HV8sAp3aadPFXnN8cRl4B+CJyARQAl7SGpgAPviqBq1COlDbpj5daSHihYB41TCI4w4/+FMHNlqIeD0gXotwdccZ1YC4l6Iqy8CWvmBV/9d0lz4C9ywJvALWda66thqwA3xJUxVEZFhEiGlzIlKRdGwkzGG2VREpp8zXEJHFmN9Pigh+QoQD6NPAlIZTuhtJknqjKtmjQS/N5Z1Ns1DfImxHoQj0A58jxr4BIxFGJinzRUHCOp6sT/lcVZ/aRYB5lV4pLpgkBZq4+8UUIjbepgh0A4+B38BoDIlCFreXtEgSuRVgwIL8CWBaPYRn6XU2sNCjAIMH8PHt2mzxA4c6nAcrwFLG3D0Klw5KvGFJ/BnwwMI7ZVozC/HnIYllldwycBuYMTxM1lyk4IL4VaAcklySzu8C79WfB+gH3oZShjRsZk4RM+B0SNpeDPmnQAdwIWLsokbgWWPXasZO7qgrdUbc9EBRLm46wxxTxkv7hg3M2pDJWjZVYvKX9QzSWjPW9DNGUSfusF0N1kSXkn8YMTarY10RYy+tgpSIjOVISYN2S0TmE9LSWkSaGoe8azfTWhvc0aiallVuG2rwJ+LZBdvC0yaXGM+Yp3dGqJOJAVvieTGXoRDIgzYbqfsWIf3cIeQ1549C4qVDOG4oHAXxTQ3t9QgCm6GKfUlPAfYcK8QY8nYeR2gTgILCGOB7iPAC8EJD+IySnNPieVALi/vAV+CG7lqn3l8Arucl4YnIKPDJ0bYvAUO6Ix16r6I7uwb0OlijeVrrEt26A1WjkimodF2gcRgVUFDDPjHKvy2Ha3muid9VyVaAm8ZYRV/qkavFfNwdeE6Fqh8Tv3StMy6Je47m6lHdHosYm1SD7XWpKgVHxGvAasL4zwMU3vtij0uJ77L/fDCMsVCpdqyMczzDM8MO1ml+A5qjtdD8lDLSYsQ3AuJVtfpWwLVwrtKlelPSIFFTA2hkOD4Tfb6ov9/VfiEklOB7fJAPDeXITIMvGGUNYmVtfz0RoRXxD3Ky+FoXavBgAAAAAElFTkSuQmCC','Ice':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAADLklEQVR42tWZX08TQRTFf9sWWhCkBUVN/BcTlQdi5Lv4cf0CPhmD8KJGxFAflBYqjaV0d33gDE42u9vZdtZmb7JhJ8yf0zv3nntmNojj+D7X1tBTt9pYbfPXWAxEwJXaTWAE1PQeqE9N701gAFxqHPqfedIsAIbCMgImWu+8YQE+ohq2ZX5xlUCbXbgBXjkL4jiuGuY14KKKwG+y+kVJc5+JCY5K8Dg1i5p8Wk8LNIE7wIHvBRpA6HnOH0DHaq8Ct8oA7tvjD6ziFKqAPPU4f0xOxfLBtX1gnPC+DwspmcO/A8tlsoqLHQCHwIcCc+8B+wX67wPvHfqNinj8pURWCFwYSnLw+Lrj/EPtTiQabbsk5zR7l1CGrZy+R8C2BWIMdPX+MGdc3VKRa66sMs2aiQUuMvqdKhH/SHr+BJaAu9qp3/ohW4lxHxNrjHwBf62tXJWWTvNyR+C6Cc+eWbK5aen3vuL5rYCGckps6M5FZD0Bvjn0/SRvvlL7C7Cp7R1rJ54lxnTF61m0NgCOFSYTzb8B7PrwuLHniXZb4y8V12kWTYnrlnZ0pso5qy3ryWKOXw48PnMBnAd4kKFzToDb1g/Ls8kigJMBfHMKZXpZfx5Za3g3qQyXUuI8zInzhYRKIyXu6wXiOJrH44u0yaKA28n3ZoYDQzxPqMw6OFa4TPREidLtYguJ8TGwosVnBbCQGB/omWb9DMChSnypHu9ZeqIuUfU4caJfyhhrBNiVRaGnCQ3TFfevStBt+QLeUljEKbJz0/JsK6P41AW8lyG62pqflNqQCbxeIImCnIk7lpRtaUwkERZMOQ01rYSfRhYbwHktZ4vTSrsLA7UFvK8cOHE4wg20xhn/7ttzE7rhuDXH2spxirzNsu0CudbRSWjXoW9QJMZ3Zkj8rwoT17G7jv1Kv1e5Nw/dLeIm61BeaYpxhlUB/kjzmo9UDdGg10usMoB/lsfNiX5scb0PGxrgvj9J7Al8Q5V2vYwEcqXDorZDyVbD/8X+f7EyQqVsaxngo4oBD+H6Cm4jpaQGDoI/TPSNrPE16Y8VSw5nnQVqOaehWMwUSVOZb/lhZb9z/gUp58smsHK27QAAAABJRU5ErkJggg==','Fighting':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAACw0lEQVR42tWZyW/TQBTGf47TNIUCZaeqChQBFYvgxP9/ReIEqlRxKlJZhVQaIFWcxB4u35TpyHZsJU48TxqNrTfL5zdvHUfGmB3AABnQAWL+k1GzFDl95s2LNDdSGwB98RKNc6mrvqM+Jp8MkGp8AkyAQRfYBKbAGTDWQqmaC9yCsxtNHF7k8WKtl+o90XPsjTEO4NgRhCsMC35dzz371fZLfgEjFkuJ9z6dc70+sAYQGWMAdoAvhEE9YGyPLSUcGlu9fRYY8HODy0IFnoYs8SwwzOc+Naow4QPwR97nMIf/HfhUwDsQL48OgRO1g6rAu56jL6PbClabNgh4FAHbAuDTNnAFOAZ2Pd4WcF3PvyvgmFIDtHX+ri/N4/e8ce74NYGvu26x2EOkOjqeeonPyoFHCxZCpybPFUjWhKqYNqpKcNRd0j5f5UZPCvy/jd4/mgDuqsogh1+mn09KeC+bVpUEGCp6mgKp2sqoVaqyCxxpzsOCEzmuGP2WruN7JbznJby3wB2d1kRh3qrcJX30FHhVB3i0BAE9Ai47OYmlW8Jg9EHvgddt8ipXVaX3S2zMAKd1JL6MwFIltYhsBd8miR9JVfzrilhgI+n4/SaAHwA3tVlmq20np7c3Wx3gp2do+6v0KndlTFVougzdMw3o+Y025eN1T3IE/OXiHaTfMul9ovfPdTaompPXuQnocfGissyTuOVaI15l1ODJpzL2QRvcYUbxnbebZQ4VeF405VUeaKMI2Kgwt5OThI2dDPIb8HQeI6pjmNecgHKv4CqCHIM/E9DHq66A9oB36rcclbBSnciXj3QZ1KrS7Y36jwI3FOBkRsWzUODzFM37rIA6oVb6wV/BBQk8W1L5tlBh2zxlPUTg9g9wPwDQGzbX7ypgZJK6/UefOtmgmz3O8kJVbSabkXVmTp86JV6sEnBo/ywHR/8AKPm0stO6cmcAAAAASUVORK5CYII=','Normal':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAF20lEQVR42tWZS4gdRRSGv9u3750ZM5lJSIKJg4IhaHCl+NwoLkQEwWfUhUIkIm50Ex+IEiXgC9SF4CYiBhGNiC7ia2EIEkQQfKAYiGJ8GzOZTDIxk5ncZ7cL/xqPZXX37TszggeKe6uqu+qvU6fO+et0JU3TMf6SCpCopCqJ+lL1A1TN81b8euTVE6+eeu1J4P0KEOvZqurHgWOxmbBi/qfegElgQh8oJYFTAByBrgFDmndGdWKtxIHrAmOeNnzgUQEQf4EULDTJWKiThn7b9rlYpQV0VJrGNPKApwVAi8QtpJsDvAoMav4KUAdOOOBugNXArFaWekBCoFoasJ6jrZCMyE5P6r1ho7SOMNl5m2b8WM8Qm0PQVUkzNGy37hRgVJOXlWPAEtltUwpw88SBXeyaXalY4y8rTmPTOij1ku9HwJTADDkNGiUmvQzSD/BrgLXA78Bu4GAfwFvAOuBK4DRgP/A58F0PmKoAlTRNz9L2j8jG/VXXZYdXAE8GBnoLuA9YD2wALhCYVer/XpPtAd4AjgAPSQHWs0TAZo1nbdpiqen9SR/4iYBNR8B1wNM5WpiR3fYifwBLvXkSU98CvAMcAlZKmf8C3os3OKMAND2AtlobzVCOkwcVS4aByTx7SzLcXaTyMPOXIgU1zeKWAHfKTEbyDmdi3I2dxFGA80zftLbZ/YY0+wvwDXBA469VOTXgEJrAgIqVC4FxLWIgD7jvuy1vWW7al3q/Vl4A3pVnaHh2C3CRvMhGA34gY/HLpO16lnuMegjbPxRs83Zp6HFgnyaKDb+oq/4F8BRwGfCenpvOGHO/Qn1U1vZs+weBfsdpNgFPyBuNmTMTSWMrpf2WKQeBu1Wy5t6lcVq9Ak+Nh0gE6EWPKbpIdzvwoQF7xNvuhtxk5BUnn2oH3Lgzpu81mWOjjMabXvC51Hs2Al4Cvuwz8jqZ1G6+ojGtwq6VGQ2XAe4YYqzBNnr9bfn1WUcx5wn+VU/bbeDGIkoSZdBVxwnqwLle/2OGRw8vgI//FXjT4yLnACvyCFcI+Cp3PQJuNu1dscJdsvOhjPd9m44LSgK8bszEscQN3k4UAm9r1V1gjaeJSXGIuOTloYgOHFLgsmOuMArsCXjHtK/z+g4sMGhnx1PAYTM/wOl5XD/rcGJetjK1wKCdDIo1Ng39WF4mAEW6ls2Yg4Nn5/0QrLzSUAyYMrylk0ErMgmV26qquR9aWb0I2o5Fddd4uH4r61Xa5rQf9PjL+kUCvgw428uxfFsU8rPyGYm2r+Wd9MUAPhLw24Ua98FXTER8O0A979ViZvq44SP/v0TvO6XcYs6QA7vbHFBXqs6MbaOf1GyLzP+kwRyHuV6Aq8Z1lZUpgRpVfZPh5xGwVxovfaVKDfhtSvwMmMj6iFzYbJ/8ZFi7Oike73OSl7UjzX7vgigcH/babgWulussKzXtVhu4X2kKa8tfKY2xsiytDYXkR81/p4VngDsMH0/EZVpeaai9YajyDLAVuCeAY4up17McSC/AI+AT4Dn9HzDtm4EH5BFimUDbK4MGQF0Hc5sW7d8Dnge+zqEVcxmJUEIo5Z9fIDom3fs+cGbGoNuBHYFo67KwlwA3yDR8TzUNfJyxA3jM8Sgw0QvwIYXkFUoxPAucn5OU3xvQ5GpFxqzs1Uey90MFLjbWgc4FHgeubG4hd5mkTT9i8+BbgZ3AhMwoCSU59RvpuYl+mF5XLuwmZVj7lT26LOwEfgyk6gjkeebwltV4YjTmvkZcBdwGXOzx+SgH8A5FxkEFI6vROKDxioma485U1slt9Woqx6X1urmZR0otX6774qBMqqbnJ4HPlJL4We/aTzCJl+DvGXhHJ72maGgPZxzIunYKPg505mFCcYByW/DjwISd9CTF3y5ZYJBFgc9+mbN3hjlHX5OZNBbpatavdE3QqRi6PXdhmPUSlInZpjhwdassItjIs+9pzVcTrqoDPsvfn+SOBjK21f94F6rebSzxeMvcxyv+j/Inod3OhuTfdJoAAAAASUVORK5CYII=','Grass':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAADYUlEQVR42u2ZO2hUQRSGv33lbRKN7wcIiY1iYWVha2claBG0ECRY+MDORyy0EREbwcZGsNFKwUK0tLExhUViJT4RXTS+k9WY3T02/yXDMJu9u8lec8EDlzv3nLlz/zn3zHnMZMxsHZDRVQG6AQOyuqqSJUVZp10RlipQAMpACSjmgbw6/NH1Tc/RZMoJA8857bLDa1e7HYHuB2aAt8Bv/j2VA7xIsUT3jJkBrAfekyKK7GmalFEWWC3jTx3wXq3c1AFPHWjfZ/4HHoPuLgbwTMIBZtzxyanSeAcwmbbFOQ60KUo3S5ko5JMQ+HPAGoX04gLGMRd4EnRGGV4JeJ4WG9/rpKYAL5YS8Il5ZJeBHifT+zhP32dJA2+vwd/mpM7USZ0fAX1JAv+g+56A7LxAt0vbpRpjHAK2xo0riwH8miqUVTW0uR1YofYP4E2NcUb1Z/JxvNxieJV9QJcW3hdPdgrYpKBT0QR31xhnrVNfkgTwPgWVX8AnTzYi0FWB7q0xxkugUxZQTMLGJwWsrCrqnSMbBjboG1EB/DMwxnWZUk7v72g18MOyyVpF7pD+BMB33ZcFxtnveJJC3I8vxFQuOO0CMOvJt8ibuF7indfnKrDcG6flAajbMYFMAPhGB3SvUtl7Xp+jnvnMtlrjT+Ql3H2PTq/PGuZ2n15LSccc+VMt6FwzimxW44PAgNpVaeqb16dNshm5y4eefIMm1uXwiq3U+FlFQZMZRDm9/9FOmUevJnbEkV3UxLOBfL1lwE8EwnI+UNUMqE8JuO3JDjoTzjh/7lUrga/07DIyuTGP90P8aeC4N/EoOk4razRgCrgTv5wwGzSzHjMjxjVmYSoF+v6S7JLHnzCzn2Y2a2ZlM6uqbzEmBsysIY0PKWEK0UyAVxL/tMO7ojQXabjA3FZ2pZHf3gjwG/Pk3KFs7lPAk4wAXxV0Clq8Bb0/2yjwuPsqO+eRhSLeZ+Ck83zTS7Jy+m5Bf+ZWK0q34TryUCq6y3s+4PXLy2XmpPHHzZhKPY2P1knu4+xM5erw7jcDvF7F0aPI2B+ocv4E8nCfHihArXUyxQ4n1Z1qeFfIzDbrw6k6lcjKDaXyRKJCSk8kck6lkirgAyS7h7howMuNlExLCfgUc6dvS/FMKO8ptityh6SR/gKeoVDS5Au0kgAAAABJRU5ErkJggg==','Poison':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAD6ElEQVR42tWZy24URxSGv55uj409wQRzEyYJ4rKIkJAQC4gQUgAREFGWbLKO8hTkHfICWcKKJUjsuCgBRGLYISWKrCywcgHEJR6YsaensuAvcijaM2VPjeQ5Uk9XV9fl71On/nNOTeacm+WNjANdoAV0gJrqc5XHeF+WAQe8AiaAUu0K9enq/bKp8+LLS+rX0NxWSo0xpitT+4VCDx5wDagLRKbn8LLiNHiuD3cq+0nQ2B0Bz0zfXO+WdG9UKKerPsvAaymogQabUEUTeMH6ln0eo9XgegcN8LtWmJpMJGN0pCDYgKMiNf9TDknjV4YEPPNqT63tF2KXuu4t4BmwM6XGiwp+HUT+BTZIGU51E8CMmGsywRxdjGNJAfyhODY3S+rBd1T+LcE8DuNUBjWXu8CeoK5lJprUtT+V7dcSaPs+cECbvGPqvwMuaGnb+pAWcBq4M/AOdc59qsF/jezTNjacqdyWy/cyD+xV+Q9gh96XFau7qPnngJMR888CCzVLMX3kiWGLPGAkC/qpAQ2w23jlqnkawEbghDZ3PLVEyKKYoUpKU34EbKlosx34J2KehtnQUcB7NZ4HpjwNVUSGLeCltPlRj3G2AzdMGGsZJ5SFFBqfDdr+CfwIXJO5NIDpyJU7JbMqgJv62OsVJrIlNlZZDYfeBo4D5wYkhhO6fwFcCt7lKTReN14xA74cQvzxTY9905PHe7HKZd0/MC48tYQaHo8BnvUBfl4bqmU26FJC0IvBc7NP+/KtoUeIdx61wJ0nSwwCSkzG42HbsSGZSTe1A/Ku3i9lSjvPhg18XCYyNaTMxsWwyWqBPwns0SUEbOOlYgVPumbgMwHwqwmB3wrsPU8F/HFF3VcJgX++QgoYvUwryYfB8/dDsO8fgucN/Vgohse7QeLwLXBQtnhmQMA/a8PvC+pfx5B/tw8NzQFHzapMAsfUt8mbA8nnShhijy/GpQx/KuyC7OheChv/TEcLITXm+ohp4GOdncz3GOcvAdyojy6NP/DjlSb8TcIqUwLfWYFzM33ADiUVVRw9bWKc3Jhp3bRbikgjVx2PTwE/SbP+zKQdgC8URVqK+yWIKl8FmU/TZFDRB0ZFkEathbo8ZW4yWjwCfC0tHw7aTiqDOp4yMlurbAX+BraZIOwi7565tyNC6BjppASO2IWAHcqA4pL9eVBLCHyXYhoLenOgqd0J5ilTA/cm86gizm7qXdLswyU2GX+28kCm0QLOpo4RCnFnQXo5NKS4PbemUjI60vHA64EjWe/ydnN25c0+GQHQE9bGX5qdv43//6HIDT+vJVVzFeFxDJNlwRiZMZFlDz5zzjGK8h9G4ullirW7dQAAAABJRU5ErkJggg==','Rock':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAF80lEQVR42tWZSYgdVRSGv7pVr4ekY4xoEkUJbSIdNWoUXbgSRQiCIi4EN4LigANORKEdogtFRRASNGrjQomgoiKIG6Mo4sKIE8QZFBKHqJjuRNOd7jd01XWR/+JJUVVv6HQwB4r3XtV9Vf895z9jRd774wEHJEDEAYl0ZEBK7+K7XB/lfmc6vK6lOiYi7z3AyQLvdWHWPNgbAG6OwH0BuCrwacGzW8B4ApykXUUCvAxomt0GrUclwF2Xm/Bd/t8BDWAS2B9OJgKWaMEAMK2FQfNea8oeFHUAwldQxxXQw15z0nIE9AEzGF7HwEJdmDRg86CLbuxzpi3aVFah7bRCEZlAx1LqQADujCPWgEFp2dKkE4eKC44otyYyGnQdUiw1G0yARWHziR7yt0Dv1u+qaHIUMAUsMGsiYC8wJK1URZVprUvE2TIFeWEJ0rBrEx3IIVu5hxVFgSmBzOTItwMnAot186SAUpm5bwqMAw/nzpeFzriIhoHjIQw2K6JHkAEDchS4RBpsFw6zHJBh4AZgjwm/RaAt7ZyYMeNKAn9ZQgjcPA54pg1oy23rB8Fq5wDPd8h3n7vfQX9w5sbWzDX9HhS/h4AngCt1rVt5W1RrACPAy2bztYIwOSsmpJZaiVkUlWi4oTCZiiaPAxfren8PwPuAKwTmNOAM4ALgkxDq5GtB0yGXOBueXZuMFUnLsW62wYDuVdYBL+r+24EXgA+AW/WsQWPlrMxZO0m3Ts74NHCZwpmNML3IqcCrSnqJrDAFPKcw29cOmyvZUQuoiybLgEeBy3V9gVk71CPwGFgNPKWk0gI+1rnNOhc4n5h8ExJRIfD9MtliaWRUHJwPOR94Td+/F8fPBsaApVVadwX1yCI5hBOn14l39R7K2k5kGHgDOAb4SVZeBdwj67pOqZJJ07uAFbnEM19yuhz2V1OlrqiKWklJYTMDHK0NHA6JpPkTBDZk8t/0O9WGspBlXUkUcSYcHk7pNxtZWKU4l2vN/m/iuwmHR4SU9ZB1OUh6mHC0CrTcNHV7R3G8SL6bx02kBc8ilK9zpcrnwJZ5Ah6bqvChuVClyIxrgY3Ak/NIlweAbaoYkbbjbuJ4XmrAmfo+pli6/hA79n3Ap8odkaFQGJG0jeNVMiKn3aJ+cS5iq8o7gXeBX5SErDTLQqLrgkoXykJ/qSR9UHVFt9KU4wVNbwX+kaZXVjhtV8DtIGeNPhM1uK+L991Gmz59jgLviYpO5881RV/WbQLK5BQpcDXwlbSxVlQJje+kaueNcuDZNhbwpmy+DXgF+FO0Ce3hGt3nQ4094rlo/DrgS9URIwZE0MpmYFNu9JCXujH/qByxqXv2a+Or9LkduMVM1HoGvgO4GXhfRT65cVqiMLmpwrQD+s/9wDvAPm1yXBboAy4CdupZQ7pe7xa4N6EnAf4A7sil3dBW9atbGtOsxVeEvK3qWVu5MV9Dtfj1ypz7tO7Y0jrYez8svi6Vd9uRV6BDZMCuV2eyE/gC+JH/5uceuAa4V5rsVyJ5BHjLgG2o41nJgZcK/bruxPnM4AhKDA3GHmAiKajFyXm1N4V9JK0+K8eNtNmvgY+Ab4A3tcm7BOhu4DPgFOAsNd/n6ZhWttwg69Y77jyMxpebeBo0Y/vRQJFZ9aUv6eGugGY/qJvZLQ2ulrb2ilbhfjuAS4EJY+HBnKMXarzXdzp7gZuk5axkbrJYkWKt6VeXCMAs8C1wlSiVKMrUOq2hkoIBvP2eHzMH7iXS0rVmcBlkmcDEhmItM5ucAn4GHpOveDNd6LgMSdpMa+0GMECsKW800Sb0jVO5oWVqEldd55bIcXtqG5MeaGLLXevQ9u1Ei4Pf/8ya/nY58Lu4vKvXsUdiTBjao6zNjJyc086YkhMzD7TAI2OVcZ2zr23a0SM24TgOwBva9aQ+G8a0ScHgPStJYpGpRaKSMBvq+5pRQNXrwrC+JUzTmHdAQ/Lo/WZumFU4sK/whUPRsGcF5UJm8C0JoGbM4qbSe8tElNo8A4/bNM+hrgkF2WRIQEfkXOVfC2TMRCBYk9MAAAAASUVORK5CYII=','Dark':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAC8UlEQVR42u2Zv2sUQRTHP3u/YuJhEIJNUggiKFaCoGCrmCKNcIWFlhYGsRIRxMqI+AcogoWNCEE7tbASiYWNpSm0ifijUBEhP87c3d6zeYvDZmd3dveO24X7wnAzOzcz33379r35znoicgjoABvAFFAFBOgDFWCbnRCjXtGSFX6oXY34TxvYB/zW+p+akp4Gmkre1+Ip+YbW0XYYNaPuDYF4XdddN9rUgEm9Ew9Yo9iYNR/zJrC3BKQBvgVuWlFL/6A82B0Q71t8t6j4Ts5oMCpUy0p8V0DcDxolgZTV4oyJj4LzOKoU2VVWhpioZjVarAya+GnguG4PBLg1QNK3ga9aP6rFISiKzInIfhEhpoiI9PW3I/+xkDAurrREZFOiETduRkScLL4Y2mvXjb7nwM8MVn4LPFXhEoXzg3CVe3EZzNL/wFBRjyP67yes+SiJlCcicyoo1hIIojJOQlsEzzLG19C1FWxFDUzq9Y4qLBM95WNTUzPArySLnwi1Jxz3NR1Dgk1ZNOR2BGkMiXgwj6scyRgpAkJbEZrSNAIWDVtJWnvYCaifsz8z8Q8Z5+3ob9Ny3HBAn0bU+j19Sqt5iL9zIDlvcRVfjzv+RvRfUN/3La5SBT7mdZUvIWuEcTPi2hVdvAlcj+i/HHP4g+VmU2fOliQjatwbEXkdk4nbMfOdScqcrim/qxPaUvTdFKn+iTGunzXluySgIGGsq6tMWGJ2zcHtDse8dH3jnCcOTgnITBhXLbG3AXSBTw7zrMZk5wpw1l0yu7lKUO5k9PeTDuOuOXJI5eNmueFA4oWInBKRJXHDUor1MxNHRC5KPvSMeivl2s778Sg81JfofQ7B+0rneDaK44ljuvjLFGOWdcx8Ec5VFpSMB1xSa7aBz6qSFo3+c4NY0DWOFwmp4vj4CG6QxKtltnh17CrDRzcgbvt6XFTUA+KNGP1XNEyb+m5Dye9RDVgzDnQq7PxW34tR6Flu3nfoCwzcCbbWnoiUMhz+A9xuKwAp+U8qAAAAAElFTkSuQmCC','Ground':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAD4ElEQVR42u2ZwW9UVRTGf+/NTFtkqAWpJrIQEhUTgwmJCRs1Loxx4crI3shOty6MC407E/4AJBI3xsiCsHHBhsSgK9BEFl2YiEETsJZC2xlaZobO9HPhN+X6KPPe67xpeQknebmTd9+997vnnnvOd85EkgD2Ax2gC0wC8gNQ8dOXbtC3xnASp8yx6vUiYBdwBxgDrlb9wbgnEND0O3lA7DYETgB+WFEK8FWDrfn3LEAkaT9w1+Cu83DLhDfRjIEq0CoBaIB2/4T6wKuUTGLvYGeJMK9rnOBClkG62EQqGQf85W93+E5EwL5tAL5GTtueNugesGcbL3McmkqaHLXLJGifeBguZ5pUHFGx1sNAtC2mklXjp4FlRy5MD+ICQNwC/rRz+CfPwDw2Pgl8bfteAt4bEvTjjoQTPvX6qIADvF/gkTes6cdsigujsPEs8hVwJueY68CiTzCX6UWSXgBu5N3xAJYXjfhyjgF344Im+y6IwBe2wo8XqfHbbndtAbVtVwu08VEDvl/tZZRHwDeQU8C5sgA/bp/cAY4Bb/kOLQIfFLlQJOkgMD+kV/kBOOwbP75Bf8/RsQn8DLwxrFcZRuOfuVTQBo6Ye4wPYJd9vvO6NzILfLiVGr8EHNogye4O4D4t10WqQb2kZsa5AvwOvDoKjR83KWoDL3twNQdh25Hor7mtA095zoY3+GkKll5Wjd/cgmynx72qWcd34ckHfFsDVuOMR6MRg5bbhu9DNyUby+QO68BLtu2QBfaCRYdJwyo2oxVgxt7p6aL8+Iw9RwR8YtOKEhvp/1YK7Q0TiZZTt4+B3cArXisDiZYOStojiZzPTkk/Sbopqat7siap5zYpHbdLks5Kqm9i3QlJqRqfcSHo5AZ9K3Zhe33Uc0GhKHYZYzX4fgG4BrwNTAHv2B0m5Uvgil3kg2OCNT41YIdzfm5JupzhFH6U1JK07FaSvpU0njL2sqQFn8aSpFMD1gBJz6UA7z/XbBYrPvITGca8mdL/haQ7nnvOppfFRHMBR9K0pHPWYtub+FXSaznt9BdrteGT/Cbn3coNPPn8Jum2pFlJVyV9lKLdeWt3UdIVSUc36RRA0rOSJjcJHEnP20M0rMVFSeeD/ot+97f7v9+kF/sf8EjSAfvl5QKi4DHgc3OT3fYkLYfwFwuKtJNAM5L0jLP8VoFh/ABwFvgDeLdgirAOfJ+JVKck6WYdWI7t0GslypPX/wNay1sp3WaZDoueddPXMsh8P2upGPxel9E6AXOsJFhknKCkyWR4LGCBsRlg5PdNt8kCadVtFLxTQJnbnnuK/2rzN/oZUCkLQv8CNqpXIyieFz4AAAAASUVORK5CYII=','Psychic':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAAC1klEQVR42tWZyY4NURjHfzXdoW/fDmIMnWBDgo6dDW9hZ2ljYydhzSNY8wyegY0dCyEihgTppCV0626qr1t1LO530iel5knVPzm5t4Zz6n+++uaylFIXgV/AHmADIftw5ByAJb9h5B4lxx4wkGNbxhYwAWZyfSbXTbj8C72mA/wBhnJ+U7j6LuADy8CKLPya7uK0bMh3gbmcfEn38Qk4jrzOQKTeF7gY+hv0iLiNYYzve0Q81MQt+gVHE1c9I75Xl8TXgOstEh9rCw0rLLKtFxIBtKF6tulViuKVeKKR6JwZYRXwomnjdEtMfABcMHcfg8sNElf6weOCE+8VeUADsMqqihM5DiraSXlFL7PjyEaSDPJh14wzazMat5uUeFHyZl4zS7lvp2uq8tn4P0jZ3NeuET8jVUmQQnoGnG86ySqDAfBG5w0R0hvAUsb8TSnrnldJysv620sl5vyQElEL7IrYwnIbqlIF05hnTtrS8cq5dExkfdJ14km+/23XiW/E2NQcuNuWVymLY8BP8UaBGKZX1qu0XXMe+F8BqDs9ioZwQ0YjcBtY8x2wyn6j8rEY5WrdxOvU8W/A4YivHgAnpbCedlVVpgm+WpUJ63WXbmmtimGGgOZdkfhT4DuLZvtyTLYYF/J3gI/As6pVfh4dvyOFgf6ioMc14KDRKRjmWGvCokF/1VgnlDR3HbifpwKzlFLnMnKFXTGwpE8eFov+elA200tQu5WEa6eAL1lNzw9SFLjRXCFifKMU0vOMSomYtZdI/kKi8vjxs5GHOwXtwpdNJem7YxDWvUefHE2qvAHIvG9dEqOhDC8iMXNjo4iEtWrpEYqxbhcIUF7Z0u1EyrWbLPqGU+AocEhe+a2683i3Zl/+qIX8aqTdoUe/oPqa1voYVrzWI+K7OgAdEbfkyu9YrFy7KE9+Ta9gx72+jIKYhFiAEUH1HGV4ENvwQL9lbFlKKfqIv4sdqGjaf2QpAAAAAElFTkSuQmCC','Flying':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAuCAYAAABXuSs3AAADTklEQVR42u2aTU/UUBSGn34MoigGUAPBDyTqEAIJLogbWePOtf+AuNHEnSv/gRsXLk00RkmMS41xZ0KIRP0BipqIoKh8fzgM7XXBKV6baZnblimT+CadaZN723fOPec959yOpZTqBBTgs4VGYBUoyLUPWIAn57ZcB1DEw8IM+nhb42UBZTkWXWC/PNwDPsfc8IR2/oXao0t+yDyApZQ6I8QnqQ8cA2ZtuShTP7CDDwfYqCPizjb7eoStHfUCD8AFNvcI8atAERgGWoAmYAY4GxrnB8Tzxk2gVwgfEUMGuv0xKjhdkUKVE+lPQLskPYAloFmsugQ8iZroVpn90uAS0ANcBPqAbrGmVSELN2tWbYlTFVecfXoXCN8HTgOD8jDHYO6jnQa4CWqJOLwG+oF9Ce/rA2PAlZgxhayDc1l8VXc/y5D0B2Boh3FlMtLwl8AKcDBkCCtGh70I3y1W+9AsLH5BNNcoZYdwO0kCSoMJsTQJ/XkGOJ640kqBYoI5m8AsMJqUdFqLPwUaDMZvSGc1Coyk9c80xPurJL4JvAFeAG8juqdpaWSGakG8K0I5lkXWxoD30g52AKeAy5LiB4E2CbQS8N2EdFrijtY86zgEnJcjsLjSmm9PUxZLiHfXKjinhYCq0jh2BTksA1+B1lqpyogss0n9YYvlPQnSEvAOOJkmOG2Rpakq5/QZqkmQ+h0hvAIczaRjNsSAJm/VbvCsi6LcyYJ00uAc0Ku0CliUBDMl35OiLKtSNWYCSyl1DlgzcBUVUfnNCdEJaQjagANac9Aoc1YTZtwA7cC3pHJYSb9b5eiJKIzWgV8pSSf28fGYgqksK7cmQRhsVv6WlXguSYs8fLw3gnTgOg1yzxLwA1iIWIGaEr+mdeMBSsDd0MrNSIc+DzzcrQ7chHh/SEnWgVfA9Tz2NUx8vLOC7A3ntYtkQrwYUomOPDmbENf7ymfkDBMfPyyWngIe5MjZN7W4I1p9C3icI3HPlPgKcAO4l7OXWKau0sLegHFw8p94RqoyB/ysI87br1KaROocKUvH9zDp3qBvcEUtClJ7LAl5pW09FOTcZ+v1uac1FPr2Qzgbq0qWCrmnz7/v6i2t1rf5+/8BR7guBC2jpZSqSx//A6bywIMclRQwAAAAAElFTkSuQmCC'};
+ const moveColors={'Normal':'#a7a7a2','Fire':'#ed2929','Water':'#287ce8','Electric':'#f2b900','Grass':'#37a95c','Ice':'#39c5e8','Fighting':'#ed7a00','Poison':'#963fc7','Ground':'#9a5527','Flying':'#8c91c8','Psychic':'#e83e83','Bug':'#8ba83d','Rock':'#b49a54','Ghost':'#754277','Dragon':'#5867d8','Dark':'#5b5661','Steel':'#89939d','Fairy':'#d77da9'};
+ const itemAliases={'agua-mistica':'mystic-water','banda-aguante':'focus-sash','baya-acardo':'occa-berry','baya-caoca':'passho-berry','baya-pomaro':'kee-berry','baya-zidra':'sitrus-berry','cameruptita':'cameruptite','charizardita-y':'charizardite-y','casco-dentado':'rocky-helmet','chaleco-asalto':'assault-vest','cinta-eleccion':'choice-band','floettite':'floettite','froslassite':'froslassite','gafas-eleccion':'choice-specs','gengarita':'gengarite','glimmoranite':'glimmoranite','hierba-blanca':'white-herb','metagrossita':'metagrossite','pan-uelo-eleccion':'choice-scarf','panuelo-eleccion':'choice-scarf','pañuelo-elección':'choice-scarf','pluma-feerica':'pixie-plume','raichunite-y':'raichunite-y','refleluz':'light-clay','restos':'leftovers','salamencita':'salamencite','semilla-hierba':'grassy-seed','semilla-psique':'psychic-seed','staraptite':'staraptite','tatsugirinite':'tatsugirinite','tyranitarita':'tyranitarite','venusaurita':'venusaurite','vidasfera':'life-orb','pa-uelo-eleccion':'choice-scarf','pañuelo-eleccion':'choice-scarf'};
+ const mons=t.mons||[];
+ const cards=mons.map((m,i)=>{
+  const d=info(m.appName)||info(m.name)||info(String(m.appName||m.name||'').replace(/[-_](?:Mega|Alola|Droopy|Curly|Stretchy|F|M)$/ig,''));const types=(d?.types||[]).filter(Boolean);const mega=/ite$/i.test(m.item||'')||/mega/i.test(m.name||'');
+  return `<article class="team-overview-card ${mega?'has-mega':''}"><div class="team-overview-main"><div class="team-overview-art"><img data-overview-sprite="${i}" alt="${esc(m.name)}"><div class="team-overview-types">${types.map(tp=>{const typeKey=typeAliases[tp]||tp;const typeName=Object.keys(typeAliases).find(k=>typeAliases[k]===typeKey)||tp;const typeColor=moveColors[typeKey]||'#777';return `<span class="type-chip" title="${esc(typeName)}" style="--type-color:${typeColor}"><span class="type-symbol">${`<img src="${typeIconData[typeKey]||typeIconData.Normal}" alt="" loading="lazy" decoding="async">`}</span><span>${esc(typeName)}</span></span>`}).join('')}</div></div><div class="team-overview-info"><div class="team-overview-moves">${(m.moves||[]).map(move=>{const mt=moveTypes[move]||'Normal';return `<div class="team-overview-move" style="--move-color:${moveColors[mt]||moveColors.Normal}">${esc(move)}</div>`}).join('')}</div><div class="team-overview-meta"><span>${esc(m.ability||'Habilidad no indicada')}</span><span>${esc(m.nature||'Naturaleza no indicada')}</span></div><div class="team-overview-ev">${esc(m.spread||'EV no indicados')}</div><div class="team-overview-item"><img data-overview-item="${i}" alt=""><span>${esc(m.item||'Sin objeto')}</span></div></div></div><div class="team-overview-name">${esc(m.name)}</div></article>`;
+ }).join('');
+ host.innerHTML=`<div class="team-full-shell"><div class="team-full-top"><button type="button" class="team-back" id="backCatalog">← Volver a equipos</button><div class="team-full-heading"><h2>${esc(t.player)}</h2><span>${esc(t.event||'Equipo personalizado')} · ${esc(t.regulation||'Pokémon Champions')}</span></div><button type="button" class="primary" id="detailUseTeam">Usar como equipo rival</button></div><div class="team-detail-tabs" role="tablist"><button type="button" class="team-detail-tab active" data-detail-tab="roster">Equipo</button><button type="button" class="team-detail-tab" data-detail-tab="paste">PokéPaste</button></div><section class="team-detail-pane" id="teamRosterPane"><div class="team-detail-intro">Los seis Pokémon del equipo, con sus movimientos, tipos, habilidad, naturaleza, EV y objeto.</div><div class="team-overview-grid">${cards}</div></section><section class="team-detail-pane" id="teamPastePane" hidden><div class="paste-head"><div><h3>PokéPaste para Pokémon Showdown</h3><p>Texto del equipo completo, listo para copiar y pegar en Showdown.</p></div><button type="button" class="primary" id="copyTeamPaste">Copiar PokéPaste</button></div><textarea id="teamPasteText" class="team-paste-text" spellcheck="false" readonly></textarea><div class="paste-feedback" id="pasteFeedback" aria-live="polite">Incluye los seis Pokémon y los datos disponibles en el equipo.</div></section><div class="team-detail-footer"><button type="button" class="team-back" id="backCatalogBottom">← Volver a equipos</button></div></div>`;
+ host.querySelectorAll('[data-overview-sprite]').forEach((img,i)=>setOverviewSprite(img,mons[i]));
+ host.querySelectorAll('[data-overview-item]').forEach((img,i)=>setOverviewItemSprite(img,mons[i].item||''));
+ const paste=buildTeamPokepaste(t);$('teamPasteText').value=paste;$('detailUseTeam').addEventListener('click',()=>loadLocalTeamToAnalyzer(id));
+ const close=()=>{host.hidden=true;host.classList.remove('team-detail-fullscreen');host.innerHTML='';document.body.classList.remove('team-detail-open')};
+ $('backCatalog').addEventListener('click',close);$('backCatalogBottom').addEventListener('click',close);
+ host.querySelectorAll('[data-detail-tab]').forEach(btn=>btn.addEventListener('click',()=>{host.querySelectorAll('[data-detail-tab]').forEach(b=>b.classList.toggle('active',b===btn));$('teamRosterPane').hidden=btn.dataset.detailTab!=='roster';$('teamPastePane').hidden=btn.dataset.detailTab!=='paste'}));
+ $('copyTeamPaste').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(paste);$('pasteFeedback').textContent='¡PokéPaste copiado! Ya puedes pegarlo en Pokémon Showdown.'}catch(e){const area=$('teamPasteText');area.focus();area.select();try{document.execCommand('copy');$('pasteFeedback').textContent='¡PokéPaste copiado! Ya puedes pegarlo en Pokémon Showdown.'}catch(_){$('pasteFeedback').textContent='Selecciona el texto y cópialo manualmente.'}}});
+ host.scrollTop=0;window.scrollTo(0,0)
+}
+function parseShowdownBulk(text){const chunks=String(text||'').replace(/\r/g,'').split(/\n\s*\n+/).map(x=>x.trim()).filter(Boolean);const monSets=[];for(const chunk of chunks){const lines=chunk.split('\n').map(x=>x.trim()).filter(Boolean);if(lines.length<2||!/^Ability\s*:/i.test(lines.slice(1).join('\n'))&&!lines.some(x=>/^Ability\s*:/i.test(x)))continue;let header=lines[0],name=header,item='No publicado';if(header.includes('@')){const parts=header.split('@');name=parts[0].trim();item=parts.slice(1).join('@').trim()||'No publicado'}else{name=header.trim()}const abilityLine=lines.find(x=>/^Ability\s*:/i.test(x));const levelLine=lines.find(x=>/^Level\s*:/i.test(x));const evLine=lines.find(x=>/^EVs?\s*:/i.test(x));const natureLine=lines.find(x=>/\bNature$/i.test(x));const moves=lines.filter(x=>/^[-•]\s*/.test(x)).map(x=>x.replace(/^[-•]\s*/,''));if(!name||!moves.length)continue;let appName=name.replace(/-Mega(?:-[XYZ])?$/i,'').replace(/-Eternal$/i,'').replace(/-Mega$/i,'').replace(/-Alola$/i,'').replace(/-Hisui$/i,'').replace(/-F$/i,'').replace(/-M$/i,'');monSets.push({name,appName,item,ability:abilityLine?abilityLine.replace(/^Ability\s*:\s*/i,'').trim():'No publicado',level:levelLine?levelLine.replace(/^Level\s*:\s*/i,'').trim():'50',spread:evLine?evLine.replace(/^EVs?\s*:\s*/i,'').trim():'No publicado',nature:natureLine?natureLine.replace(/\s+Nature$/i,'').trim():'No publicado',moves,note:'Set conservado tal como fue pegado.'})}const teams=[];for(let i=0;i+5<monSets.length;i+=6){const mons=monSets.slice(i,i+6);const sig=mons.map(m=>[m.name,m.item,m.ability,m.nature,m.spread,...m.moves].join('|')).join('||');teams.push({id:'paste-'+hashString(sig),player:`Equipo importado ${String(teams.length+1).padStart(3,'0')}`,position:'Sin puesto indicado',event:'Equipo pegado · Reglamento M-D',source:'Pegado por usuario',regulation:'M-D',signature:sig,mons})}return {teams,monCount:monSets.length,ignored:chunks.length-monSets.length,remainder:monSets.length%6}}
+function hashString(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(16)}
+function importPastedTeams(){const raw=$('bulkTeamPaste').value;if(!raw.trim()){$('bulkImportStatus').textContent='Pega primero los equipos en formato Showdown.';return}const parsed=parseShowdownBulk(raw);if(!parsed.teams.length){$('bulkImportStatus').textContent='No he encontrado seis Pokémon completos. Comprueba que cada set tenga Ability y al menos un movimiento.';return}let existing=[];try{existing=JSON.parse(localStorage.getItem(PASTED_META_KEY)||'[]')}catch(e){}const signatures=new Set(existing.map(t=>t.signature||t.mons.map(m=>[m.name,m.item,m.ability,m.nature,m.spread,...m.moves].join('|')).join('||')));const baseKeys=new Set(localMetaTeams.map(t=>t.signature||t.mons.map(m=>[m.name,m.item,m.ability,m.nature,m.spread,...m.moves].join('|')).join('||')));const seen=new Set([...signatures,...baseKeys]);const fresh=[];for(const t of parsed.teams){if(!seen.has(t.signature)){fresh.push(t);seen.add(t.signature)}}const merged=[...existing,...fresh];try{localStorage.setItem(PASTED_META_KEY,JSON.stringify(merged));localMetaTeams=mergeMetaTeamLists(localMetaTeams,fresh);publishBattleAnalystCatalog();catalogPage=1;renderLocalCatalog();$('bulkImportStatus').textContent=`Importados ${fresh.length} equipo(s) nuevo(s) de ${parsed.teams.length} detectados. ${parsed.remainder?`Quedaron ${parsed.remainder} Pokémon sueltos al final; no forman un equipo completo.`:''} ${parsed.ignored?`${parsed.ignored} bloque(s) de texto no reconocidos.`:''}`;$('bulkTeamPaste').value=''}catch(e){$('bulkImportStatus').textContent='No se pudo guardar todo: el navegador puede haber alcanzado su límite de almacenamiento. Exporta el catálogo y vuelve a intentarlo.'}}
+function exportLocalTeams(){const data=localMetaTeams;const blob=new Blob([JSON.stringify({regulation:'M-D',exportedAt:new Date().toISOString(),teams:data},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='pokemon-champions-equipos-md.json';a.click();URL.revokeObjectURL(url);$('bulkImportStatus').textContent=`Catálogo exportado: ${data.length} equipos.`}
+
+function removeMetaAnalyzerCtas(){
+ const panel=$('panelMeta');if(!panel)return;
+ const re=/prepare\s*(the\s*)?(your\s*)?(match|matchup)|prepara(r)?\s*(tu\s*)?(match|matchup|enfrentamiento)|analiza(r)?\s*(tu\s*)?equipo/i;
+ panel.querySelectorAll('button,a,[role="button"],h1,h2,h3,h4,summary,.cta,.actions,.notice').forEach(el=>{
+   const label=(el.innerText||el.textContent||'').replace(/\s+/g,' ').trim();
+   if(!label||label.length>220||!re.test(label))return;
+   let target=el;
+   if(el.matches('button,a,[role="button"]')) target=el.closest('.actions,.cta,.panel-soft,section,article')||el;
+   else if(el.matches('h1,h2,h3,h4,summary')) target=el.closest('.actions,.cta,.panel-soft,section,article')||el;
+   if(target!==panel && !target.querySelector?.('#localTeamList,.local-team')) target.remove();
+ });
+ // Reaplica la limpieza si el detalle de un equipo se vuelve a dibujar dinámicamente.
+}
+
+function getTeamMonList(team){
+ if(!team)return [];
+ const candidates=[team.mons,team.pokemon,team.members,team.slots,team.team,team.roster,team.pokemonTeam];
+ for(const value of candidates)if(Array.isArray(value))return value;
+ if(team.data&&typeof team.data==='object'){
+  for(const key of ['mons','pokemon','members','slots','team','roster'])if(Array.isArray(team.data[key]))return team.data[key];
+ }
+ return [];
+}
+function resolveTeamMonName(mon){
+ if(mon==null)return '';
+ if(typeof mon==='string')return mon.trim();
+ if(typeof mon==='number')return String(mon);
+ const value=mon.name||mon.appName||mon.pokemon||mon.species||mon.pokemonName||mon.displayName||mon.forme||mon.form||mon.id||mon.slug||'';
+ return String(value).trim();
+}
+function syncSlotVisual(select){
+ const slot=select?.closest('.slot');if(!slot)return;
+ const visual=slot.querySelector('.slot-visual');
+ if(visual)visual.innerHTML=select.value?spriteHTML(select.value):'<span class="sprite-placeholder">＋</span>';
+}
+function findSlotOption(select,candidates){
+ const norm=v=>String(v||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9♀♂]+/g,'');
+ const options=[...select.options];
+ for(const candidate of candidates.filter(Boolean)){
+  const direct=options.find(o=>norm(o.value)===norm(candidate)||norm(o.textContent)===norm(candidate));
+  if(direct)return direct;
+  const wanted=info(candidate);
+  if(wanted){
+   const wantedName=norm(wanted.name||candidate);
+   const byDex=options.find(o=>{const data=info(o.value);return data&&(data===wanted||norm(data.name||o.value)===wantedName)});
+   if(byDex)return byDex;
+   // Si la Pokédex reconoce la especie pero falta en la lista de opciones,
+   // añade la opción canónica para no perder ese miembro del equipo.
+   const canonical=String(wanted.name||candidate);
+   const opt=document.createElement('option');opt.value=canonical;opt.textContent=canonical;select.append(opt);return opt;
+  }
+ }
+ return null;
+}
+function setSlotFromTeamMon(select,mon){
+ const raw=resolveTeamMonName(mon);
+ const candidates=[raw,mon?.appName,mon?.name,mon?.pokemon,mon?.species,mon?.pokemonName,mon?.displayName,mon?.form,mon?.forme,mon?.id,mon?.slug];
+ const opt=findSlotOption(select,candidates);
+ if(opt){select.value=opt.value;syncSlotVisual(select);select.dispatchEvent(new Event('change',{bubbles:true}));return true;}
+ select.value='';syncSlotVisual(select);return false;
+}
+function loadLocalTeamToAnalyzer(id){
+ const t=localMetaTeams.find(x=>String(x.id)===String(id));if(!t){$('metaStatus').textContent='No se ha encontrado el equipo seleccionado.';return;}
+ const mons=getTeamMonList(t);
+ if(!mons.length){$('metaStatus').textContent='Este equipo no contiene Pokémon reconocibles.';return;}
+ selectedLocalTeam=t;loadingLocalTeam=true;
+ const slots=[...document.querySelectorAll('#opponentSlots [data-slot]')];
+ slots.forEach((select,i)=>setSlotFromTeamMon(select,mons[i]||null));
+ loadingLocalTeam=false;
+ const loaded=slots.filter(s=>s.value).length;
+ tabs.forEach(([b,p])=>{const active=b==='tabAnalyzer';$(b).setAttribute('aria-selected',String(active));$(p).hidden=!active;$(p).style.display=active?'block':'none';});
+ $('metaStatus').textContent=`Equipo de ${t.player||'Meta Teams'}: ${loaded}/6 Pokémon cargados.`;
+ $('status').textContent=loaded===6?`Equipo rival de ${t.player||'Meta Teams'} cargado. Pulsa «Analizar enfrentamiento».`:`Se han reconocido ${loaded} de ${mons.length} Pokémon. Revisa los espacios vacíos.`;
+ $('report').hidden=true;renderSets();
+ document.getElementById('panelAnalyzer').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function analyze(){const manualOwn=[...document.querySelectorAll('[data-own-slot]')].map(s=>s.value).filter(Boolean);const team=teams[Number($('teamSelect').value)]||teams[0];const own=manualOwn.length?manualOwn.map(n=>({name:n,data:info(n)})).filter(o=>o.data):(team?.mons||[]).filter(m=>m&&m.name&&info(m.name)).map(m=>({name:m.name,data:info(m.name)}));const rivals=[...document.querySelectorAll('[data-slot]')].map(s=>s.value).filter(Boolean).map(n=>({name:n,data:info(n)}));if(!own.length){$('status').textContent='No hay Pokémon reconocibles en el equipo guardado.';return}if(!rivals.length){$('status').textContent='Selecciona al menos un Pokémon rival.';return}const danger=rivals.map(r=>{const vulnerable=own.map(o=>{const incoming=Math.max(...(r.data.types||[]).map(t=>mult(t,o.data.types||[])),0);const outgoing=Math.max(...(o.data.types||[]).map(t=>mult(t,r.data.types||[])),0);const speed=(o.data.stats||[])[5]||0,rspeed=(r.data.stats||[])[5]||0;const score=(outgoing>=2?2:outgoing===1?0.5:0)+(incoming===0?1.5:incoming<1?1:incoming>=4?-2:incoming>=2?-1:0)+(speed>=rspeed?.5:0);return {...o,incoming,outgoing,speed,score,rspeed}}).sort((a,b)=>b.score-a.score);const threatCount=own.filter(o=>Math.max(...(r.data.types||[]).map(t=>mult(t,o.data.types||[])),0)>=2).length;return {...r,vulnerable,threatCount}});const dangerCount=danger.filter(r=>r.threatCount>=3).length;const ownTypeEdges=own.reduce((n,o)=>n+rivals.filter(r=>Math.max(...(o.data.types||[]).map(t=>mult(t,r.data.types||[])),0)>=2).length,0);const rivalTypeEdges=rivals.reduce((n,r)=>n+own.filter(o=>Math.max(...(r.data.types||[]).map(t=>mult(t,o.data.types||[])),0)>=2).length,0);const matchupDelta=ownTypeEdges-rivalTypeEdges;const verdict=matchupDelta>=2?'Favorable':matchupDelta<=-2?'Desfavorable':'Equilibrado';const verdictClass=matchupDelta>=2?'good':matchupDelta<=-2?'danger':'neutral';$('battleRosters').innerHTML=rosterHTML(own,'own')+'<div class="versus-mark">VS</div>'+rosterHTML(rivals,'rival');const summary=$('summary');summary.innerHTML=`<div class="stat verdict ${verdictClass}"><b>${verdict}</b><span>Lectura inicial por efectividad de tipos · ${matchupDelta>0?'+':''}${matchupDelta} cruces favorables netos</span></div><div class="stat danger"><b>${dangerCount}</b><span>Rivales que amenazan a 3 o más Pokémon</span></div><div class="stat good"><b>${own.length} / ${rivals.length}</b><span>Pokémon reconocidos · tu equipo / rival</span></div>`;const host=$('matchups');host.innerHTML='';danger.forEach(r=>{const card=document.createElement('article');card.className='threat';const level=r.threatCount>=3?'high':r.threatCount>=1?'mid':'low';const label=r.threatCount>=3?'Amenaza importante':r.threatCount>=1?'Puede presionar':'Sin ventaja clara por tipos';card.innerHTML=`<div class="threat-top"><div class="threat-identity">${spriteHTML(r.name)}<div><h3>${esc(r.name)}</h3><div class="type-badges">${(r.data.types||[]).map(t=>`<span class="type-badge">${esc(t)}</span>`).join('')}</div></div></div><span class="pill ${level}">${label}</span></div><div class="muted" style="margin-top:7px">Cruces de tipos contra los ${own.length} Pokémon de tu equipo. Los multiplicadores no calculan daño real.</div><div class="rival-matrix">${r.vulnerable.map((o,i)=>{const cl=o.incoming===0?'immune':o.incoming>=2?'bad':'';return `<div class="matrix-cell">${spriteHTML(o.name)}<div><b>${esc(o.name)}</b><small>Ataca ×${o.outgoing} · recibe ×${o.incoming}</small></div><span class="effect ${cl}">${effectLabel(o.incoming)}</span></div>`}).join('')}</div>`;host.append(card)});const warnings=[];danger.filter(r=>r.threatCount>=3).forEach(r=>warnings.push(`El tipo de ${r.name} puede golpear con ventaja por STAB a ${r.threatCount} integrantes de tu equipo.`));const uncovered=danger.filter(r=>r.vulnerable.every(o=>o.outgoing<2));uncovered.forEach(r=>warnings.push(`No aparece una respuesta con ventaja de tipo clara contra ${r.name}; revisa los movimientos concretos en la calculadora.`));if(!warnings.length)warnings.push('No se detectan alertas grandes por tipos con los Pokémon seleccionados. Revisa igualmente los movimientos y sets reales.');$('warnings').innerHTML=warnings.map((w,i)=>{const hit=danger.find(r=>w.includes(r.name));return `<article class="warning visual-warning ${dangerCount===0?'success':' alert-card'}"><div class="warning-art">${hit?spriteHTML(hit.name):'<span class="warning-icon">✓</span>'}</div><div class="warning-copy"><b>${hit?esc(hit.name):'Lectura del enfrentamiento'}</b><span>${esc(w)}</span>${hit?`<small>${(hit.data.types||[]).map(t=>`<em class="type-badge">${esc(t)}</em>`).join('')} · ${hit.threatCount}/${own.length} amenazas por STAB</small>`:''}</div><span class="warning-state">${hit&&hit.threatCount>=3?'PRIORIDAD':'REVISAR'}</span></article>`}).join('');$('report').hidden=false;
+ // Compartir el rival analizado con Team Builder mediante almacenamiento local del mismo sitio.
+ try{
+   const reconContext={
+     source:"PIKATOM Battle Recon",
+     savedAt:Date.now(),
+     rivals:rivals.map(r=>({name:r.name,types:(r.data.types||[]).slice(),stats:(r.data.stats||[]).slice()})),
+     opponentTypes:[...new Set(rivals.flatMap(r=>r.data.types||[]))],
+     threatCount:danger.reduce((sum,r)=>sum+r.threatCount,0),
+     ownTeam:own.map(o=>o.name)
+   };
+   localStorage.setItem("PIKATOM_BATTLE_RECON_CONTEXT",JSON.stringify(reconContext));
+   window.PIKATOM_BATTLE_RECON_CONTEXT=reconContext;
+ }catch(err){console.warn("No se pudo compartir el análisis de Battle Recon con Team Builder",err);}
+ $('status').textContent='Análisis generado y compartido con Team Builder. Cambia cualquier selección y vuelve a pulsar para actualizar.'} $('loadMetaBtn').onclick=loadMeta;$('metaFormat').addEventListener('change',()=>{ranking=[];$('metaList').innerHTML='';Object.keys(setCache).forEach(k=>delete setCache[k]);renderSets()});$('analyzeBtn').onclick=analyze;$('clearBtn').onclick=()=>{document.querySelectorAll('[data-slot],[data-own-slot]').forEach(s=>s.value='');$('report').hidden=true;renderSets();$('status').textContent='Equipo rival limpiado.'};fillTeams();fillOwnSlots();fillSlots();
+$('teamSelect').addEventListener('change',()=>{
+ const t=teams[Number($('teamSelect').value)];
+ if(!t)return;
+ const mons=getTeamMonList(t);
+ const slots=[...document.querySelectorAll('#ownSlots [data-own-slot]')];
+ slots.forEach((slot,i)=>{setSlotFromTeamMon(slot,mons[i]||null);});
+ $('report').hidden=true;
+ $('status').textContent='Equipo propio cargado. Los seis espacios muestran sus sprites cuando están disponibles.';
+});
+renderLocalCatalog();removeMetaAnalyzerCtas();new MutationObserver(()=>removeMetaAnalyzerCtas()).observe($('panelMeta'),{childList:true,subtree:true});$('catalogSearch').addEventListener('input',()=>{catalogPage=1;renderLocalCatalog()});$('catalogSort').addEventListener('change',()=>{catalogPage=1;renderLocalCatalog()});$('importPasteBtn').addEventListener('click',importPastedTeams);$('exportTeamsBtn').addEventListener('click',exportLocalTeams);if(!teams.length)$('status').textContent='Primero guarda al menos un equipo en Team Builder.';})();
+</script><script src="js/cx-shell.js"></script><script src="js/cx-fx.js"></script><script src="js/app-i18n.js"></script></body></html>
