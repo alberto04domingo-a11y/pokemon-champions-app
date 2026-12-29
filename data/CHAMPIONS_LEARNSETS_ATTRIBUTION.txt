@@ -1,0 +1,11 @@
+PIKATOM - Champions learnsets
+
+The Team Builder loads the learnsets/learnsets.json dataset from:
+https://github.com/otterlyclueless/pokemon-champions-data
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Credit: Pokemon Champions Data - github.com/otterlyclueless/pokemon-champions-data
+
+The dataset documents its Champions-specific entries and verification provenance.
+It is community-maintained, not an official Pokemon Company publication. The app
+uses the dataset as a Champions-specific reference and does not claim that every
+entry is independently verified in-game.

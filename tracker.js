@@ -9,33 +9,87 @@
     if(replayRequested.has(room))return;
     replayRequested.add(room);
     log('INTENTANDO GUARDAR REPLAY AUTOMÁTICAMENTE',room);
-    let tries=0;
+    let tries=0, lastState='';
+    const report=(state,detail='')=>{
+      if(state!==lastState){log(state,room,detail);lastState=state;}
+    };
     const attempt=()=>{
-      const roomElement=document.getElementById('room-'+room);
-      const form=roomElement?.querySelector('.battle-log-add form.chatbox');
-      const input=roomElement?.querySelector('.battle-log-add form.chatbox textarea.textbox:not([aria-hidden="true"])');
-      if(!form||!input){
-        if(++tries<12){setTimeout(attempt,500);return;}
+      tries++;
+      const roomElement=document.getElementById('room-'+room)
+        || document.querySelector(`[id$="${CSS.escape(room)}"]`);
+      // Showdown's markup has changed over time. Try the battle-local chat first,
+      // then the known chatbox variants without ever targeting a different room.
+      const scopes=roomElement?[roomElement]:[];
+      const forms=[];
+      for(const scope of scopes){
+        for(const selector of [
+          '.battle-log-add form.chatbox',
+          '.battle-log-add form',
+          'form.chatbox',
+          'form'
+        ]){
+          const found=scope.querySelector(selector);
+          if(found && !forms.includes(found))forms.push(found);
+        }
+      }
+      let form=null,input=null;
+      for(const candidate of forms){
+        const field=candidate.querySelector(
+          'textarea.textbox:not([disabled]), textarea[name="message"]:not([disabled]), textarea:not([disabled]), input.chatbox:not([disabled])'
+        );
+        if(field && field.getClientRects().length){
+          form=candidate;input=field;break;
+        }
+      }
+      // Some layouts place the textarea directly in the battle log container.
+      if(!input && roomElement){
+        input=roomElement.querySelector(
+          '.battle-log-add textarea.textbox:not([disabled]), .battle-log-add textarea:not([disabled])'
+        );
+        form=input?.closest('form')||null;
+      }
+      if(!roomElement||!input){
+        report('ESPERANDO AL CHAT DE LA BATALLA',`intento ${tries}/30; sala=${!!roomElement}`);
+        if(tries<30){setTimeout(attempt,1000);return;}
         log('NO SE ENCONTRÓ EL CHAT DE LA BATALLA PARA ENVIAR /savereplay',room);
-        window.postMessage({source:'PS_CHAMPIONS_TRACKER',type:'REPLAY_SAVE_FAILED',recordId,reason:'No se encontró el chat de la batalla.'},location.origin);
+        window.postMessage({source:'PS_CHAMPIONS_TRACKER',type:'REPLAY_SAVE_FAILED',recordId,reason:'No se encontró un campo de chat visible dentro de la sala de batalla.'},location.origin);
         return;
       }
       try{
-        const setter=Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype,'value')?.set;
-        if(setter)setter.call(input,'/savereplay silent');else input.value='/savereplay silent';
-        input.dispatchEvent(new Event('input',{bubbles:true}));
+        const command='/savereplay';
+        input.focus();
+        const proto=input instanceof HTMLTextAreaElement
+          ? HTMLTextAreaElement.prototype
+          : HTMLInputElement.prototype;
+        const setter=Object.getOwnPropertyDescriptor(proto,'value')?.set;
+        if(setter)setter.call(input,command);else input.value=command;
+        input.dispatchEvent(new InputEvent('input',{bubbles:true,inputType:'insertText',data:command}));
         input.dispatchEvent(new Event('change',{bubbles:true}));
-        form.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}));
-        input.dispatchEvent(new KeyboardEvent('keydown',{bubbles:true,key:'Enter',code:'Enter',keyCode:13,which:13}));
-        log('COMANDO /savereplay ENVIADO',room);
+        // Showdown handles chat submission from the textarea's Enter key handler.
+        const enter={bubbles:true,cancelable:true,key:'Enter',code:'Enter',keyCode:13,which:13};
+        input.dispatchEvent(new KeyboardEvent('keydown',enter));
+        input.dispatchEvent(new KeyboardEvent('keypress',enter));
+        input.dispatchEvent(new KeyboardEvent('keyup',enter));
+        // Fallback for markup variants whose chatbox uses a native submit handler.
+        if(form && typeof form.requestSubmit==='function'){
+          setTimeout(()=>{
+            if(input.isConnected && input.value.trim()==='/savereplay'){
+              try{form.requestSubmit();}catch(e){log('ENVÍO NATIVO ALTERNATIVO NO DISPONIBLE',String(e));}
+            }
+          },250);
+        }
+        log('COMANDO /savereplay ENVIADO AL CHAT DE LA BATALLA',room);
         const replay='https://replay.pokemonshowdown.com/'+room.replace(/^battle-/,'');
-        window.postMessage({source:'PS_CHAMPIONS_TRACKER',type:'PS_VERIFY_REPLAY',recordId,replay,room},location.origin);
+        // Give Showdown time to publish the replay; background.js retries the URL check.
+        setTimeout(()=>{
+          window.postMessage({source:'PS_CHAMPIONS_TRACKER',type:'PS_VERIFY_REPLAY',recordId,replay,room},location.origin);
+        },2500);
       }catch(e){
         log('ERROR ENVIANDO /savereplay',String(e));
         window.postMessage({source:'PS_CHAMPIONS_TRACKER',type:'REPLAY_SAVE_FAILED',recordId,reason:String(e)},location.origin);
       }
     };
-    setTimeout(attempt,700);
+    setTimeout(attempt,1200);
   }
   function handleLine(room,line){
     const s=stateFor(room);

@@ -1,0 +1,9 @@
+Showdown Tracker V18 — versión 0.1.27
+
+Corrección basada en el HTML inspeccionado del Showdown del usuario:
+- Detecta el botón exacto [data-cmd="/savereplay"].
+- Espera hasta 12 segundos a que aparezca el botón tras finalizar la partida.
+- Mantiene la captura del enlace permanente de replay.
+- No modifica PIKATOM.
+
+Instalación: desinstalar versión anterior, descomprimir ZIP, cargar la carpeta fix_v11 desde edge://extensions.
